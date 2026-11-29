@@ -1,0 +1,114 @@
+{
+ "date": "2026-11-28",
+ "published": {
+  "total_picks": 6,
+  "hits": 4,
+  "misses": 2,
+  "voided": 0,
+  "units": 1.753
+ },
+ "all_props": {
+  "hits": 75,
+  "misses": 72,
+  "rate": 0.51,
+  "n": 147,
+  "ci": [
+   0.43,
+   0.59
+  ]
+ },
+ "scope": "segments cover every prop with a line that night, not only the published picks",
+ "went_right": [
+  {
+   "segment": "price band: \u2212121 or worse",
+   "hits": 31,
+   "misses": 19,
+   "rate": 0.62,
+   "n": 50,
+   "ci": [
+    0.482,
+    0.741
+   ]
+  },
+  {
+   "segment": "books: 1\u20132 books",
+   "hits": 3,
+   "misses": 2,
+   "rate": 0.6,
+   "n": 5,
+   "ci": [
+    0.231,
+    0.882
+   ]
+  },
+  {
+   "segment": "stat: rebounds",
+   "hits": 30,
+   "misses": 21,
+   "rate": 0.588,
+   "n": 51,
+   "ci": [
+    0.452,
+    0.712
+   ]
+  }
+ ],
+ "went_wrong": [
+  {
+   "segment": "hit rate vs line: 50\u201356%",
+   "hits": 12,
+   "misses": 21,
+   "rate": 0.364,
+   "n": 33,
+   "ci": [
+    0.222,
+    0.534
+   ]
+  },
+  {
+   "segment": "stat: assists",
+   "hits": 18,
+   "misses": 27,
+   "rate": 0.4,
+   "n": 45,
+   "ci": [
+    0.27,
+    0.545
+   ]
+  },
+  {
+   "segment": "price band: better than \u2212121",
+   "hits": 44,
+   "misses": 53,
+   "rate": 0.454,
+   "n": 97,
+   "ci": [
+    0.358,
+    0.553
+   ]
+  }
+ ],
+ "biggest_misses": [
+  {
+   "player": "Brandon Miller",
+   "stat": "points",
+   "edge": "over",
+   "line": 21.5,
+   "actual": 4.0
+  },
+  {
+   "player": "VJ Edgecombe",
+   "stat": "assists",
+   "edge": "under",
+   "line": 4.5,
+   "actual": 7.0
+  }
+ ],
+ "near_misses": 0,
+ "picks_cut_by_model": 0,
+ "live_model": {
+  "n": 147,
+  "avg_p_on_hits": 0.526,
+  "avg_p_on_misses": 0.511
+ }
+}
