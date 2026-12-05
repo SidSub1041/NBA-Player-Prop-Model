@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-04",
+ "published": {
+  "total_picks": 6,
+  "hits": 3,
+  "misses": 3,
+  "voided": 0,
+  "units": -0.181
+ },
+ "all_props": {
+  "hits": 37,
+  "misses": 37,
+  "rate": 0.5,
+  "n": 74,
+  "ci": [
+   0.389,
+   0.611
+  ]
+ },
+ "scope": "segments cover every prop with a line that night, not only the published picks",
+ "went_right": [
+  {
+   "segment": "stat: rebounds",
+   "hits": 17,
+   "misses": 9,
+   "rate": 0.654,
+   "n": 26,
+   "ci": [
+    0.462,
+    0.806
+   ]
+  },
+  {
+   "segment": "line size: \u22643.5",
+   "hits": 14,
+   "misses": 9,
+   "rate": 0.609,
+   "n": 23,
+   "ci": [
+    0.408,
+    0.778
+   ]
+  },
+  {
+   "segment": "season average vs line: average against the pick",
+   "hits": 17,
+   "misses": 13,
+   "rate": 0.567,
+   "n": 30,
+   "ci": [
+    0.392,
+    0.726
+   ]
+  }
+ ],
+ "went_wrong": [
+  {
+   "segment": "stat: points",
+   "hits": 9,
+   "misses": 17,
+   "rate": 0.346,
+   "n": 26,
+   "ci": [
+    0.194,
+    0.538
+   ]
+  },
+  {
+   "segment": "books: 3\u20135 books",
+   "hits": 3,
+   "misses": 4,
+   "rate": 0.429,
+   "n": 7,
+   "ci": [
+    0.158,
+    0.75
+   ]
+  },
+  {
+   "segment": "line size: >3.5",
+   "hits": 23,
+   "misses": 28,
+   "rate": 0.451,
+   "n": 51,
+   "ci": [
+    0.323,
+    0.586
+   ]
+  }
+ ],
+ "biggest_misses": [
+  {
+   "player": "Devin Vassell",
+   "stat": "points",
+   "edge": "over",
+   "line": 10.5,
+   "actual": 7.0
+  },
+  {
+   "player": "Julian Champagnie",
+   "stat": "rebounds",
+   "edge": "over",
+   "line": 4.5,
+   "actual": 2.0
+  },
+  {
+   "player": "Cooper Flagg",
+   "stat": "assists",
+   "edge": "under",
+   "line": 6.5,
+   "actual": 8.0
+  }
+ ],
+ "near_misses": 0,
+ "picks_cut_by_model": 0,
+ "live_model": {
+  "n": 74,
+  "avg_p_on_hits": 0.507,
+  "avg_p_on_misses": 0.516
+ }
+}
