@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-05",
+ "published": {
+  "total_picks": 6,
+  "hits": 2,
+  "misses": 4,
+  "voided": 0,
+  "units": -1.965
+ },
+ "all_props": {
+  "hits": 41,
+  "misses": 26,
+  "rate": 0.612,
+  "n": 67,
+  "ci": [
+   0.492,
+   0.72
+  ]
+ },
+ "scope": "segments cover every prop with a line that night, not only the published picks",
+ "went_right": [
+  {
+   "segment": "hit rate vs line: 50\u201356%",
+   "hits": 9,
+   "misses": 3,
+   "rate": 0.75,
+   "n": 12,
+   "ci": [
+    0.468,
+    0.911
+   ]
+  },
+  {
+   "segment": "edge band: 0\u20131.5 pts",
+   "hits": 5,
+   "misses": 2,
+   "rate": 0.714,
+   "n": 7,
+   "ci": [
+    0.359,
+    0.918
+   ]
+  },
+  {
+   "segment": "season average vs line: average favors the pick",
+   "hits": 29,
+   "misses": 14,
+   "rate": 0.674,
+   "n": 43,
+   "ci": [
+    0.525,
+    0.795
+   ]
+  }
+ ],
+ "went_wrong": [],
+ "biggest_misses": [
+  {
+   "player": "Ja Morant",
+   "stat": "assists",
+   "edge": "over",
+   "line": 6.5,
+   "actual": 1.0
+  },
+  {
+   "player": "Ausar Thompson",
+   "stat": "assists",
+   "edge": "under",
+   "line": 5.5,
+   "actual": 10.0
+  },
+  {
+   "player": "Deni Avdija",
+   "stat": "rebounds",
+   "edge": "under",
+   "line": 7.5,
+   "actual": 9.0
+  },
+  {
+   "player": "Jayson Tatum",
+   "stat": "points",
+   "edge": "under",
+   "line": 26.5,
+   "actual": 27.0
+  }
+ ],
+ "near_misses": 1,
+ "picks_cut_by_model": 0,
+ "live_model": {
+  "n": 67,
+  "avg_p_on_hits": 0.53,
+  "avg_p_on_misses": 0.522
+ }
+}
