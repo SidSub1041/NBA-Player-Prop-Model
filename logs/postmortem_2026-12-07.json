@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-07",
+ "published": {
+  "total_picks": 6,
+  "hits": 4,
+  "misses": 2,
+  "voided": 1,
+  "units": 1.721
+ },
+ "all_props": {
+  "hits": 83,
+  "misses": 51,
+  "rate": 0.619,
+  "n": 134,
+  "ci": [
+   0.535,
+   0.697
+  ]
+ },
+ "scope": "segments cover every prop with a line that night, not only the published picks",
+ "went_right": [
+  {
+   "segment": "hit rate vs line: \u226556%",
+   "hits": 49,
+   "misses": 18,
+   "rate": 0.731,
+   "n": 67,
+   "ci": [
+    0.615,
+    0.823
+   ]
+  },
+  {
+   "segment": "edge band: 0\u20131.5 pts",
+   "hits": 8,
+   "misses": 3,
+   "rate": 0.727,
+   "n": 11,
+   "ci": [
+    0.434,
+    0.903
+   ]
+  },
+  {
+   "segment": "books: 3\u20135 books",
+   "hits": 34,
+   "misses": 16,
+   "rate": 0.68,
+   "n": 50,
+   "ci": [
+    0.542,
+    0.792
+   ]
+  }
+ ],
+ "went_wrong": [
+  {
+   "segment": "hit rate vs line: <50%",
+   "hits": 18,
+   "misses": 22,
+   "rate": 0.45,
+   "n": 40,
+   "ci": [
+    0.307,
+    0.602
+   ]
+  }
+ ],
+ "biggest_misses": [
+  {
+   "player": "Saddiq Bey",
+   "stat": "rebounds",
+   "edge": "over",
+   "line": 4.5,
+   "actual": 3.0
+  },
+  {
+   "player": "Scottie Barnes",
+   "stat": "rebounds",
+   "edge": "under",
+   "line": 6.5,
+   "actual": 7.0
+  }
+ ],
+ "near_misses": 1,
+ "picks_cut_by_model": 0,
+ "live_model": {
+  "n": 134,
+  "avg_p_on_hits": 0.546,
+  "avg_p_on_misses": 0.526
+ }
+}
