@@ -256,6 +256,9 @@ export interface PropsData {
   run_at_iso: string;
   /** "full" (night-before / morning board) or "fill-holds" (afternoon re-check that kept the board's lines) */
   run_mode?: "full" | "fill-holds";
+  /** A day the scoreboard listed no games on, written by the first run to find it empty.
+   *  It can be later than `date`: the board on the page is then the last one built. */
+  no_games_date?: string;
   lines_locked?: number;
   candidates_analyzed: number;
   valid_count: number;

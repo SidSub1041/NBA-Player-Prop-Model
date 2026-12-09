@@ -1795,6 +1795,8 @@ export default function Home() {
   const boardSeason = data.season ?? seasonForDate(data.date);
   const boardState: BoardState =
     boardSeason !== currentSeason ? "last-season" : data.date === today ? "live" : data.date > today ? "upcoming" : "stale";
+  // An off day: the run found the scoreboard empty, so the last board staying up is not a stuck run
+  const noGamesToday = !!today && data.no_games_date === today && boardState !== "live";
 
   const learnerActive = data.learning?.mode === "active";
   const allPicks = rankPicks(deduplicatePicks([...data.valid_picks, ...(data.valid_combos ?? [])]), learnerActive);
@@ -1841,7 +1843,11 @@ export default function Home() {
       : boardState === "upcoming"
         ? { text: `TOMORROW · ${fmtDayDate(data.date)}`, bg: "var(--accent)", ink: "var(--bg)" }
       : boardState === "stale"
-        ? { text: `LAST RUN · ${fmtDayDate(data.date)}`, bg: "var(--under)", ink: "var(--under-ink)" }
+        ? {
+            text: noGamesToday ? `NO GAMES TODAY · LAST BOARD ${fmtDayDate(data.date)}` : `LAST RUN · ${fmtDayDate(data.date)}`,
+            bg: "var(--under)",
+            ink: "var(--under-ink)",
+          }
         : { text: `SEASON ${currentSeason}`, bg: "var(--accent)", ink: "var(--bg)" };
 
   const rec = data.season_record ?? null;
@@ -1986,9 +1992,11 @@ export default function Home() {
           <div className="text-lg sm:text-xl font-semibold" style={{ textShadow: "0 1px 0 rgba(23,16,9,0.4)" }}>
             {boardState === "live" && `${data.candidates_analyzed} props scanned. ${boardPicks.length} on the board.`}
             {boardState === "upcoming" &&
-              `Tomorrow's board, posted the night before: ${boardPicks.length} on it. Rebuilt about 9 AM ET and re-checked through the afternoon.`}
+              `${noGamesToday ? "No NBA games today. " : ""}Tomorrow's board, posted the night before: ${boardPicks.length} on it. Rebuilt about 9 AM ET and re-checked through the afternoon.`}
             {boardState === "stale" &&
-              `Board from ${fmtDayDate(data.date)}. The next board posts the night before each game day (about 10:30 PM ET).`}
+              (noGamesToday
+                ? `No NBA games today, so there is no new board. This one is from ${fmtDayDate(data.date)}. The next posts the night before the next game day (about 10:30 PM ET).`
+                : `Board from ${fmtDayDate(data.date)}. The next board posts the night before each game day (about 10:30 PM ET).`)}
             {boardState === "last-season" &&
               `${currentSeason} picks post the morning of each game day. Last season's record is archived below.`}
           </div>

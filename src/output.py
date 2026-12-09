@@ -613,8 +613,47 @@ def save_json_report(prop_scores: list, date: str | None = None, run_mode: str =
         logger.warning(f"Scorecard unavailable ({e})")
     os.makedirs(web_data_dir, exist_ok=True)
     latest_path = os.path.join(web_data_dir, "latest.json")
+    # A board for another day (tomorrow's, built on an off day) keeps today's "no games" note
+    noted = _no_games_noted(latest_path)
+    if noted and noted != date and noted == slate_today():
+        payload["no_games_date"] = noted
     with open(latest_path, "w") as f:
         json.dump(payload, f, indent=2)
     logger.info(f"Web data saved to {latest_path}")
 
     return path
+
+
+def _no_games_noted(latest_path: str) -> str | None:
+    """The date the site's data file says has no games, if it says so."""
+    try:
+        with open(latest_path) as f:
+            return json.load(f).get("no_games_date") or None
+    except (OSError, ValueError, AttributeError):
+        return None
+
+
+def note_no_games(date: str, web_data_dir: str | None = None) -> bool:
+    """The scoreboard answered and `date` has no games: write that on the site's data file.
+
+    The site otherwise keeps showing the last board with nothing to say why it has not moved,
+    and the workflow keeps trying to build a board that cannot exist. Only the date is written,
+    so a second run on the same day changes nothing. Returns True when the file was changed.
+    """
+    web_data_dir = web_data_dir or os.path.join(
+        os.path.dirname(os.path.dirname(__file__)), "web", "public", "data"
+    )
+    latest_path = os.path.join(web_data_dir, "latest.json")
+    try:
+        with open(latest_path) as f:
+            payload = json.load(f)
+    except (OSError, ValueError) as e:
+        logger.warning(f"No site data file to note the off day on ({e})")
+        return False
+    if not isinstance(payload, dict) or payload.get("no_games_date") == date:
+        return False
+    payload["no_games_date"] = date
+    with open(latest_path, "w") as f:
+        json.dump(payload, f, indent=2)
+    logger.info(f"Noted on the site: no NBA games on {date}")
+    return True

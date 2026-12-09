@@ -151,7 +151,11 @@ jobs:
           # builds a missing board from scratch; the night-before run is handled above.)
           TODAY_ET="$(TZ=America/New_York date +%F)"
           HOUR_ET="$(TZ=America/New_York date +%-H)"
-          if [ "${{ github.event_name }}" = "schedule" ] && [ ! -f "logs/props_${TODAY_ET}.json" ] && [ "$HOUR_ET" -ge 8 ]; then
+          # On an off day there is no board to build: the first run to find the scoreboard empty writes the
+          # date on the site's data file, and the runs after it stay what they were.
+          if grep -q "\"no_games_date\": \"${TODAY_ET}\"" web/public/data/latest.json 2>/dev/null; then
+            echo "No NBA games on ${TODAY_ET}: no board to build."
+          elif [ "${{ github.event_name }}" = "schedule" ] && [ ! -f "logs/props_${TODAY_ET}.json" ] && [ "$HOUR_ET" -ge 8 ]; then
             if [ "$MODEL_ARGS" = "--snapshot" ]; then
               echo "No board for ${TODAY_ET} yet: this snapshot run builds it."
               MODEL_ARGS=""
@@ -265,7 +269,7 @@ jobs:
 
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
 
     steps:
       - name: Checkout repo (with latest data)
@@ -299,6 +303,19 @@ jobs:
         with:
           path: web/out
 
+      # GitHub sometimes does not list the artifact for a moment after the upload reports success,
+      # and the deploy then fails with 'No artifacts named "github-pages" were found' although the
+      # site built and uploaded. The first try may fail quietly; the second, after a pause, decides.
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before deploying again
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+
+      - name: Deploy to GitHub Pages (second try)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4

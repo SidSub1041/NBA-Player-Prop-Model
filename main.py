@@ -64,7 +64,7 @@ from src.games_today import get_todays_games, pre_tip_teams
 from src.dvp_scraper import scrape_dvp_table, reset_cache as reset_dvp_cache
 from src.depth_charts import get_depth_charts
 from src.scoring_engine import PropScore, COMBO_DEFS
-from src.output import format_report, save_report, print_report, save_json_report
+from src.output import format_report, save_report, print_report, save_json_report, note_no_games
 from src.config import (
     SEASON, previous_season, EDGE_STATS, PAUSED_STATS, MIN_CANDIDATE_MPG, MIN_BOOKS, MIN_LINE,
     MIN_PROJ_MINUTES, MAX_PRICE, SEASON_TYPE, MIN_PRICE_EDGE, BLOWOUT_SPREAD,
@@ -617,6 +617,10 @@ def run(date: str | None = None, fast: bool = False, fill_holds: bool = False, s
     if not teams_playing:
         logger.warning("No NBA games today. Exiting.")
         print("\nNo NBA games scheduled today.\n")
+        # The scoreboard answered (a failed fetch raises instead), so this is an off day: say so on
+        # the site. Only for today's slate; a snapshot run commits no site data, so it leaves this alone.
+        if not snapshot and date == slate_today():
+            note_no_games(date)
         return
 
     logger.info(f"Teams playing: {sorted(teams_playing)}")
