@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-08",
+ "published": {
+  "total_picks": 6,
+  "hits": 5,
+  "misses": 1,
+  "voided": 0,
+  "units": 4.38
+ },
+ "all_props": {
+  "hits": 38,
+  "misses": 29,
+  "rate": 0.567,
+  "n": 67,
+  "ci": [
+   0.448,
+   0.679
+  ]
+ },
+ "scope": "segments cover every prop with a line that night, not only the published picks",
+ "went_right": [
+  {
+   "segment": "price band: \u2212121 or worse",
+   "hits": 14,
+   "misses": 5,
+   "rate": 0.737,
+   "n": 19,
+   "ci": [
+    0.512,
+    0.882
+   ]
+  },
+  {
+   "segment": "line size: \u22643.5",
+   "hits": 16,
+   "misses": 6,
+   "rate": 0.727,
+   "n": 22,
+   "ci": [
+    0.518,
+    0.868
+   ]
+  },
+  {
+   "segment": "stat: assists",
+   "hits": 15,
+   "misses": 6,
+   "rate": 0.714,
+   "n": 21,
+   "ci": [
+    0.5,
+    0.862
+   ]
+  }
+ ],
+ "went_wrong": [
+  {
+   "segment": "hit rate vs line: 50\u201356%",
+   "hits": 5,
+   "misses": 7,
+   "rate": 0.417,
+   "n": 12,
+   "ci": [
+    0.193,
+    0.68
+   ]
+  },
+  {
+   "segment": "stat: points",
+   "hits": 10,
+   "misses": 13,
+   "rate": 0.435,
+   "n": 23,
+   "ci": [
+    0.256,
+    0.632
+   ]
+  },
+  {
+   "segment": "books: 3\u20135 books",
+   "hits": 7,
+   "misses": 8,
+   "rate": 0.467,
+   "n": 15,
+   "ci": [
+    0.248,
+    0.699
+   ]
+  }
+ ],
+ "biggest_misses": [
+  {
+   "player": "Stephon Castle",
+   "stat": "assists",
+   "edge": "over",
+   "line": 6.5,
+   "actual": 4.0
+  }
+ ],
+ "near_misses": 0,
+ "picks_cut_by_model": 0,
+ "live_model": {
+  "n": 67,
+  "avg_p_on_hits": 0.521,
+  "avg_p_on_misses": 0.516
+ }
+}
