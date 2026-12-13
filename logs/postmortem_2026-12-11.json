@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-11",
+ "published": {
+  "total_picks": 3,
+  "hits": 1,
+  "misses": 2,
+  "voided": 0,
+  "units": -0.9
+ },
+ "all_props": {
+  "hits": 20,
+  "misses": 10,
+  "rate": 0.667,
+  "n": 30,
+  "ci": [
+   0.488,
+   0.808
+  ]
+ },
+ "scope": "segments cover every prop with a line that night, not only the published picks",
+ "went_right": [
+  {
+   "segment": "price band: \u2212121 or worse",
+   "hits": 6,
+   "misses": 1,
+   "rate": 0.857,
+   "n": 7,
+   "ci": [
+    0.487,
+    0.974
+   ]
+  },
+  {
+   "segment": "hit rate vs line: \u226556%",
+   "hits": 4,
+   "misses": 1,
+   "rate": 0.8,
+   "n": 5,
+   "ci": [
+    0.376,
+    0.964
+   ]
+  },
+  {
+   "segment": "stat: points",
+   "hits": 8,
+   "misses": 2,
+   "rate": 0.8,
+   "n": 10,
+   "ci": [
+    0.49,
+    0.943
+   ]
+  }
+ ],
+ "went_wrong": [],
+ "biggest_misses": [
+  {
+   "player": "Stephon Castle",
+   "stat": "assists",
+   "edge": "over",
+   "line": 6.5,
+   "actual": 5.0
+  },
+  {
+   "player": "Jayson Tatum",
+   "stat": "assists",
+   "edge": "under",
+   "line": 6.5,
+   "actual": 7.0
+  }
+ ],
+ "near_misses": 1,
+ "picks_cut_by_model": 0,
+ "live_model": {
+  "n": 30,
+  "avg_p_on_hits": 0.521,
+  "avg_p_on_misses": 0.504
+ }
+}
