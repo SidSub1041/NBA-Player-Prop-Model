@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-12",
+ "published": {
+  "total_picks": 14,
+  "hits": 6,
+  "misses": 8,
+  "voided": 1,
+  "units": -2.726
+ },
+ "all_props": {
+  "hits": 136,
+  "misses": 115,
+  "rate": 0.542,
+  "n": 251,
+  "ci": [
+   0.48,
+   0.602
+  ]
+ },
+ "scope": "segments cover every prop with a line that night, not only the published picks",
+ "went_right": [
+  {
+   "segment": "books: 1\u20132 books",
+   "hits": 4,
+   "misses": 2,
+   "rate": 0.667,
+   "n": 6,
+   "ci": [
+    0.3,
+    0.903
+   ]
+  },
+  {
+   "segment": "line size: \u22643.5",
+   "hits": 55,
+   "misses": 31,
+   "rate": 0.64,
+   "n": 86,
+   "ci": [
+    0.534,
+    0.733
+   ]
+  },
+  {
+   "segment": "edge band: 1.5\u20133 pts",
+   "hits": 3,
+   "misses": 2,
+   "rate": 0.6,
+   "n": 5,
+   "ci": [
+    0.231,
+    0.882
+   ]
+  }
+ ],
+ "went_wrong": [
+  {
+   "segment": "line size: >3.5",
+   "hits": 81,
+   "misses": 84,
+   "rate": 0.491,
+   "n": 165,
+   "ci": [
+    0.416,
+    0.567
+   ]
+  },
+  {
+   "segment": "stat: rebounds",
+   "hits": 42,
+   "misses": 43,
+   "rate": 0.494,
+   "n": 85,
+   "ci": [
+    0.39,
+    0.598
+   ]
+  },
+  {
+   "segment": "edge: over",
+   "hits": 54,
+   "misses": 55,
+   "rate": 0.495,
+   "n": 109,
+   "ci": [
+    0.403,
+    0.588
+   ]
+  }
+ ],
+ "biggest_misses": [
+  {
+   "player": "Peyton Watson",
+   "stat": "points",
+   "edge": "over",
+   "line": 11.5,
+   "actual": 7.0
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "stat": "rebounds",
+   "edge": "under",
+   "line": 12.5,
+   "actual": 15.0
+  },
+  {
+   "player": "Ryan Rollins",
+   "stat": "assists",
+   "edge": "over",
+   "line": 4.5,
+   "actual": 2.0
+  },
+  {
+   "player": "LeBron James",
+   "stat": "assists",
+   "edge": "over",
+   "line": 6.5,
+   "actual": 5.0
+  },
+  {
+   "player": "Rudy Gobert",
+   "stat": "rebounds",
+   "edge": "over",
+   "line": 10.5,
+   "actual": 9.0
+  }
+ ],
+ "near_misses": 2,
+ "picks_cut_by_model": 0,
+ "published_segments": {
+  "stat": {
+   "assists": {
+    "hits": 3,
+    "misses": 4,
+    "rate": 0.429,
+    "n": 7,
+    "ci": [
+     0.158,
+     0.75
+    ]
+   },
+   "points": {
+    "hits": 1,
+    "misses": 1,
+    "rate": 0.5,
+    "n": 2,
+    "ci": [
+     0.095,
+     0.905
+    ]
+   },
+   "rebounds": {
+    "hits": 2,
+    "misses": 3,
+    "rate": 0.4,
+    "n": 5,
+    "ci": [
+     0.118,
+     0.769
+    ]
+   }
+  },
+  "edge": {
+   "over": {
+    "hits": 0,
+    "misses": 5,
+    "rate": 0.0,
+    "n": 5,
+    "ci": [
+     0.0,
+     0.434
+    ]
+   },
+   "under": {
+    "hits": 6,
+    "misses": 3,
+    "rate": 0.667,
+    "n": 9,
+    "ci": [
+     0.354,
+     0.879
+    ]
+   }
+  },
+  "price band": {
+   "better than \u2212121": {
+    "hits": 6,
+    "misses": 8,
+    "rate": 0.429,
+    "n": 14,
+    "ci": [
+     0.214,
+     0.674
+    ]
+   }
+  },
+  "books": {
+   "3\u20135 books": {
+    "hits": 4,
+    "misses": 5,
+    "rate": 0.444,
+    "n": 9,
+    "ci": [
+     0.189,
+     0.733
+    ]
+   },
+   "6+ books": {
+    "hits": 2,
+    "misses": 3,
+    "rate": 0.4,
+    "n": 5,
+    "ci": [
+     0.118,
+     0.769
+    ]
+   }
+  },
+  "edge band": {
+   "0\u20131.5 pts": {
+    "hits": 2,
+    "misses": 2,
+    "rate": 0.5,
+    "n": 4,
+    "ci": [
+     0.15,
+     0.85
+    ]
+   },
+   "1.5\u20133 pts": {
+    "hits": 0,
+    "misses": 1,
+    "rate": 0.0,
+    "n": 1,
+    "ci": [
+     0.0,
+     0.793
+    ]
+   },
+   "\u22640 pts": {
+    "hits": 4,
+    "misses": 5,
+    "rate": 0.444,
+    "n": 9,
+    "ci": [
+     0.189,
+     0.733
+    ]
+   }
+  },
+  "line size": {
+   ">3.5": {
+    "hits": 6,
+    "misses": 8,
+    "rate": 0.429,
+    "n": 14,
+    "ci": [
+     0.214,
+     0.674
+    ]
+   }
+  },
+  "line source": {
+   "sportsbooks": {
+    "hits": 6,
+    "misses": 8,
+    "rate": 0.429,
+    "n": 14,
+    "ci": [
+     0.214,
+     0.674
+    ]
+   }
+  },
+  "hit rate vs line": {
+   "50\u201356%": {
+    "hits": 0,
+    "misses": 3,
+    "rate": 0.0,
+    "n": 3,
+    "ci": [
+     0.0,
+     0.562
+    ]
+   },
+   "<50%": {
+    "hits": 2,
+    "misses": 5,
+    "rate": 0.286,
+    "n": 7,
+    "ci": [
+     0.082,
+     0.641
+    ]
+   },
+   "\u226556%": {
+    "hits": 4,
+    "misses": 0,
+    "rate": 1.0,
+    "n": 4,
+    "ci": [
+     0.51,
+     1.0
+    ]
+   }
+  },
+  "season average vs line": {
+   "average against the pick": {
+    "hits": 2,
+    "misses": 7,
+    "rate": 0.222,
+    "n": 9,
+    "ci": [
+     0.063,
+     0.547
+    ]
+   },
+   "average favors the pick": {
+    "hits": 4,
+    "misses": 1,
+    "rate": 0.8,
+    "n": 5,
+    "ci": [
+     0.376,
+     0.964
+    ]
+   }
+  }
+ },
+ "live_model": {
+  "n": 251,
+  "avg_p_on_hits": 0.532,
+  "avg_p_on_misses": 0.523
+ }
+}
