@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-15",
+ "published": {
+  "total_picks": 6,
+  "hits": 2,
+  "misses": 4,
+  "voided": 0,
+  "units": -2.215
+ },
+ "all_props": {
+  "hits": 37,
+  "misses": 32,
+  "rate": 0.536,
+  "n": 69,
+  "ci": [
+   0.42,
+   0.649
+  ]
+ },
+ "scope": "segments cover every prop with a line that night, not only the published picks",
+ "went_right": [
+  {
+   "segment": "edge band: \u22640 pts",
+   "hits": 35,
+   "misses": 26,
+   "rate": 0.574,
+   "n": 61,
+   "ci": [
+    0.449,
+    0.69
+   ]
+  },
+  {
+   "segment": "season average vs line: average favors the pick",
+   "hits": 24,
+   "misses": 18,
+   "rate": 0.571,
+   "n": 42,
+   "ci": [
+    0.422,
+    0.709
+   ]
+  },
+  {
+   "segment": "hit rate vs line: <50%",
+   "hits": 16,
+   "misses": 12,
+   "rate": 0.571,
+   "n": 28,
+   "ci": [
+    0.391,
+    0.735
+   ]
+  }
+ ],
+ "went_wrong": [
+  {
+   "segment": "edge band: 0\u20131.5 pts",
+   "hits": 1,
+   "misses": 4,
+   "rate": 0.2,
+   "n": 5,
+   "ci": [
+    0.036,
+    0.624
+   ]
+  },
+  {
+   "segment": "books: 1\u20132 books",
+   "hits": 1,
+   "misses": 3,
+   "rate": 0.25,
+   "n": 4,
+   "ci": [
+    0.046,
+    0.699
+   ]
+  },
+  {
+   "segment": "price band: \u2212121 or worse",
+   "hits": 11,
+   "misses": 12,
+   "rate": 0.478,
+   "n": 23,
+   "ci": [
+    0.292,
+    0.67
+   ]
+  }
+ ],
+ "biggest_misses": [
+  {
+   "player": "Sam Merrill",
+   "stat": "points",
+   "edge": "under",
+   "line": 7.5,
+   "actual": 12.0
+  },
+  {
+   "player": "Julian Champagnie",
+   "stat": "points",
+   "edge": "over",
+   "line": 9.5,
+   "actual": 6.0
+  },
+  {
+   "player": "Ja Morant",
+   "stat": "assists",
+   "edge": "over",
+   "line": 6.5,
+   "actual": 4.0
+  },
+  {
+   "player": "Sidy Cissoko",
+   "stat": "points",
+   "edge": "under",
+   "line": 7.5,
+   "actual": 9.0
+  }
+ ],
+ "near_misses": 0,
+ "picks_cut_by_model": 0,
+ "live_model": {
+  "n": 69,
+  "avg_p_on_hits": 0.532,
+  "avg_p_on_misses": 0.536
+ }
+}
