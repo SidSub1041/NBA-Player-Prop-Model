@@ -1,0 +1,2089 @@
+{
+  "date": "2026-12-17",
+  "season": "2026-27",
+  "stats_season": "2026-27",
+  "stats_season_reason": "every team has played 24+ games",
+  "run_at": "09:37 PM ET",
+  "run_at_iso": "2026-12-17T02:37:05+00:00",
+  "run_mode": "full",
+  "lines_locked": 0,
+  "candidates_analyzed": 3,
+  "valid_count": 0,
+  "watchlist_count": 0,
+  "combo_valid_count": 0,
+  "combo_watchlist_count": 0,
+  "on_hold_count": 0,
+  "demoted_count": 0,
+  "paused_count": 0,
+  "capped_count": 0,
+  "model_version": "market-2",
+  "paused_stats": [],
+  "caps": {
+    "kept": 0,
+    "dropped": 0,
+    "by_reason": {
+      "per_player": 0,
+      "per_game": 0,
+      "board": 0
+    },
+    "limits": {
+      "max_picks": 15,
+      "max_per_game": 3,
+      "max_per_player": 1
+    },
+    "pinned": 0
+  },
+  "thresholds": {
+    "condition_pass_rate": 0.8,
+    "condition_pass_rate_points": 0.6,
+    "hitrate": 0.56,
+    "min_edge": 0.03,
+    "strong_edge": 0.06,
+    "max_price": -121,
+    "min_books": 3,
+    "min_line": 4.0,
+    "min_proj_minutes": 24.0,
+    "max_picks": 15,
+    "max_per_game": 3,
+    "min_price_edge": 0.0,
+    "strong_price_edge": 0.02,
+    "under_min_support": 1,
+    "over_min_support": 2,
+    "min_fair_books": 3,
+    "blowout_spread": 12.5,
+    "publish_floor": "B"
+  },
+  "valid_picks": [],
+  "watchlist": [],
+  "valid_combos": [],
+  "watchlist_combos": [],
+  "on_hold": [],
+  "demoted": [],
+  "paused": [],
+  "capped": [],
+  "all_props": [
+    {
+      "player_name": "Nikola Joki\u0107",
+      "team": "DEN",
+      "opponent": "ATL",
+      "position": "C",
+      "stat": "assists",
+      "edge": "over",
+      "total_points": 0,
+      "total_conditions": 0,
+      "pass_rate": 0.0,
+      "hitrate": 0.5,
+      "hitrate_source": "gamelog_vs_line",
+      "season_avg": 8.8,
+      "games_played": 24,
+      "games_hit": 12,
+      "line": 9.5,
+      "line_source": "vegas",
+      "line_book": "Fanatics",
+      "line_books": 1,
+      "line_locked": false,
+      "over_odds": "-120",
+      "over_book": "Fanatics",
+      "under_odds": "-110",
+      "under_book": "Fanatics",
+      "ud_line": null,
+      "ud_over_odds": null,
+      "ud_under_odds": null,
+      "vegas_line": 9.5,
+      "vegas_over_odds": "-120",
+      "vegas_under_odds": "-110",
+      "vegas_book": "Fanatics",
+      "vegas_books": 1,
+      "p_hit": 0.517,
+      "ev": -0.052,
+      "breakeven": 0.545,
+      "learn_note": null,
+      "on_hold": false,
+      "hold_reason": null,
+      "injury": null,
+      "grade": "C",
+      "is_valid": false,
+      "is_combo": false,
+      "adaptive_multiplier": 1.0,
+      "zone_details": [],
+      "playtype_details": [],
+      "p_fair": 0.5101,
+      "fair_over": 0.5101,
+      "fair_books": 1,
+      "fair_basis": "best_pair",
+      "fair_low": 0.5101,
+      "fair_high": 0.5101,
+      "adjustments": null,
+      "checks": [
+        {
+          "key": "dvp",
+          "label": "Defense vs position",
+          "value": 1.1183,
+          "lean": "over",
+          "detail": "ATL allows +1.1 standard deviations of this stat to his position",
+          "counts": true,
+          "weight": 2.0,
+          "score": {
+            "over": 26,
+            "under": 5
+          },
+          "missing": null
+        },
+        {
+          "key": "hit_rate",
+          "label": "Hit rate vs the line",
+          "value": 0.0,
+          "lean": null,
+          "detail": "Over 9.5 in 12 of 24 games",
+          "counts": true,
+          "weight": 0.79,
+          "score": {
+            "over": 15,
+            "under": 15
+          },
+          "missing": null
+        },
+        {
+          "key": "split",
+          "label": "Home/away split",
+          "value": 0.1129,
+          "lean": "over",
+          "detail": "Over 9.5 in 28 of 42 home games",
+          "counts": true,
+          "weight": 0.85,
+          "score": {
+            "over": 29,
+            "under": 2
+          },
+          "missing": null
+        },
+        {
+          "key": "minutes",
+          "label": "Minutes trend",
+          "value": -5.0822,
+          "lean": "under",
+          "detail": "Last 3 games 31.8 minutes, 36.9 before",
+          "counts": true,
+          "weight": 1.7,
+          "score": {
+            "over": 3,
+            "under": 27
+          },
+          "missing": null
+        },
+        {
+          "key": "similar",
+          "label": "Similar players vs this opponent",
+          "value": 0.1552,
+          "lean": "over",
+          "detail": "Centers vs ATL: over their line in 14 of 19",
+          "counts": true,
+          "weight": 1.44,
+          "score": {
+            "over": 30,
+            "under": 1
+          },
+          "missing": null
+        },
+        {
+          "key": "situation",
+          "label": "Situation",
+          "value": 0.0,
+          "lean": null,
+          "detail": "Normal rest, no starters out",
+          "counts": true,
+          "weight": 1.23,
+          "score": {
+            "over": 15,
+            "under": 15
+          },
+          "missing": null
+        },
+        {
+          "key": "passing",
+          "label": "Passing projection",
+          "value": -0.0798,
+          "lean": "under",
+          "detail": "Passing projects 9.1 against a line of 9.5",
+          "counts": true,
+          "weight": 2.0,
+          "score": {
+            "over": 7,
+            "under": 23
+          },
+          "missing": null
+        }
+      ],
+      "support": {
+        "for": 4.29,
+        "against": 3.7,
+        "net": 0.59,
+        "need": 2
+      },
+      "proj_mu": 9.06,
+      "proj_sd": 3.04,
+      "proj_minutes": 35.5,
+      "proj_dist": "nb",
+      "n_this": 24,
+      "n_last": 65,
+      "weight_this": 0.706,
+      "p_hat": 0.5101,
+      "breakeven_price": 0.5455,
+      "market_basis": "best_pair",
+      "consensus_line": null,
+      "consensus_books": null,
+      "line_shopped": false,
+      "alt_line": null,
+      "p_model": 0.4202,
+      "p_market": 0.5101,
+      "edge_value": -0.0353,
+      "open_line": 9.5,
+      "line_move": 0.0,
+      "dvp_z": 1.12,
+      "matchup_z": null,
+      "teammate_out": 0,
+      "paused": false,
+      "cap_note": null,
+      "guards": [
+        "books"
+      ],
+      "model_version": "market-2",
+      "is_home": true,
+      "tip_utc": "2026-12-18T02:10:00Z",
+      "spread": -7.0,
+      "published_at": null,
+      "proj_source": "passing",
+      "proj_mu_box": 10.02,
+      "passing": {
+        "passes": 77.5,
+        "pot_ast": 14.7,
+        "pa_per_pass": 0.189,
+        "conv": 0.613,
+        "conv_seen": 0.607,
+        "conv_prior": 0.576,
+        "team_shooting": 1.034,
+        "opp_shooting": 0.996,
+        "opp_share": 0.999,
+        "base": 8.98,
+        "weight_this": 0.821,
+        "gp_this": 23,
+        "gp_last": 65
+      }
+    },
+    {
+      "player_name": "Luguentz Dort",
+      "team": "ATL",
+      "opponent": "DEN",
+      "position": "G",
+      "stat": "points",
+      "edge": "under",
+      "total_points": 0,
+      "total_conditions": 0,
+      "pass_rate": 0.0,
+      "hitrate": 0.696,
+      "hitrate_source": "gamelog_vs_line",
+      "season_avg": 9.6,
+      "games_played": 23,
+      "games_hit": 16,
+      "line": 11.5,
+      "line_source": "vegas",
+      "line_book": "Fanatics",
+      "line_books": 1,
+      "line_locked": false,
+      "over_odds": "-115",
+      "over_book": "Fanatics",
+      "under_odds": "-115",
+      "under_book": "Fanatics",
+      "ud_line": null,
+      "ud_over_odds": null,
+      "ud_under_odds": null,
+      "vegas_line": 11.5,
+      "vegas_over_odds": "-115",
+      "vegas_under_odds": "-115",
+      "vegas_book": "Fanatics",
+      "vegas_books": 1,
+      "p_hit": 0.551,
+      "ev": 0.031,
+      "breakeven": 0.535,
+      "learn_note": null,
+      "on_hold": false,
+      "hold_reason": null,
+      "injury": null,
+      "grade": "C",
+      "is_valid": false,
+      "is_combo": false,
+      "adaptive_multiplier": 1.0,
+      "zone_details": [
+        "Restricted Area: 32% of FGA \u00d7 z +1.1",
+        "In The Paint (Non-RA): 7% of FGA \u00d7 z -0.2",
+        "Mid-Range: 5% of FGA \u00d7 z +0.2",
+        "Left Corner 3: 4% of FGA \u00d7 z -1.6",
+        "Right Corner 3: 5% of FGA \u00d7 z +0.3",
+        "Above the Break 3: 47% of FGA \u00d7 z +1.1"
+      ],
+      "playtype_details": [
+        "Transition: 29% of poss \u00d7 z +0.9",
+        "Spotup: 44% of poss \u00d7 z +1.0",
+        "Cut: 5% of poss \u00d7 z -0.2",
+        "OffScreen: 5% of poss \u00d7 z -0.5"
+      ],
+      "p_fair": 0.5,
+      "fair_over": 0.5,
+      "fair_books": 1,
+      "fair_basis": "best_pair",
+      "fair_low": 0.5,
+      "fair_high": 0.5,
+      "adjustments": null,
+      "checks": [
+        {
+          "key": "dvp",
+          "label": "Defense vs position",
+          "value": -0.2531,
+          "lean": null,
+          "detail": "DEN allows -0.3 standard deviations of this stat to his position",
+          "counts": false,
+          "weight": 0.0,
+          "score": {
+            "over": 12,
+            "under": 17
+          },
+          "missing": null
+        },
+        {
+          "key": "zones",
+          "label": "Shooting zones",
+          "value": 0.8245,
+          "lean": "over",
+          "detail": "Opponent's defense where he shoots: +0.82 (positive = allows more)",
+          "counts": false,
+          "weight": 0.0,
+          "score": {
+            "over": 27,
+            "under": 4
+          },
+          "missing": null
+        },
+        {
+          "key": "playtypes",
+          "label": "Play types",
+          "value": 0.6682,
+          "lean": "over",
+          "detail": "Opponent's defense how he scores: +0.67 (positive = allows more)",
+          "counts": false,
+          "weight": 0.0,
+          "score": {
+            "over": 25,
+            "under": 5
+          },
+          "missing": null
+        },
+        {
+          "key": "hit_rate",
+          "label": "Hit rate vs the line",
+          "value": -0.1047,
+          "lean": "under",
+          "detail": "Over 11.5 in 7 of 23 games",
+          "counts": true,
+          "weight": 1.47,
+          "score": {
+            "over": 3,
+            "under": 28
+          },
+          "missing": null
+        },
+        {
+          "key": "split",
+          "label": "Home/away split",
+          "value": -0.1212,
+          "lean": "under",
+          "detail": "Over 11.5 in 15 of 46 road games",
+          "counts": true,
+          "weight": 1.43,
+          "score": {
+            "over": 1,
+            "under": 30
+          },
+          "missing": null
+        },
+        {
+          "key": "minutes",
+          "label": "Minutes trend",
+          "value": -6.7806,
+          "lean": "under",
+          "detail": "Last 3 games 18.7 minutes, 25.5 before",
+          "counts": true,
+          "weight": 0.71,
+          "score": {
+            "over": 1,
+            "under": 30
+          },
+          "missing": null
+        },
+        {
+          "key": "similar",
+          "label": "Similar players vs this opponent",
+          "value": -0.0625,
+          "lean": "under",
+          "detail": "Guards vs DEN: over their line in 23 of 54",
+          "counts": true,
+          "weight": 0.08,
+          "score": {
+            "over": 7,
+            "under": 23
+          },
+          "missing": null
+        },
+        {
+          "key": "situation",
+          "label": "Situation",
+          "value": 1.0,
+          "lean": "over",
+          "detail": "1 starter out on his team",
+          "counts": true,
+          "weight": 0.8,
+          "score": {
+            "over": 23,
+            "under": 7
+          },
+          "missing": null
+        }
+      ],
+      "support": {
+        "for": 3.69,
+        "against": 0.8,
+        "net": 2.89,
+        "need": 1
+      },
+      "proj_mu": 9.71,
+      "proj_sd": 5.74,
+      "proj_minutes": 25.1,
+      "proj_dist": "normal",
+      "n_this": 23,
+      "n_last": 69,
+      "weight_this": 0.697,
+      "p_hat": 0.5,
+      "breakeven_price": 0.5349,
+      "market_basis": "best_pair",
+      "consensus_line": null,
+      "consensus_books": null,
+      "line_shopped": false,
+      "alt_line": null,
+      "p_model": 0.6222,
+      "p_market": 0.5,
+      "edge_value": -0.0349,
+      "open_line": 11.5,
+      "line_move": -0.0,
+      "dvp_z": -0.25,
+      "matchup_z": 1.49,
+      "teammate_out": 1,
+      "paused": false,
+      "cap_note": null,
+      "guards": [
+        "books"
+      ],
+      "model_version": "market-2",
+      "is_home": false,
+      "tip_utc": "2026-12-18T02:10:00Z",
+      "spread": 7.0,
+      "published_at": null,
+      "proj_source": null,
+      "proj_mu_box": null,
+      "passing": null
+    },
+    {
+      "player_name": "Nikola Joki\u0107",
+      "team": "DEN",
+      "opponent": "ATL",
+      "position": "C",
+      "stat": "rebounds",
+      "edge": "over",
+      "total_points": 0,
+      "total_conditions": 0,
+      "pass_rate": 0.0,
+      "hitrate": 0.375,
+      "hitrate_source": "gamelog_vs_line",
+      "season_avg": 10.4,
+      "games_played": 24,
+      "games_hit": 9,
+      "line": 11.5,
+      "line_source": "vegas",
+      "line_book": "Fanatics",
+      "line_books": 1,
+      "line_locked": false,
+      "over_odds": "-120",
+      "over_book": "Fanatics",
+      "under_odds": "-110",
+      "under_book": "Fanatics",
+      "ud_line": null,
+      "ud_over_odds": null,
+      "ud_under_odds": null,
+      "vegas_line": 11.5,
+      "vegas_over_odds": "-120",
+      "vegas_under_odds": "-110",
+      "vegas_book": "Fanatics",
+      "vegas_books": 1,
+      "p_hit": 0.53,
+      "ev": -0.028,
+      "breakeven": 0.545,
+      "learn_note": null,
+      "on_hold": false,
+      "hold_reason": null,
+      "injury": null,
+      "grade": "C",
+      "is_valid": false,
+      "is_combo": false,
+      "adaptive_multiplier": 1.0,
+      "zone_details": [],
+      "playtype_details": [],
+      "p_fair": 0.5101,
+      "fair_over": 0.5101,
+      "fair_books": 1,
+      "fair_basis": "best_pair",
+      "fair_low": 0.5101,
+      "fair_high": 0.5101,
+      "adjustments": null,
+      "checks": [
+        {
+          "key": "dvp",
+          "label": "Defense vs position",
+          "value": 1.1389,
+          "lean": "over",
+          "detail": "ATL allows +1.1 standard deviations of this stat to his position",
+          "counts": true,
+          "weight": 1.36,
+          "score": {
+            "over": 26,
+            "under": 4
+          },
+          "missing": null
+        },
+        {
+          "key": "hit_rate",
+          "label": "Hit rate vs the line",
+          "value": -0.0682,
+          "lean": "under",
+          "detail": "Over 11.5 in 9 of 24 games",
+          "counts": true,
+          "weight": 1.42,
+          "score": {
+            "over": 7,
+            "under": 23
+          },
+          "missing": null
+        },
+        {
+          "key": "split",
+          "label": "Home/away split",
+          "value": 0.0806,
+          "lean": "over",
+          "detail": "Over 11.5 in 26 of 42 home games",
+          "counts": true,
+          "weight": 2.0,
+          "score": {
+            "over": 25,
+            "under": 5
+          },
+          "missing": null
+        },
+        {
+          "key": "minutes",
+          "label": "Minutes trend",
+          "value": -5.0822,
+          "lean": "under",
+          "detail": "Last 3 games 31.8 minutes, 36.9 before",
+          "counts": true,
+          "weight": 0.53,
+          "score": {
+            "over": 3,
+            "under": 27
+          },
+          "missing": null
+        },
+        {
+          "key": "similar",
+          "label": "Similar players vs this opponent",
+          "value": 0.0806,
+          "lean": "over",
+          "detail": "Centers vs ATL: over their line in 13 of 21",
+          "counts": true,
+          "weight": 1.09,
+          "score": {
+            "over": 25,
+            "under": 5
+          },
+          "missing": null
+        },
+        {
+          "key": "situation",
+          "label": "Situation",
+          "value": 0.0,
+          "lean": null,
+          "detail": "Normal rest, no starters out",
+          "counts": true,
+          "weight": 0.62,
+          "score": {
+            "over": 15,
+            "under": 15
+          },
+          "missing": null
+        }
+      ],
+      "support": {
+        "for": 4.45,
+        "against": 1.95,
+        "net": 2.5,
+        "need": 2
+      },
+      "proj_mu": 11.63,
+      "proj_sd": 4.41,
+      "proj_minutes": 35.5,
+      "proj_dist": "nb",
+      "n_this": 24,
+      "n_last": 65,
+      "weight_this": 0.706,
+      "p_hat": 0.5101,
+      "breakeven_price": 0.5455,
+      "market_basis": "best_pair",
+      "consensus_line": null,
+      "consensus_books": null,
+      "line_shopped": false,
+      "alt_line": null,
+      "p_model": 0.476,
+      "p_market": 0.5101,
+      "edge_value": -0.0353,
+      "open_line": 11.5,
+      "line_move": 0.0,
+      "dvp_z": 1.14,
+      "matchup_z": null,
+      "teammate_out": 0,
+      "paused": false,
+      "cap_note": null,
+      "guards": [
+        "books"
+      ],
+      "model_version": "market-2",
+      "is_home": true,
+      "tip_utc": "2026-12-18T02:10:00Z",
+      "spread": -7.0,
+      "published_at": null,
+      "proj_source": null,
+      "proj_mu_box": null,
+      "passing": null
+    }
+  ],
+  "hitrate_summary": {
+    "avg": 0.524,
+    "above_threshold": 1,
+    "below_threshold": 2,
+    "unavailable": 0,
+    "threshold": 0.56,
+    "distribution": {
+      "60_plus": 1,
+      "56_to_60": 0,
+      "50_to_56": 1,
+      "below_50": 1
+    }
+  },
+  "learning": {
+    "mode": "shadow",
+    "trusted": false,
+    "trained_at": "2026-12-16T09:34:55Z",
+    "n_rows": 12243,
+    "n_days": 81,
+    "cv": {
+      "scored_rows": 12152,
+      "scored_nights": 78,
+      "logloss": 0.6921,
+      "baseline_logloss": 0.6873,
+      "baseline": "market price",
+      "logloss_vs_average": 0.6926,
+      "logloss_vs_market": 0.6873,
+      "gain": -0.0071,
+      "gain_lower_bound": -0.0072,
+      "effective_rows": 11292.1,
+      "effective_nights": 39.0,
+      "calibration": [
+        {
+          "band": "0%\u201345%",
+          "n": 1983,
+          "predicted": 0.403,
+          "actual": 0.45
+        },
+        {
+          "band": "45%\u201350%",
+          "n": 2918,
+          "predicted": 0.477,
+          "actual": 0.51
+        },
+        {
+          "band": "50%\u201355%",
+          "n": 3261,
+          "predicted": 0.524,
+          "actual": 0.518
+        },
+        {
+          "band": "55%\u201360%",
+          "n": 2194,
+          "predicted": 0.574,
+          "actual": 0.532
+        },
+        {
+          "band": "60%\u2013100%",
+          "n": 1796,
+          "predicted": 0.646,
+          "actual": 0.591
+        }
+      ],
+      "gate_check": {
+        "published_scored": 819,
+        "kept": 326,
+        "demoted": 493,
+        "units_kept": 0.5,
+        "units_demoted": 9.29,
+        "passed": false,
+        "verdict": "cutting -EV picks would have cost units"
+      }
+    },
+    "criteria": {
+      "effective_rows": true,
+      "effective_nights": true,
+      "gain": false,
+      "significant": false,
+      "pick_gate": false
+    },
+    "pass_streak": 0,
+    "factors": [
+      {
+        "feature": "p_market",
+        "label": "the de-vigged market probability of the pick",
+        "weight": 0.151,
+        "effect": "more hits"
+      },
+      {
+        "feature": "is_over",
+        "label": "overs (vs unders)",
+        "weight": -0.056,
+        "effect": "more misses"
+      },
+      {
+        "feature": "log_gp",
+        "label": "games in the hit-rate sample",
+        "weight": 0.045,
+        "effect": "more hits"
+      },
+      {
+        "feature": "implied",
+        "label": "the price's implied probability",
+        "weight": 0.042,
+        "effect": "more hits"
+      },
+      {
+        "feature": "p_model",
+        "label": "the model's probability of the pick",
+        "weight": 0.034,
+        "effect": "more hits"
+      },
+      {
+        "feature": "cushion",
+        "label": "season average vs the line, in the pick's direction",
+        "weight": 0.03,
+        "effect": "more hits"
+      }
+    ],
+    "segments": {
+      "stat": {
+        "assists": {
+          "hits": 1824,
+          "misses": 1633,
+          "rate": 0.528,
+          "n": 3457,
+          "ci": [
+            0.511,
+            0.544
+          ]
+        },
+        "points": {
+          "hits": 1991,
+          "misses": 1962,
+          "rate": 0.504,
+          "n": 3953,
+          "ci": [
+            0.488,
+            0.519
+          ]
+        },
+        "pra": {
+          "hits": 41,
+          "misses": 41,
+          "rate": 0.5,
+          "n": 82,
+          "ci": [
+            0.394,
+            0.606
+          ]
+        },
+        "pts+ast": {
+          "hits": 93,
+          "misses": 80,
+          "rate": 0.538,
+          "n": 173,
+          "ci": [
+            0.463,
+            0.61
+          ]
+        },
+        "pts+reb": {
+          "hits": 112,
+          "misses": 118,
+          "rate": 0.487,
+          "n": 230,
+          "ci": [
+            0.423,
+            0.551
+          ]
+        },
+        "reb+ast": {
+          "hits": 80,
+          "misses": 77,
+          "rate": 0.51,
+          "n": 157,
+          "ci": [
+            0.432,
+            0.587
+          ]
+        },
+        "rebounds": {
+          "hits": 2006,
+          "misses": 1816,
+          "rate": 0.525,
+          "n": 3822,
+          "ci": [
+            0.509,
+            0.541
+          ]
+        }
+      },
+      "edge": {
+        "over": {
+          "hits": 3006,
+          "misses": 3000,
+          "rate": 0.5,
+          "n": 6006,
+          "ci": [
+            0.488,
+            0.513
+          ]
+        },
+        "under": {
+          "hits": 3141,
+          "misses": 2727,
+          "rate": 0.535,
+          "n": 5868,
+          "ci": [
+            0.522,
+            0.548
+          ]
+        }
+      },
+      "price band": {
+        "better than \u2212121": {
+          "hits": 4147,
+          "misses": 4247,
+          "rate": 0.494,
+          "n": 8394,
+          "ci": [
+            0.483,
+            0.505
+          ]
+        },
+        "no price": {
+          "hits": 17,
+          "misses": 13,
+          "rate": 0.567,
+          "n": 30,
+          "ci": [
+            0.392,
+            0.726
+          ]
+        },
+        "\u2212121 or worse": {
+          "hits": 1983,
+          "misses": 1467,
+          "rate": 0.575,
+          "n": 3450,
+          "ci": [
+            0.558,
+            0.591
+          ]
+        }
+      },
+      "books": {
+        "1\u20132 books": {
+          "hits": 434,
+          "misses": 400,
+          "rate": 0.52,
+          "n": 834,
+          "ci": [
+            0.486,
+            0.554
+          ]
+        },
+        "3\u20135 books": {
+          "hits": 2098,
+          "misses": 1870,
+          "rate": 0.529,
+          "n": 3968,
+          "ci": [
+            0.513,
+            0.544
+          ]
+        },
+        "6+ books": {
+          "hits": 3615,
+          "misses": 3457,
+          "rate": 0.511,
+          "n": 7072,
+          "ci": [
+            0.5,
+            0.523
+          ]
+        }
+      },
+      "edge band": {
+        "0\u20131.5 pts": {
+          "hits": 565,
+          "misses": 565,
+          "rate": 0.5,
+          "n": 1130,
+          "ci": [
+            0.471,
+            0.529
+          ]
+        },
+        "1.5\u20133 pts": {
+          "hits": 337,
+          "misses": 329,
+          "rate": 0.506,
+          "n": 666,
+          "ci": [
+            0.468,
+            0.544
+          ]
+        },
+        "3\u20136 pts": {
+          "hits": 453,
+          "misses": 495,
+          "rate": 0.478,
+          "n": 948,
+          "ci": [
+            0.446,
+            0.51
+          ]
+        },
+        "no edge": {
+          "hits": 287,
+          "misses": 275,
+          "rate": 0.511,
+          "n": 562,
+          "ci": [
+            0.469,
+            0.552
+          ]
+        },
+        "\u22640 pts": {
+          "hits": 3974,
+          "misses": 3548,
+          "rate": 0.528,
+          "n": 7522,
+          "ci": [
+            0.517,
+            0.54
+          ]
+        },
+        "\u22656 pts": {
+          "hits": 531,
+          "misses": 515,
+          "rate": 0.508,
+          "n": 1046,
+          "ci": [
+            0.477,
+            0.538
+          ]
+        }
+      },
+      "line size": {
+        ">3.5": {
+          "hits": 4120,
+          "misses": 3968,
+          "rate": 0.509,
+          "n": 8088,
+          "ci": [
+            0.498,
+            0.52
+          ]
+        },
+        "\u22643.5": {
+          "hits": 2027,
+          "misses": 1759,
+          "rate": 0.535,
+          "n": 3786,
+          "ci": [
+            0.519,
+            0.551
+          ]
+        }
+      },
+      "line source": {
+        "Underdog": {
+          "hits": 46,
+          "misses": 46,
+          "rate": 0.5,
+          "n": 92,
+          "ci": [
+            0.4,
+            0.6
+          ]
+        },
+        "sportsbooks": {
+          "hits": 6101,
+          "misses": 5681,
+          "rate": 0.518,
+          "n": 11782,
+          "ci": [
+            0.509,
+            0.527
+          ]
+        }
+      },
+      "hit rate vs line": {
+        "50\u201356%": {
+          "hits": 1149,
+          "misses": 1105,
+          "rate": 0.51,
+          "n": 2254,
+          "ci": [
+            0.489,
+            0.53
+          ]
+        },
+        "<50%": {
+          "hits": 1987,
+          "misses": 2008,
+          "rate": 0.497,
+          "n": 3995,
+          "ci": [
+            0.482,
+            0.513
+          ]
+        },
+        "no line-based hit rate": {
+          "hits": 337,
+          "misses": 356,
+          "rate": 0.486,
+          "n": 693,
+          "ci": [
+            0.449,
+            0.523
+          ]
+        },
+        "\u226556%": {
+          "hits": 2674,
+          "misses": 2258,
+          "rate": 0.542,
+          "n": 4932,
+          "ci": [
+            0.528,
+            0.556
+          ]
+        }
+      },
+      "season average vs line": {
+        "average against the pick": {
+          "hits": 2404,
+          "misses": 2425,
+          "rate": 0.498,
+          "n": 4829,
+          "ci": [
+            0.484,
+            0.512
+          ]
+        },
+        "average favors the pick": {
+          "hits": 3671,
+          "misses": 3228,
+          "rate": 0.532,
+          "n": 6899,
+          "ci": [
+            0.52,
+            0.544
+          ]
+        },
+        "n/a": {
+          "hits": 72,
+          "misses": 74,
+          "rate": 0.493,
+          "n": 146,
+          "ci": [
+            0.413,
+            0.573
+          ]
+        }
+      }
+    },
+    "note": "shadow mode: beats the market price by -0.7% on unseen nights (needs 1%); its EV rule would have cost units on past picks",
+    "base_rate": 0.52,
+    "postmortem": {
+      "date": "2026-12-15",
+      "published": {
+        "total_picks": 6,
+        "hits": 2,
+        "misses": 4,
+        "voided": 0,
+        "units": -2.215
+      },
+      "all_props": {
+        "hits": 37,
+        "misses": 32,
+        "rate": 0.536,
+        "n": 69,
+        "ci": [
+          0.42,
+          0.649
+        ]
+      },
+      "scope": "segments cover every prop with a line that night, not only the published picks",
+      "went_right": [
+        {
+          "segment": "edge band: \u22640 pts",
+          "hits": 35,
+          "misses": 26,
+          "rate": 0.574,
+          "n": 61,
+          "ci": [
+            0.449,
+            0.69
+          ]
+        },
+        {
+          "segment": "season average vs line: average favors the pick",
+          "hits": 24,
+          "misses": 18,
+          "rate": 0.571,
+          "n": 42,
+          "ci": [
+            0.422,
+            0.709
+          ]
+        },
+        {
+          "segment": "hit rate vs line: <50%",
+          "hits": 16,
+          "misses": 12,
+          "rate": 0.571,
+          "n": 28,
+          "ci": [
+            0.391,
+            0.735
+          ]
+        }
+      ],
+      "went_wrong": [
+        {
+          "segment": "edge band: 0\u20131.5 pts",
+          "hits": 1,
+          "misses": 4,
+          "rate": 0.2,
+          "n": 5,
+          "ci": [
+            0.036,
+            0.624
+          ]
+        },
+        {
+          "segment": "books: 1\u20132 books",
+          "hits": 1,
+          "misses": 3,
+          "rate": 0.25,
+          "n": 4,
+          "ci": [
+            0.046,
+            0.699
+          ]
+        },
+        {
+          "segment": "price band: \u2212121 or worse",
+          "hits": 11,
+          "misses": 12,
+          "rate": 0.478,
+          "n": 23,
+          "ci": [
+            0.292,
+            0.67
+          ]
+        }
+      ],
+      "biggest_misses": [
+        {
+          "player": "Sam Merrill",
+          "stat": "points",
+          "edge": "under",
+          "line": 7.5,
+          "actual": 12.0
+        },
+        {
+          "player": "Julian Champagnie",
+          "stat": "points",
+          "edge": "over",
+          "line": 9.5,
+          "actual": 6.0
+        },
+        {
+          "player": "Ja Morant",
+          "stat": "assists",
+          "edge": "over",
+          "line": 6.5,
+          "actual": 4.0
+        },
+        {
+          "player": "Sidy Cissoko",
+          "stat": "points",
+          "edge": "under",
+          "line": 7.5,
+          "actual": 9.0
+        }
+      ],
+      "near_misses": 0,
+      "picks_cut_by_model": 0,
+      "live_model": {
+        "n": 69,
+        "avg_p_on_hits": 0.532,
+        "avg_p_on_misses": 0.536
+      }
+    }
+  },
+  "season_record": {
+    "season": "2026-27",
+    "nights": 51,
+    "hits": 361,
+    "misses": 358,
+    "units": -7.14,
+    "rate": 0.502,
+    "record": "361\u2013358",
+    "voided": 34,
+    "breakeven": 0.524,
+    "min_sample": 8,
+    "segments": {
+      "grade:A": {
+        "label": "Grade A",
+        "hits": 79,
+        "misses": 78,
+        "units": 1.43,
+        "n": 157,
+        "rate": 0.503,
+        "record": "79\u201378"
+      },
+      "side:under": {
+        "label": "Unders",
+        "hits": 163,
+        "misses": 143,
+        "units": 13.54,
+        "n": 306,
+        "rate": 0.533,
+        "record": "163\u2013143"
+      },
+      "kind:single": {
+        "label": "Single stats",
+        "hits": 315,
+        "misses": 309,
+        "units": -1.69,
+        "n": 624,
+        "rate": 0.505,
+        "record": "315\u2013309"
+      },
+      "stat:rebounds": {
+        "label": "Rebounds",
+        "hits": 97,
+        "misses": 103,
+        "units": -8.0,
+        "n": 200,
+        "rate": 0.485,
+        "record": "97\u2013103"
+      },
+      "grade:A+": {
+        "label": "Grade A+",
+        "hits": 148,
+        "misses": 150,
+        "units": -12.02,
+        "n": 298,
+        "rate": 0.497,
+        "record": "148\u2013150"
+      },
+      "stat:assists": {
+        "label": "Assists",
+        "hits": 95,
+        "misses": 93,
+        "units": 1.68,
+        "n": 188,
+        "rate": 0.505,
+        "record": "95\u201393"
+      },
+      "kind:combo": {
+        "label": "Combos",
+        "hits": 46,
+        "misses": 49,
+        "units": -5.46,
+        "n": 95,
+        "rate": 0.484,
+        "record": "46\u201349"
+      },
+      "stat:pts+reb": {
+        "label": "PTS+REB",
+        "hits": 14,
+        "misses": 15,
+        "units": -1.65,
+        "n": 29,
+        "rate": 0.483,
+        "record": "14\u201315"
+      },
+      "stat:reb+ast": {
+        "label": "REB+AST",
+        "hits": 15,
+        "misses": 17,
+        "units": -2.56,
+        "n": 32,
+        "rate": 0.469,
+        "record": "15\u201317"
+      },
+      "side:over": {
+        "label": "Overs",
+        "hits": 198,
+        "misses": 215,
+        "units": -20.68,
+        "n": 413,
+        "rate": 0.479,
+        "record": "198\u2013215"
+      },
+      "stat:points": {
+        "label": "Points",
+        "hits": 123,
+        "misses": 113,
+        "units": 4.64,
+        "n": 236,
+        "rate": 0.521,
+        "record": "123\u2013113"
+      },
+      "stat:pts+ast": {
+        "label": "PTS+AST",
+        "hits": 10,
+        "misses": 13,
+        "units": -3.63,
+        "n": 23,
+        "rate": 0.435,
+        "record": "10\u201313"
+      },
+      "stat:pra": {
+        "label": "PRA",
+        "hits": 7,
+        "misses": 4,
+        "units": 2.38,
+        "n": 11,
+        "rate": 0.636,
+        "record": "7\u20134"
+      },
+      "grade:A-": {
+        "label": "Grade A-",
+        "hits": 15,
+        "misses": 24,
+        "units": -9.31,
+        "n": 39,
+        "rate": 0.385,
+        "record": "15\u201324"
+      },
+      "grade:B+": {
+        "label": "Grade B+",
+        "hits": 59,
+        "misses": 35,
+        "units": 24.99,
+        "n": 94,
+        "rate": 0.628,
+        "record": "59\u201335"
+      },
+      "grade:B": {
+        "label": "Grade B",
+        "hits": 60,
+        "misses": 71,
+        "units": -12.22,
+        "n": 131,
+        "rate": 0.458,
+        "record": "60\u201371"
+      }
+    },
+    "highlights": [
+      {
+        "label": "Grade B+",
+        "hits": 59,
+        "misses": 35,
+        "units": 24.99,
+        "n": 94,
+        "rate": 0.628,
+        "record": "59\u201335"
+      },
+      {
+        "label": "Unders",
+        "hits": 163,
+        "misses": 143,
+        "units": 13.54,
+        "n": 306,
+        "rate": 0.533,
+        "record": "163\u2013143"
+      },
+      {
+        "label": "Points",
+        "hits": 123,
+        "misses": 113,
+        "units": 4.64,
+        "n": 236,
+        "rate": 0.521,
+        "record": "123\u2013113"
+      },
+      {
+        "label": "PRA",
+        "hits": 7,
+        "misses": 4,
+        "units": 2.38,
+        "n": 11,
+        "rate": 0.636,
+        "record": "7\u20134"
+      }
+    ],
+    "best_night": {
+      "date": "2026-11-20",
+      "hits": 11,
+      "misses": 4,
+      "units": 7.91,
+      "rate": 0.733,
+      "record": "11\u20134"
+    },
+    "last_night": {
+      "date": "2026-12-15",
+      "hits": 2,
+      "misses": 4,
+      "units": -2.21,
+      "rate": 0.333,
+      "record": "2\u20134"
+    },
+    "streak": -1,
+    "clv": {
+      "n": 319,
+      "avg_line": 0.009,
+      "beat_close": 0.144,
+      "avg_prob": 0.008
+    }
+  },
+  "model_results": [
+    {
+      "date": "2026-04-08",
+      "total_picks": 7,
+      "hits": 5,
+      "misses": 2,
+      "voided": 1,
+      "units": 2.852
+    },
+    {
+      "date": "2026-04-09",
+      "total_picks": 4,
+      "hits": 2,
+      "misses": 2,
+      "voided": 3,
+      "units": -0.408
+    },
+    {
+      "date": "2026-04-12",
+      "total_picks": 8,
+      "hits": 3,
+      "misses": 5,
+      "voided": 3,
+      "units": -2.212
+    },
+    {
+      "date": "2026-04-15",
+      "total_picks": 0,
+      "hits": 0,
+      "misses": 0,
+      "voided": 0,
+      "units": 0.0
+    },
+    {
+      "date": "2026-04-22",
+      "total_picks": 1,
+      "hits": 0,
+      "misses": 1,
+      "voided": 0,
+      "units": -1.0
+    },
+    {
+      "date": "2026-05-08",
+      "total_picks": 5,
+      "hits": 2,
+      "misses": 3,
+      "voided": 0,
+      "units": -1.057
+    },
+    {
+      "date": "2026-05-26",
+      "total_picks": 1,
+      "hits": 1,
+      "misses": 0,
+      "voided": 0,
+      "units": 0.629
+    },
+    {
+      "date": "2026-06-05",
+      "total_picks": 2,
+      "hits": 2,
+      "misses": 0,
+      "voided": 0,
+      "units": 1.368
+    },
+    {
+      "date": "2026-10-20",
+      "season": "2026-27",
+      "total_picks": 12,
+      "hits": 8,
+      "misses": 4,
+      "voided": 0,
+      "units": 4.0
+    },
+    {
+      "date": "2026-10-21",
+      "season": "2026-27",
+      "total_picks": 34,
+      "hits": 13,
+      "misses": 21,
+      "voided": 2,
+      "units": -7.453
+    },
+    {
+      "date": "2026-10-22",
+      "season": "2026-27",
+      "total_picks": 5,
+      "hits": 2,
+      "misses": 3,
+      "voided": 0,
+      "units": -0.57
+    },
+    {
+      "date": "2026-10-23",
+      "season": "2026-27",
+      "total_picks": 53,
+      "hits": 28,
+      "misses": 25,
+      "voided": 0,
+      "units": -0.704
+    },
+    {
+      "date": "2026-10-24",
+      "season": "2026-27",
+      "total_picks": 32,
+      "hits": 18,
+      "misses": 14,
+      "voided": 0,
+      "units": 3.737
+    },
+    {
+      "date": "2026-10-25",
+      "season": "2026-27",
+      "total_picks": 30,
+      "hits": 14,
+      "misses": 16,
+      "voided": 1,
+      "units": -3.746
+    },
+    {
+      "date": "2026-10-26",
+      "season": "2026-27",
+      "total_picks": 38,
+      "hits": 14,
+      "misses": 24,
+      "voided": 0,
+      "units": -12.279
+    },
+    {
+      "date": "2026-10-27",
+      "season": "2026-27",
+      "total_picks": 12,
+      "hits": 3,
+      "misses": 9,
+      "voided": 0,
+      "units": -6.283,
+      "clv_avg_line": 0.083,
+      "clv_beat": 0.083
+    },
+    {
+      "date": "2026-10-28",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 5,
+      "misses": 10,
+      "voided": 0,
+      "units": -5.444,
+      "clv_avg_line": 0.133,
+      "clv_beat": 0.2
+    },
+    {
+      "date": "2026-10-29",
+      "season": "2026-27",
+      "total_picks": 9,
+      "hits": 4,
+      "misses": 5,
+      "voided": 0,
+      "units": -1.211,
+      "clv_avg_line": 0.444,
+      "clv_beat": 0.222
+    },
+    {
+      "date": "2026-10-30",
+      "season": "2026-27",
+      "total_picks": 13,
+      "hits": 5,
+      "misses": 8,
+      "voided": 2,
+      "units": -3.105,
+      "clv_avg_line": 0.462,
+      "clv_beat": 0.462
+    },
+    {
+      "date": "2026-10-31",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 8,
+      "misses": 7,
+      "voided": 0,
+      "units": 0.702,
+      "clv_avg_line": 0.467,
+      "clv_beat": 0.467
+    },
+    {
+      "date": "2026-11-01",
+      "season": "2026-27",
+      "total_picks": 12,
+      "hits": 6,
+      "misses": 6,
+      "voided": 0,
+      "units": -0.309,
+      "clv_avg_line": 0.0,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-11-02",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 9,
+      "misses": 6,
+      "voided": 0,
+      "units": 3.4,
+      "clv_avg_line": -0.5,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-11-04",
+      "season": "2026-27",
+      "total_picks": 14,
+      "hits": 9,
+      "misses": 5,
+      "voided": 1,
+      "units": 3.396,
+      "clv_avg_line": 0.333,
+      "clv_beat": 0.333
+    },
+    {
+      "date": "2026-11-05",
+      "season": "2026-27",
+      "total_picks": 6,
+      "hits": 2,
+      "misses": 4,
+      "voided": 0,
+      "units": -1.941,
+      "clv_avg_line": 0.0,
+      "clv_beat": 0.333
+    },
+    {
+      "date": "2026-11-06",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 5,
+      "misses": 10,
+      "voided": 0,
+      "units": -5.227,
+      "clv_avg_line": -0.889,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-11-07",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 4,
+      "misses": 11,
+      "voided": 0,
+      "units": -7.728,
+      "clv_avg_line": 0.5,
+      "clv_beat": 0.5
+    },
+    {
+      "date": "2026-11-08",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 11,
+      "misses": 4,
+      "voided": 0,
+      "units": 7.248,
+      "clv_avg_line": 0.0,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-11-09",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 9,
+      "misses": 6,
+      "voided": 0,
+      "units": 2.168,
+      "clv_avg_line": 0.071,
+      "clv_beat": 0.071
+    },
+    {
+      "date": "2026-11-10",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 10,
+      "misses": 5,
+      "voided": 0,
+      "units": 4.922,
+      "clv_avg_line": -0.25,
+      "clv_beat": 0.125
+    },
+    {
+      "date": "2026-11-11",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 8,
+      "misses": 7,
+      "voided": 0,
+      "units": 1.085,
+      "clv_avg_line": 0.2,
+      "clv_beat": 0.2
+    },
+    {
+      "date": "2026-11-12",
+      "season": "2026-27",
+      "total_picks": 12,
+      "hits": 7,
+      "misses": 5,
+      "voided": 0,
+      "units": 1.831,
+      "clv_avg_line": 0.0,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-11-13",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 9,
+      "misses": 6,
+      "voided": 0,
+      "units": 3.262,
+      "clv_avg_line": 0.667,
+      "clv_beat": 0.667
+    },
+    {
+      "date": "2026-11-14",
+      "season": "2026-27",
+      "total_picks": 13,
+      "hits": 4,
+      "misses": 9,
+      "voided": 0,
+      "units": -5.253,
+      "clv_avg_line": -0.692,
+      "clv_beat": 0.077
+    },
+    {
+      "date": "2026-11-15",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 8,
+      "misses": 7,
+      "voided": 0,
+      "units": 0.872,
+      "clv_avg_line": 0.0,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-11-16",
+      "season": "2026-27",
+      "total_picks": 14,
+      "hits": 6,
+      "misses": 8,
+      "voided": 1,
+      "units": -1.823,
+      "clv_avg_line": 0.0,
+      "clv_beat": 0.071
+    },
+    {
+      "date": "2026-11-17",
+      "season": "2026-27",
+      "total_picks": 12,
+      "hits": 5,
+      "misses": 7,
+      "voided": 1,
+      "units": -2.17,
+      "clv_avg_line": -0.083,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-11-18",
+      "season": "2026-27",
+      "total_picks": 12,
+      "hits": 5,
+      "misses": 7,
+      "voided": 3,
+      "units": -2.007,
+      "clv_avg_line": 0.1,
+      "clv_beat": 0.1
+    },
+    {
+      "date": "2026-11-19",
+      "season": "2026-27",
+      "total_picks": 4,
+      "hits": 4,
+      "misses": 0,
+      "voided": 0,
+      "units": 4.219,
+      "clv_avg_line": -0.5,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-11-20",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 11,
+      "misses": 4,
+      "voided": 0,
+      "units": 7.907,
+      "clv_avg_line": -0.2,
+      "clv_beat": 0.133
+    },
+    {
+      "date": "2026-11-21",
+      "season": "2026-27",
+      "total_picks": 8,
+      "hits": 5,
+      "misses": 3,
+      "voided": 0,
+      "units": 2.043,
+      "clv_avg_line": -0.143,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-11-22",
+      "season": "2026-27",
+      "total_picks": 11,
+      "hits": 8,
+      "misses": 3,
+      "voided": 0,
+      "units": 5.141,
+      "clv_avg_line": -0.273,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-11-23",
+      "season": "2026-27",
+      "total_picks": 0,
+      "hits": 0,
+      "misses": 0,
+      "voided": 15,
+      "units": 0.0
+    },
+    {
+      "date": "2026-11-24",
+      "season": "2026-27",
+      "total_picks": 8,
+      "hits": 4,
+      "misses": 4,
+      "voided": 0,
+      "units": -0.313,
+      "clv_avg_line": 0.125,
+      "clv_beat": 0.25
+    },
+    {
+      "date": "2026-11-25",
+      "season": "2026-27",
+      "total_picks": 14,
+      "hits": 8,
+      "misses": 6,
+      "voided": 1,
+      "units": 1.93,
+      "clv_avg_line": 0.143,
+      "clv_beat": 0.143
+    },
+    {
+      "date": "2026-11-27",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 9,
+      "misses": 6,
+      "voided": 0,
+      "units": 2.769,
+      "clv_avg_line": 0.067,
+      "clv_beat": 0.133
+    },
+    {
+      "date": "2026-11-28",
+      "season": "2026-27",
+      "total_picks": 6,
+      "hits": 4,
+      "misses": 2,
+      "voided": 0,
+      "units": 1.753,
+      "clv_avg_line": 0.167,
+      "clv_beat": 0.167
+    },
+    {
+      "date": "2026-11-29",
+      "season": "2026-27",
+      "total_picks": 14,
+      "hits": 8,
+      "misses": 6,
+      "voided": 1,
+      "units": 2.607,
+      "clv_avg_line": -0.071,
+      "clv_beat": 0.071
+    },
+    {
+      "date": "2026-11-30",
+      "season": "2026-27",
+      "total_picks": 13,
+      "hits": 8,
+      "misses": 5,
+      "voided": 1,
+      "units": 2.675,
+      "clv_avg_line": -0.125,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-12-02",
+      "season": "2026-27",
+      "total_picks": 14,
+      "hits": 4,
+      "misses": 10,
+      "voided": 1,
+      "units": -5.72
+    },
+    {
+      "date": "2026-12-03",
+      "season": "2026-27",
+      "total_picks": 9,
+      "hits": 4,
+      "misses": 5,
+      "voided": 0,
+      "units": -0.629
+    },
+    {
+      "date": "2026-12-04",
+      "season": "2026-27",
+      "total_picks": 6,
+      "hits": 3,
+      "misses": 3,
+      "voided": 0,
+      "units": -0.181,
+      "clv_avg_line": 0.0,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-12-05",
+      "season": "2026-27",
+      "total_picks": 6,
+      "hits": 2,
+      "misses": 4,
+      "voided": 0,
+      "units": -1.965,
+      "clv_avg_line": 0.0,
+      "clv_beat": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 8,
+      "misses": 7,
+      "voided": 0,
+      "units": 1.002,
+      "clv_avg_line": 0.077,
+      "clv_beat": 0.077
+    },
+    {
+      "date": "2026-12-07",
+      "season": "2026-27",
+      "total_picks": 6,
+      "hits": 4,
+      "misses": 2,
+      "voided": 1,
+      "units": 1.721
+    },
+    {
+      "date": "2026-12-08",
+      "season": "2026-27",
+      "total_picks": 6,
+      "hits": 5,
+      "misses": 1,
+      "voided": 0,
+      "units": 4.38,
+      "clv_avg_line": 0.0,
+      "clv_beat": 0.167
+    },
+    {
+      "date": "2026-12-10",
+      "season": "2026-27",
+      "total_picks": 15,
+      "hits": 5,
+      "misses": 10,
+      "voided": 0,
+      "units": -5.138
+    },
+    {
+      "date": "2026-12-11",
+      "season": "2026-27",
+      "total_picks": 3,
+      "hits": 1,
+      "misses": 2,
+      "voided": 0,
+      "units": -0.9
+    },
+    {
+      "date": "2026-12-12",
+      "season": "2026-27",
+      "total_picks": 14,
+      "hits": 6,
+      "misses": 8,
+      "voided": 1,
+      "units": -2.726
+    },
+    {
+      "date": "2026-12-14",
+      "season": "2026-27",
+      "total_picks": 13,
+      "hits": 9,
+      "misses": 4,
+      "voided": 2,
+      "units": 5.128
+    },
+    {
+      "date": "2026-12-15",
+      "season": "2026-27",
+      "total_picks": 6,
+      "hits": 2,
+      "misses": 4,
+      "voided": 0,
+      "units": -2.215
+    }
+  ]
+}
