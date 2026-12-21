@@ -86831,59 +86831,59 @@
   "learning": {
     "mode": "shadow",
     "trusted": false,
-    "trained_at": "2026-12-20T09:34:39Z",
-    "n_rows": 13301,
-    "n_days": 85,
+    "trained_at": "2026-12-21T09:34:55Z",
+    "n_rows": 13626,
+    "n_days": 86,
     "cv": {
-      "scored_rows": 13210,
-      "scored_nights": 82,
-      "logloss": 0.6917,
-      "baseline_logloss": 0.6875,
+      "scored_rows": 13535,
+      "scored_nights": 83,
+      "logloss": 0.692,
+      "baseline_logloss": 0.6877,
       "baseline": "market price",
-      "logloss_vs_average": 0.6924,
-      "logloss_vs_market": 0.6875,
-      "gain": -0.0061,
-      "gain_lower_bound": -0.0063,
-      "effective_rows": 12150.4,
-      "effective_nights": 40.6,
+      "logloss_vs_average": 0.6925,
+      "logloss_vs_market": 0.6877,
+      "gain": -0.0063,
+      "gain_lower_bound": -0.0064,
+      "effective_rows": 12411.6,
+      "effective_nights": 41.3,
       "calibration": [
         {
           "band": "0%\u201345%",
-          "n": 2050,
+          "n": 2071,
           "predicted": 0.403,
-          "actual": 0.449
+          "actual": 0.448
         },
         {
           "band": "45%\u201350%",
-          "n": 3127,
+          "n": 3175,
           "predicted": 0.477,
           "actual": 0.511
         },
         {
           "band": "50%\u201355%",
-          "n": 3621,
+          "n": 3740,
           "predicted": 0.524,
-          "actual": 0.523
+          "actual": 0.52
         },
         {
           "band": "55%\u201360%",
-          "n": 2470,
+          "n": 2569,
           "predicted": 0.574,
-          "actual": 0.529
+          "actual": 0.527
         },
         {
           "band": "60%\u2013100%",
-          "n": 1942,
-          "predicted": 0.645,
-          "actual": 0.594
+          "n": 1980,
+          "predicted": 0.644,
+          "actual": 0.591
         }
       ],
       "gate_check": {
-        "published_scored": 869,
-        "kept": 369,
-        "demoted": 500,
-        "units_kept": -8.87,
-        "units_demoted": 8.23,
+        "published_scored": 883,
+        "kept": 379,
+        "demoted": 504,
+        "units_kept": -7.05,
+        "units_demoted": 10.43,
         "passed": false,
         "verdict": "cutting -EV picks would have cost units"
       }
@@ -86900,70 +86900,70 @@
       {
         "feature": "p_market",
         "label": "the de-vigged market probability of the pick",
-        "weight": 0.13,
+        "weight": 0.139,
         "effect": "more hits"
       },
       {
         "feature": "log_minutes",
         "label": "projected minutes",
-        "weight": -0.07,
+        "weight": -0.079,
         "effect": "more misses"
       },
       {
         "feature": "implied",
         "label": "the price's implied probability",
-        "weight": 0.056,
+        "weight": 0.049,
         "effect": "more hits"
       },
       {
         "feature": "is_over",
         "label": "overs (vs unders)",
-        "weight": -0.054,
+        "weight": -0.045,
         "effect": "more misses"
       },
       {
         "feature": "log_gp",
         "label": "games in the hit-rate sample",
-        "weight": 0.042,
+        "weight": 0.035,
         "effect": "more hits"
       },
       {
         "feature": "p_model",
         "label": "the model's probability of the pick",
-        "weight": 0.03,
+        "weight": 0.029,
         "effect": "more hits"
       }
     ],
     "segments": {
       "stat": {
         "assists": {
-          "hits": 1996,
-          "misses": 1792,
-          "rate": 0.527,
-          "n": 3788,
+          "hits": 2042,
+          "misses": 1827,
+          "rate": 0.528,
+          "n": 3869,
           "ci": [
-            0.511,
+            0.512,
             0.543
           ]
         },
         "points": {
-          "hits": 2201,
-          "misses": 2117,
-          "rate": 0.51,
-          "n": 4318,
+          "hits": 2236,
+          "misses": 2170,
+          "rate": 0.507,
+          "n": 4406,
           "ci": [
-            0.495,
-            0.525
+            0.493,
+            0.522
           ]
         },
         "pra": {
-          "hits": 41,
-          "misses": 41,
-          "rate": 0.5,
-          "n": 82,
+          "hits": 40,
+          "misses": 38,
+          "rate": 0.513,
+          "n": 78,
           "ci": [
-            0.394,
-            0.606
+            0.404,
+            0.621
           ]
         },
         "pts+ast": {
@@ -86997,47 +86997,47 @@
           ]
         },
         "rebounds": {
-          "hits": 2194,
-          "misses": 1990,
-          "rate": 0.524,
-          "n": 4184,
+          "hits": 2227,
+          "misses": 2040,
+          "rate": 0.522,
+          "n": 4267,
           "ci": [
-            0.509,
-            0.539
+            0.507,
+            0.537
           ]
         }
       },
       "edge": {
         "over": {
-          "hits": 3242,
-          "misses": 3224,
-          "rate": 0.501,
-          "n": 6466,
+          "hits": 3276,
+          "misses": 3255,
+          "rate": 0.502,
+          "n": 6531,
           "ci": [
             0.489,
             0.514
           ]
         },
         "under": {
-          "hits": 3475,
-          "misses": 2991,
-          "rate": 0.537,
-          "n": 6466,
+          "hits": 3554,
+          "misses": 3095,
+          "rate": 0.535,
+          "n": 6649,
           "ci": [
-            0.525,
-            0.55
+            0.523,
+            0.546
           ]
         }
       },
       "price band": {
         "better than \u2212121": {
-          "hits": 4511,
-          "misses": 4579,
+          "hits": 4590,
+          "misses": 4672,
           "rate": 0.496,
-          "n": 9090,
+          "n": 9262,
           "ci": [
-            0.486,
-            0.507
+            0.485,
+            0.506
           ]
         },
         "no price": {
@@ -87051,57 +87051,57 @@
           ]
         },
         "\u2212121 or worse": {
-          "hits": 2189,
-          "misses": 1623,
-          "rate": 0.574,
-          "n": 3812,
+          "hits": 2223,
+          "misses": 1665,
+          "rate": 0.572,
+          "n": 3888,
           "ci": [
-            0.558,
-            0.59
+            0.556,
+            0.587
           ]
         }
       },
       "books": {
         "1\u20132 books": {
-          "hits": 451,
-          "misses": 414,
-          "rate": 0.521,
-          "n": 865,
+          "hits": 421,
+          "misses": 382,
+          "rate": 0.524,
+          "n": 803,
           "ci": [
-            0.488,
-            0.555
+            0.49,
+            0.559
           ]
         },
         "3\u20135 books": {
-          "hits": 2193,
-          "misses": 1959,
-          "rate": 0.528,
-          "n": 4152,
+          "hits": 2252,
+          "misses": 2032,
+          "rate": 0.526,
+          "n": 4284,
           "ci": [
-            0.513,
-            0.543
+            0.511,
+            0.541
           ]
         },
         "6+ books": {
-          "hits": 4073,
-          "misses": 3842,
-          "rate": 0.515,
-          "n": 7915,
+          "hits": 4157,
+          "misses": 3936,
+          "rate": 0.514,
+          "n": 8093,
           "ci": [
-            0.504,
-            0.526
+            0.503,
+            0.525
           ]
         }
       },
       "edge band": {
         "0\u20131.5 pts": {
-          "hits": 586,
-          "misses": 601,
-          "rate": 0.494,
-          "n": 1187,
+          "hits": 593,
+          "misses": 610,
+          "rate": 0.493,
+          "n": 1203,
           "ci": [
             0.465,
-            0.522
+            0.521
           ]
         },
         "1.5\u20133 pts": {
@@ -87125,23 +87125,23 @@
           ]
         },
         "no edge": {
-          "hits": 287,
-          "misses": 276,
-          "rate": 0.51,
-          "n": 563,
+          "hits": 250,
+          "misses": 236,
+          "rate": 0.514,
+          "n": 486,
           "ci": [
-            0.469,
-            0.551
+            0.47,
+            0.559
           ]
         },
         "\u22640 pts": {
-          "hits": 4513,
-          "misses": 3994,
-          "rate": 0.531,
-          "n": 8507,
+          "hits": 4656,
+          "misses": 4160,
+          "rate": 0.528,
+          "n": 8816,
           "ci": [
-            0.52,
-            0.541
+            0.518,
+            0.539
           ]
         },
         "\u22656 pts": {
@@ -87157,109 +87157,109 @@
       },
       "line size": {
         ">3.5": {
-          "hits": 4505,
-          "misses": 4274,
-          "rate": 0.513,
-          "n": 8779,
+          "hits": 4576,
+          "misses": 4363,
+          "rate": 0.512,
+          "n": 8939,
           "ci": [
-            0.503,
-            0.524
+            0.502,
+            0.522
           ]
         },
         "\u22643.5": {
-          "hits": 2212,
-          "misses": 1941,
-          "rate": 0.533,
-          "n": 4153,
+          "hits": 2254,
+          "misses": 1987,
+          "rate": 0.531,
+          "n": 4241,
           "ci": [
-            0.517,
-            0.548
+            0.516,
+            0.546
           ]
         }
       },
       "line source": {
         "Underdog": {
-          "hits": 46,
-          "misses": 46,
-          "rate": 0.5,
-          "n": 92,
+          "hits": 9,
+          "misses": 6,
+          "rate": 0.6,
+          "n": 15,
           "ci": [
-            0.4,
-            0.6
+            0.357,
+            0.802
           ]
         },
         "sportsbooks": {
-          "hits": 6671,
-          "misses": 6169,
-          "rate": 0.52,
-          "n": 12840,
+          "hits": 6821,
+          "misses": 6344,
+          "rate": 0.518,
+          "n": 13165,
           "ci": [
-            0.511,
-            0.528
+            0.51,
+            0.527
           ]
         }
       },
       "hit rate vs line": {
         "50\u201356%": {
-          "hits": 1269,
-          "misses": 1212,
+          "hits": 1311,
+          "misses": 1257,
           "rate": 0.511,
-          "n": 2481,
+          "n": 2568,
           "ci": [
-            0.492,
-            0.531
+            0.491,
+            0.53
           ]
         },
         "<50%": {
-          "hits": 2146,
-          "misses": 2172,
+          "hits": 2189,
+          "misses": 2219,
           "rate": 0.497,
-          "n": 4318,
+          "n": 4408,
           "ci": [
             0.482,
-            0.512
+            0.511
           ]
         },
         "no line-based hit rate": {
-          "hits": 337,
-          "misses": 356,
-          "rate": 0.486,
-          "n": 693,
+          "hits": 300,
+          "misses": 316,
+          "rate": 0.487,
+          "n": 616,
           "ci": [
-            0.449,
-            0.523
+            0.448,
+            0.526
           ]
         },
         "\u226556%": {
-          "hits": 2965,
-          "misses": 2475,
-          "rate": 0.545,
-          "n": 5440,
+          "hits": 3030,
+          "misses": 2558,
+          "rate": 0.542,
+          "n": 5588,
           "ci": [
-            0.532,
-            0.558
+            0.529,
+            0.555
           ]
         }
       },
       "season average vs line": {
         "average against the pick": {
-          "hits": 2629,
-          "misses": 2626,
-          "rate": 0.5,
-          "n": 5255,
+          "hits": 2667,
+          "misses": 2679,
+          "rate": 0.499,
+          "n": 5346,
           "ci": [
-            0.487,
-            0.514
+            0.485,
+            0.512
           ]
         },
         "average favors the pick": {
-          "hits": 4016,
-          "misses": 3515,
-          "rate": 0.533,
-          "n": 7531,
+          "hits": 4091,
+          "misses": 3597,
+          "rate": 0.532,
+          "n": 7688,
           "ci": [
-            0.522,
-            0.545
+            0.521,
+            0.543
           ]
         },
         "n/a": {
@@ -87275,171 +87275,127 @@
       }
     },
     "note": "shadow mode: beats the market price by -0.6% on unseen nights (needs 1%); its EV rule would have cost units on past picks",
-    "base_rate": 0.522,
+    "base_rate": 0.52,
     "postmortem": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "published": {
-        "total_picks": 12,
-        "hits": 7,
+        "total_picks": 14,
+        "hits": 9,
         "misses": 5,
-        "voided": 0,
-        "units": 1.961
+        "voided": 1,
+        "units": 4.016
       },
       "all_props": {
-        "hits": 68,
-        "misses": 65,
-        "rate": 0.511,
-        "n": 133,
+        "hits": 150,
+        "misses": 175,
+        "rate": 0.462,
+        "n": 325,
         "ci": [
-          0.427,
-          0.595
+          0.408,
+          0.516
         ]
       },
       "scope": "segments cover every prop with a line that night, not only the published picks",
       "went_right": [
         {
           "segment": "stat: assists",
-          "hits": 25,
-          "misses": 18,
-          "rate": 0.581,
-          "n": 43,
+          "hits": 53,
+          "misses": 47,
+          "rate": 0.53,
+          "n": 100,
           "ci": [
             0.433,
-            0.716
-          ]
-        },
-        {
-          "segment": "hit rate vs line: \u226556%",
-          "hits": 39,
-          "misses": 29,
-          "rate": 0.574,
-          "n": 68,
-          "ci": [
-            0.455,
-            0.684
-          ]
-        },
-        {
-          "segment": "line size: \u22643.5",
-          "hits": 26,
-          "misses": 23,
-          "rate": 0.531,
-          "n": 49,
-          "ci": [
-            0.394,
-            0.663
+            0.625
           ]
         }
       ],
       "went_wrong": [
         {
-          "segment": "books: 1\u20132 books",
-          "hits": 3,
-          "misses": 5,
-          "rate": 0.375,
-          "n": 8,
+          "segment": "stat: points",
+          "hits": 47,
+          "misses": 67,
+          "rate": 0.412,
+          "n": 114,
           "ci": [
-            0.137,
-            0.694
+            0.326,
+            0.504
           ]
         },
         {
-          "segment": "hit rate vs line: <50%",
-          "hits": 18,
-          "misses": 23,
+          "segment": "edge band: 0\u20131.5 pts",
+          "hits": 7,
+          "misses": 9,
+          "rate": 0.438,
+          "n": 16,
+          "ci": [
+            0.231,
+            0.668
+          ]
+        },
+        {
+          "segment": "hit rate vs line: \u226556%",
+          "hits": 65,
+          "misses": 83,
           "rate": 0.439,
-          "n": 41,
+          "n": 148,
           "ci": [
-            0.299,
-            0.59
-          ]
-        },
-        {
-          "segment": "hit rate vs line: 50\u201356%",
-          "hits": 11,
-          "misses": 13,
-          "rate": 0.458,
-          "n": 24,
-          "ci": [
-            0.279,
-            0.649
+            0.362,
+            0.52
           ]
         }
       ],
       "biggest_misses": [
         {
-          "player": "Naz Reid",
+          "player": "Giannis Antetokounmpo",
           "stat": "points",
           "edge": "under",
-          "line": 17.5,
-          "actual": 28.0
+          "line": 27.5,
+          "actual": 33.0
         },
         {
-          "player": "Jrue Holiday",
-          "stat": "points",
+          "player": "Trey Murphy III",
+          "stat": "rebounds",
           "edge": "over",
-          "line": 10.5,
+          "line": 4.5,
+          "actual": 0.0
+        },
+        {
+          "player": "AJ Dybantsa",
+          "stat": "rebounds",
+          "edge": "under",
+          "line": 6.5,
           "actual": 9.0
         },
         {
-          "player": "Anthony Black",
+          "player": "Derrick White",
+          "stat": "assists",
+          "edge": "under",
+          "line": 4.5,
+          "actual": 7.0
+        },
+        {
+          "player": "Dylan Harper",
           "stat": "rebounds",
           "edge": "under",
           "line": 4.5,
-          "actual": 5.0
-        },
-        {
-          "player": "Dyson Daniels",
-          "stat": "rebounds",
-          "edge": "under",
-          "line": 8.5,
-          "actual": 9.0
-        },
-        {
-          "player": "Walker Kessler",
-          "stat": "points",
-          "edge": "under",
-          "line": 11.5,
-          "actual": 12.0
+          "actual": 7.0
         }
       ],
-      "near_misses": 3,
+      "near_misses": 0,
       "picks_cut_by_model": 0,
       "published_segments": {
         "stat": {
           "assists": {
-            "hits": 1,
-            "misses": 0,
-            "rate": 1.0,
-            "n": 1,
+            "hits": 3,
+            "misses": 1,
+            "rate": 0.75,
+            "n": 4,
             "ci": [
-              0.207,
-              1.0
+              0.301,
+              0.954
             ]
           },
           "points": {
-            "hits": 3,
-            "misses": 3,
-            "rate": 0.5,
-            "n": 6,
-            "ci": [
-              0.188,
-              0.812
-            ]
-          },
-          "rebounds": {
-            "hits": 3,
-            "misses": 2,
-            "rate": 0.6,
-            "n": 5,
-            "ci": [
-              0.231,
-              0.882
-            ]
-          }
-        },
-        "edge": {
-          "over": {
             "hits": 2,
             "misses": 1,
             "rate": 0.667,
@@ -87447,6 +87403,28 @@
             "ci": [
               0.208,
               0.939
+            ]
+          },
+          "rebounds": {
+            "hits": 4,
+            "misses": 3,
+            "rate": 0.571,
+            "n": 7,
+            "ci": [
+              0.25,
+              0.842
+            ]
+          }
+        },
+        "edge": {
+          "over": {
+            "hits": 4,
+            "misses": 1,
+            "rate": 0.8,
+            "n": 5,
+            "ci": [
+              0.376,
+              0.964
             ]
           },
           "under": {
@@ -87462,18 +87440,96 @@
         },
         "price band": {
           "better than \u2212121": {
-            "hits": 7,
+            "hits": 8,
             "misses": 5,
-            "rate": 0.583,
-            "n": 12,
+            "rate": 0.615,
+            "n": 13,
             "ci": [
-              0.32,
-              0.807
+              0.355,
+              0.823
+            ]
+          },
+          "\u2212121 or worse": {
+            "hits": 1,
+            "misses": 0,
+            "rate": 1.0,
+            "n": 1,
+            "ci": [
+              0.207,
+              1.0
             ]
           }
         },
         "books": {
           "3\u20135 books": {
+            "hits": 6,
+            "misses": 3,
+            "rate": 0.667,
+            "n": 9,
+            "ci": [
+              0.354,
+              0.879
+            ]
+          },
+          "6+ books": {
+            "hits": 3,
+            "misses": 2,
+            "rate": 0.6,
+            "n": 5,
+            "ci": [
+              0.231,
+              0.882
+            ]
+          }
+        },
+        "edge band": {
+          "0\u20131.5 pts": {
+            "hits": 3,
+            "misses": 2,
+            "rate": 0.6,
+            "n": 5,
+            "ci": [
+              0.231,
+              0.882
+            ]
+          },
+          "\u22640 pts": {
+            "hits": 6,
+            "misses": 3,
+            "rate": 0.667,
+            "n": 9,
+            "ci": [
+              0.354,
+              0.879
+            ]
+          }
+        },
+        "line size": {
+          ">3.5": {
+            "hits": 9,
+            "misses": 5,
+            "rate": 0.643,
+            "n": 14,
+            "ci": [
+              0.388,
+              0.837
+            ]
+          }
+        },
+        "line source": {
+          "sportsbooks": {
+            "hits": 9,
+            "misses": 5,
+            "rate": 0.643,
+            "n": 14,
+            "ci": [
+              0.388,
+              0.837
+            ]
+          }
+        },
+        "hit rate vs line": {
+          "50\u201356%": {
             "hits": 2,
             "misses": 0,
             "rate": 1.0,
@@ -87483,182 +87539,104 @@
               1.0
             ]
           },
-          "6+ books": {
-            "hits": 5,
-            "misses": 5,
-            "rate": 0.5,
-            "n": 10,
-            "ci": [
-              0.237,
-              0.763
-            ]
-          }
-        },
-        "edge band": {
-          "1.5\u20133 pts": {
-            "hits": 1,
-            "misses": 0,
-            "rate": 1.0,
-            "n": 1,
-            "ci": [
-              0.207,
-              1.0
-            ]
-          },
-          "\u22640 pts": {
-            "hits": 6,
-            "misses": 5,
-            "rate": 0.545,
-            "n": 11,
-            "ci": [
-              0.28,
-              0.787
-            ]
-          }
-        },
-        "line size": {
-          ">3.5": {
-            "hits": 6,
-            "misses": 5,
-            "rate": 0.545,
-            "n": 11,
-            "ci": [
-              0.28,
-              0.787
-            ]
-          },
-          "\u22643.5": {
-            "hits": 1,
-            "misses": 0,
-            "rate": 1.0,
-            "n": 1,
-            "ci": [
-              0.207,
-              1.0
-            ]
-          }
-        },
-        "line source": {
-          "sportsbooks": {
-            "hits": 7,
-            "misses": 5,
-            "rate": 0.583,
-            "n": 12,
-            "ci": [
-              0.32,
-              0.807
-            ]
-          }
-        },
-        "hit rate vs line": {
-          "50\u201356%": {
-            "hits": 0,
-            "misses": 1,
-            "rate": 0.0,
-            "n": 1,
-            "ci": [
-              0.0,
-              0.793
-            ]
-          },
           "<50%": {
-            "hits": 2,
-            "misses": 2,
-            "rate": 0.5,
-            "n": 4,
+            "hits": 1,
+            "misses": 4,
+            "rate": 0.2,
+            "n": 5,
             "ci": [
-              0.15,
-              0.85
+              0.036,
+              0.624
             ]
           },
           "\u226556%": {
-            "hits": 5,
-            "misses": 2,
-            "rate": 0.714,
+            "hits": 6,
+            "misses": 1,
+            "rate": 0.857,
             "n": 7,
             "ci": [
-              0.359,
-              0.918
+              0.487,
+              0.974
             ]
           }
         },
         "season average vs line": {
           "average against the pick": {
-            "hits": 2,
-            "misses": 2,
+            "hits": 3,
+            "misses": 3,
             "rate": 0.5,
-            "n": 4,
+            "n": 6,
             "ci": [
-              0.15,
-              0.85
+              0.188,
+              0.812
             ]
           },
           "average favors the pick": {
-            "hits": 5,
-            "misses": 3,
-            "rate": 0.625,
+            "hits": 6,
+            "misses": 2,
+            "rate": 0.75,
             "n": 8,
             "ci": [
-              0.306,
-              0.863
+              0.409,
+              0.929
             ]
           }
         }
       },
       "live_model": {
-        "n": 133,
-        "avg_p_on_hits": 0.536,
-        "avg_p_on_misses": 0.546
+        "n": 325,
+        "avg_p_on_hits": 0.542,
+        "avg_p_on_misses": 0.536
       }
     }
   },
   "season_record": {
     "season": "2026-27",
-    "nights": 55,
-    "hits": 381,
-    "misses": 388,
-    "units": -17.58,
-    "rate": 0.495,
-    "record": "381\u2013388",
-    "voided": 35,
+    "nights": 56,
+    "hits": 390,
+    "misses": 393,
+    "units": -13.56,
+    "rate": 0.498,
+    "record": "390\u2013393",
+    "voided": 36,
     "breakeven": 0.524,
     "min_sample": 8,
     "segments": {
       "grade:A": {
         "label": "Grade A",
-        "hits": 82,
-        "misses": 85,
-        "units": -2.25,
-        "n": 167,
+        "hits": 83,
+        "misses": 86,
+        "units": -2.28,
+        "n": 169,
         "rate": 0.491,
-        "record": "82\u201385"
+        "record": "83\u201386"
       },
       "side:under": {
         "label": "Unders",
-        "hits": 174,
-        "misses": 160,
-        "units": 7.62,
-        "n": 334,
-        "rate": 0.521,
-        "record": "174\u2013160"
+        "hits": 179,
+        "misses": 164,
+        "units": 8.47,
+        "n": 343,
+        "rate": 0.522,
+        "record": "179\u2013164"
       },
       "kind:single": {
         "label": "Single stats",
-        "hits": 335,
-        "misses": 339,
-        "units": -12.12,
-        "n": 674,
-        "rate": 0.497,
-        "record": "335\u2013339"
+        "hits": 344,
+        "misses": 344,
+        "units": -8.1,
+        "n": 688,
+        "rate": 0.5,
+        "record": "344\u2013344"
       },
       "stat:rebounds": {
         "label": "Rebounds",
-        "hits": 106,
-        "misses": 111,
-        "units": -6.8,
-        "n": 217,
-        "rate": 0.488,
-        "record": "106\u2013111"
+        "hits": 110,
+        "misses": 114,
+        "units": -6.07,
+        "n": 224,
+        "rate": 0.491,
+        "record": "110\u2013114"
       },
       "grade:A+": {
         "label": "Grade A+",
@@ -87671,12 +87649,12 @@
       },
       "stat:assists": {
         "label": "Assists",
-        "hits": 99,
-        "misses": 99,
-        "units": -0.56,
-        "n": 198,
-        "rate": 0.5,
-        "record": "99\u201399"
+        "hits": 102,
+        "misses": 100,
+        "units": 1.71,
+        "n": 202,
+        "rate": 0.505,
+        "record": "102\u2013100"
       },
       "kind:combo": {
         "label": "Combos",
@@ -87707,21 +87685,21 @@
       },
       "side:over": {
         "label": "Overs",
-        "hits": 207,
-        "misses": 228,
-        "units": -25.2,
-        "n": 435,
-        "rate": 0.476,
-        "record": "207\u2013228"
+        "hits": 211,
+        "misses": 229,
+        "units": -22.03,
+        "n": 440,
+        "rate": 0.48,
+        "record": "211\u2013229"
       },
       "stat:points": {
         "label": "Points",
-        "hits": 130,
-        "misses": 129,
-        "units": -4.76,
-        "n": 259,
-        "rate": 0.502,
-        "record": "130\u2013129"
+        "hits": 132,
+        "misses": 130,
+        "units": -3.74,
+        "n": 262,
+        "rate": 0.504,
+        "record": "132\u2013130"
       },
       "stat:pts+ast": {
         "label": "PTS+AST",
@@ -87752,41 +87730,41 @@
       },
       "grade:B+": {
         "label": "Grade B+",
-        "hits": 61,
-        "misses": 47,
-        "units": 14.8,
-        "n": 108,
-        "rate": 0.565,
-        "record": "61\u201347"
+        "hits": 64,
+        "misses": 49,
+        "units": 15.93,
+        "n": 113,
+        "rate": 0.566,
+        "record": "64\u201349"
       },
       "grade:B": {
         "label": "Grade B",
-        "hits": 72,
-        "misses": 80,
-        "units": -9.45,
-        "n": 152,
-        "rate": 0.474,
-        "record": "72\u201380"
+        "hits": 77,
+        "misses": 82,
+        "units": -6.54,
+        "n": 159,
+        "rate": 0.484,
+        "record": "77\u201382"
       }
     },
     "highlights": [
       {
         "label": "Grade B+",
-        "hits": 61,
-        "misses": 47,
-        "units": 14.8,
-        "n": 108,
-        "rate": 0.565,
-        "record": "61\u201347"
+        "hits": 64,
+        "misses": 49,
+        "units": 15.93,
+        "n": 113,
+        "rate": 0.566,
+        "record": "64\u201349"
       },
       {
         "label": "Unders",
-        "hits": 174,
-        "misses": 160,
-        "units": 7.62,
-        "n": 334,
-        "rate": 0.521,
-        "record": "174\u2013160"
+        "hits": 179,
+        "misses": 164,
+        "units": 8.47,
+        "n": 343,
+        "rate": 0.522,
+        "record": "179\u2013164"
       },
       {
         "label": "PRA",
@@ -87796,6 +87774,15 @@
         "n": 11,
         "rate": 0.636,
         "record": "7\u20134"
+      },
+      {
+        "label": "Assists",
+        "hits": 102,
+        "misses": 100,
+        "units": 1.71,
+        "n": 202,
+        "rate": 0.505,
+        "record": "102\u2013100"
       }
     ],
     "best_night": {
@@ -87807,19 +87794,19 @@
       "record": "11\u20134"
     },
     "last_night": {
-      "date": "2026-12-19",
-      "hits": 7,
+      "date": "2026-12-20",
+      "hits": 9,
       "misses": 5,
-      "units": 1.96,
-      "rate": 0.583,
-      "record": "7\u20135"
+      "units": 4.02,
+      "rate": 0.643,
+      "record": "9\u20135"
     },
-    "streak": 1,
+    "streak": 2,
     "clv": {
-      "n": 369,
-      "avg_line": 0.008,
+      "n": 383,
+      "avg_line": 0.01,
       "beat_close": 0.144,
-      "avg_prob": 0.0074
+      "avg_prob": 0.0084
     }
   },
   "model_results": [
@@ -88470,15 +88457,26 @@
       "units": 1.961,
       "clv_avg_line": 0.167,
       "clv_beat": 0.25
+    },
+    {
+      "date": "2026-12-20",
+      "season": "2026-27",
+      "total_picks": 14,
+      "hits": 9,
+      "misses": 5,
+      "voided": 1,
+      "units": 4.016,
+      "clv_avg_line": 0.071,
+      "clv_beat": 0.143
     }
   ],
   "scorecard": {
-    "generated_at": "2026-12-20T09:34:44Z",
+    "generated_at": "2026-12-21T09:35:02Z",
     "season": "2026-27",
-    "n_props": 12797,
-    "nights": 56,
+    "n_props": 13122,
+    "nights": 57,
     "first_date": "2026-10-22",
-    "last_date": "2026-12-19",
+    "last_date": "2026-12-20",
     "bar": {
       "bet_margin": 0.02,
       "pass_min_nights": 25,
@@ -88486,60 +88484,60 @@
     },
     "market": {
       "favourite": {
-        "n": 12583,
-        "hit": 0.5407,
+        "n": 12903,
+        "hit": 0.5405,
         "priced": 0.5355
       },
       "over_under": [
         {
           "stat": "points",
           "label": "Points",
-          "n": 4292,
-          "over_hit": 0.4751,
+          "n": 4406,
+          "over_hit": 0.4773,
           "over_priced": 0.4985,
-          "over_per_bet": -0.0834,
+          "over_per_bet": -0.0791,
           "over_ci": [
-            -0.1107,
-            -0.0568
+            -0.1057,
+            -0.0505
           ],
-          "under_per_bet": 0.0064,
+          "under_per_bet": 0.0019,
           "under_ci": [
-            -0.0202,
-            0.0337
+            -0.0263,
+            0.0293
           ]
         },
         {
           "stat": "rebounds",
           "label": "Rebounds",
-          "n": 4149,
-          "over_hit": 0.4731,
+          "n": 4260,
+          "over_hit": 0.4742,
           "over_priced": 0.4924,
-          "over_per_bet": -0.0764,
+          "over_per_bet": -0.0742,
           "over_ci": [
-            -0.1071,
-            -0.0434
+            -0.1072,
+            -0.0422
           ],
-          "under_per_bet": -0.0013,
+          "under_per_bet": -0.0032,
           "under_ci": [
-            -0.0326,
-            0.0277
+            -0.0333,
+            0.0287
           ]
         },
         {
           "stat": "assists",
           "label": "Assists",
-          "n": 3737,
-          "over_hit": 0.506,
-          "over_priced": 0.4941,
-          "over_per_bet": -0.0173,
+          "n": 3837,
+          "over_hit": 0.5053,
+          "over_priced": 0.4942,
+          "over_per_bet": -0.0185,
           "over_ci": [
-            -0.0469,
-            0.0143
+            -0.0471,
+            0.0129
           ],
-          "under_per_bet": -0.0645,
+          "under_per_bet": -0.063,
           "under_ci": [
-            -0.0931,
-            -0.0369
+            -0.0919,
+            -0.0367
           ]
         },
         {
@@ -88550,13 +88548,13 @@
           "over_priced": 0.4983,
           "over_per_bet": -0.1963,
           "over_ci": [
-            -0.3969,
-            -0.0311
+            -0.4003,
+            -0.0249
           ],
           "under_per_bet": 0.0945,
           "under_ci": [
-            -0.0672,
-            0.2965
+            -0.0814,
+            0.2906
           ]
         },
         {
@@ -88567,13 +88565,13 @@
           "over_priced": 0.4994,
           "over_per_bet": -0.1707,
           "over_ci": [
-            -0.2776,
-            -0.0482
+            -0.2741,
+            -0.0576
           ],
           "under_per_bet": 0.0829,
           "under_ci": [
-            -0.0332,
-            0.1872
+            -0.0271,
+            0.1824
           ]
         },
         {
@@ -88584,13 +88582,13 @@
           "over_priced": 0.5002,
           "over_per_bet": -0.0816,
           "over_ci": [
-            -0.1977,
-            0.0412
+            -0.2047,
+            0.0448
           ],
           "under_per_bet": -0.0122,
           "under_ci": [
-            -0.13,
-            0.0989
+            -0.1337,
+            0.102
           ]
         },
         {
@@ -88601,134 +88599,134 @@
           "over_priced": 0.4936,
           "over_per_bet": -0.0437,
           "over_ci": [
-            -0.18,
-            0.1117
+            -0.1815,
+            0.1162
           ],
           "under_per_bet": -0.0418,
           "under_ci": [
-            -0.202,
-            0.0944
+            -0.2019,
+            0.0927
           ]
         }
       ],
       "all": {
-        "n": 12797,
-        "over_hit": 0.4827,
+        "n": 13122,
+        "over_hit": 0.4836,
         "over_priced": 0.4952,
-        "over_per_bet": -0.0636,
+        "over_per_bet": -0.0617,
         "over_ci": [
-          -0.0823,
-          -0.0458
+          -0.0792,
+          -0.0417
         ],
-        "under_per_bet": -0.0157,
+        "under_per_bet": -0.0174,
         "under_ci": [
-          -0.0338,
-          0.0015
+          -0.0364,
+          -0.0008
         ]
       },
       "overs_trailed_nights": 36,
-      "nights": 56
+      "nights": 57
     },
     "signals": [
       {
         "key": "price_refit",
         "label": "The price re-fitted: overs against their price",
         "family": "The market",
-        "n": 12797,
-        "nights": 56,
-        "n_oos": 12354,
-        "oos_nights": 51,
-        "coef": -0.0471,
+        "n": 13122,
+        "nights": 57,
+        "n_oos": 12679,
+        "oos_nights": 52,
+        "coef": -0.0436,
         "ci": [
-          -0.0852,
-          -0.009
+          -0.0815,
+          -0.0057
         ],
-        "dll": 3e-05,
+        "dll": 9e-05,
         "dll_ci": [
-          -0.00063,
-          0.00069
+          -0.00059,
+          0.00073
         ],
-        "dll_vs_posted": 3e-05,
+        "dll_vs_posted": 9e-05,
         "bets": {
-          "n": 557,
+          "n": 558,
           "overs": 144,
-          "unders": 413,
-          "hit_rate": 0.5314,
-          "per_bet": -0.001,
+          "unders": 414,
+          "hit_rate": 0.5305,
+          "per_bet": -0.0028,
           "ci": [
-            -0.0651,
-            0.0754
+            -0.0683,
+            0.0764
           ]
         },
         "verdict": "leans right",
         "passes": false,
-        "slope": 1.1949,
+        "slope": 1.1794,
         "slope_ci": [
-          1.0116,
-          1.3782
+          0.9987,
+          1.3602
         ]
       },
       {
         "key": "model_prob",
         "label": "The old projection's probability",
         "family": "The old model",
-        "n": 12354,
-        "nights": 51,
-        "n_oos": 11021,
-        "oos_nights": 46,
-        "coef": 0.0935,
+        "n": 12679,
+        "nights": 52,
+        "n_oos": 11346,
+        "oos_nights": 47,
+        "coef": 0.0879,
         "ci": [
-          -0.0074,
-          0.1943
+          -0.0112,
+          0.187
         ],
-        "dll": -2e-05,
+        "dll": 1e-05,
         "dll_ci": [
-          -0.00043,
-          0.0004
+          -0.0004,
+          0.00039
         ],
-        "dll_vs_posted": 0.00015,
+        "dll_vs_posted": 0.00025,
         "bets": {
-          "n": 1506,
+          "n": 1512,
           "overs": 9,
-          "unders": 1497,
-          "hit_rate": 0.5571,
-          "per_bet": -0.0041,
+          "unders": 1503,
+          "hit_rate": 0.5575,
+          "per_bet": -0.0034,
           "ci": [
-            -0.0454,
-            0.0393
+            -0.0421,
+            0.0448
           ]
         },
-        "verdict": "leans right",
+        "verdict": "no evidence",
         "passes": false
       },
       {
         "key": "dvp",
         "label": "Defense vs position",
         "family": "Defense vs position",
-        "n": 12354,
-        "nights": 51,
-        "n_oos": 11021,
-        "oos_nights": 46,
-        "coef": -0.0138,
+        "n": 12679,
+        "nights": 52,
+        "n_oos": 11346,
+        "oos_nights": 47,
+        "coef": -0.0112,
         "ci": [
-          -0.051,
-          0.0235
+          -0.0478,
+          0.0254
         ],
         "dll": 0.00012,
         "dll_ci": [
-          -5e-05,
-          0.00032
+          -4e-05,
+          0.00033
         ],
-        "dll_vs_posted": 0.00029,
+        "dll_vs_posted": 0.00036,
         "bets": {
-          "n": 1403,
+          "n": 1404,
           "overs": 8,
-          "unders": 1395,
-          "hit_rate": 0.5731,
-          "per_bet": 0.0285,
+          "unders": 1396,
+          "hit_rate": 0.5726,
+          "per_bet": 0.0278,
           "ci": [
-            -0.007,
-            0.0624
+            -0.0095,
+            0.0626
           ]
         },
         "verdict": "no evidence",
@@ -88738,30 +88736,30 @@
         "key": "zone_fit",
         "label": "Shooting zones: opponent's FG% allowed where he shoots",
         "family": "Zones and playtypes",
-        "n": 4087,
-        "nights": 51,
-        "n_oos": 3689,
-        "oos_nights": 46,
-        "coef": -0.0555,
+        "n": 4201,
+        "nights": 52,
+        "n_oos": 3803,
+        "oos_nights": 47,
+        "coef": -0.062,
         "ci": [
-          -0.1392,
-          0.0282
+          -0.1444,
+          0.0204
         ],
-        "dll": 0.00015,
+        "dll": 0.0001,
         "dll_ci": [
           -0.00066,
-          0.0009
+          0.00087
         ],
-        "dll_vs_posted": 0.00067,
+        "dll_vs_posted": 0.00079,
         "bets": {
-          "n": 1339,
+          "n": 1349,
           "overs": 1,
-          "unders": 1338,
-          "hit_rate": 0.5407,
-          "per_bet": 0.032,
+          "unders": 1348,
+          "hit_rate": 0.5382,
+          "per_bet": 0.0272,
           "ci": [
-            -0.0157,
-            0.0848
+            -0.0177,
+            0.0759
           ]
         },
         "verdict": "no evidence",
@@ -88771,30 +88769,30 @@
         "key": "playtype_fit",
         "label": "Playtypes: opponent's points per possession allowed",
         "family": "Zones and playtypes",
-        "n": 3997,
-        "nights": 51,
-        "n_oos": 3602,
-        "oos_nights": 46,
-        "coef": -0.078,
+        "n": 4107,
+        "nights": 52,
+        "n_oos": 3712,
+        "oos_nights": 47,
+        "coef": -0.0839,
         "ci": [
-          -0.1857,
-          0.0296
+          -0.1889,
+          0.0211
         ],
-        "dll": 2e-05,
+        "dll": -3e-05,
         "dll_ci": [
-          -0.00047,
-          0.00047
+          -0.00049,
+          0.00043
         ],
-        "dll_vs_posted": 0.00063,
+        "dll_vs_posted": 0.00076,
         "bets": {
-          "n": 1440,
+          "n": 1460,
           "overs": 0,
-          "unders": 1440,
-          "hit_rate": 0.5215,
-          "per_bet": -0.0052,
+          "unders": 1460,
+          "hit_rate": 0.5212,
+          "per_bet": -0.0061,
           "ci": [
-            -0.049,
-            0.0432
+            -0.0464,
+            0.0406
           ]
         },
         "verdict": "no evidence",
@@ -88804,30 +88802,30 @@
         "key": "hit_rate",
         "label": "Hit rate against tonight's line",
         "family": "Hit rate",
-        "n": 12181,
-        "nights": 56,
-        "n_oos": 11738,
-        "oos_nights": 51,
-        "coef": 0.2066,
+        "n": 12506,
+        "nights": 57,
+        "n_oos": 12063,
+        "oos_nights": 52,
+        "coef": 0.1725,
         "ci": [
-          -0.08,
-          0.4932
+          -0.1163,
+          0.4613
         ],
-        "dll": 0.00034,
+        "dll": 0.00036,
         "dll_ci": [
-          -0.00025,
+          -0.00022,
           0.00097
         ],
-        "dll_vs_posted": 0.00038,
+        "dll_vs_posted": 0.00047,
         "bets": {
-          "n": 1481,
+          "n": 1482,
           "overs": 204,
-          "unders": 1277,
-          "hit_rate": 0.5395,
-          "per_bet": 0.008,
+          "unders": 1278,
+          "hit_rate": 0.5398,
+          "per_bet": 0.0086,
           "ci": [
-            -0.0429,
-            0.0608
+            -0.0453,
+            0.0635
           ]
         },
         "verdict": "no evidence",
@@ -88837,30 +88835,30 @@
         "key": "hit_rate_weighted",
         "label": "Hit rate, weighted by the games behind it",
         "family": "Hit rate",
-        "n": 12181,
-        "nights": 56,
-        "n_oos": 11738,
-        "oos_nights": 51,
-        "coef": 0.7331,
+        "n": 12506,
+        "nights": 57,
+        "n_oos": 12063,
+        "oos_nights": 52,
+        "coef": 0.6462,
         "ci": [
-          0.2002,
-          1.2659
+          0.0882,
+          1.2042
         ],
-        "dll": -4e-05,
+        "dll": 2e-05,
         "dll_ci": [
-          -0.00063,
-          0.00053
+          -0.00052,
+          0.00059
         ],
-        "dll_vs_posted": 1e-05,
+        "dll_vs_posted": 0.00014,
         "bets": {
-          "n": 1427,
+          "n": 1437,
           "overs": 181,
-          "unders": 1246,
-          "hit_rate": 0.5403,
-          "per_bet": 0.019,
+          "unders": 1256,
+          "hit_rate": 0.5414,
+          "per_bet": 0.0206,
           "ci": [
-            -0.0346,
-            0.0777
+            -0.0314,
+            0.0797
           ]
         },
         "verdict": "leans right",
@@ -88870,30 +88868,30 @@
         "key": "season_avg",
         "label": "Season average above or below the line",
         "family": "Hit rate",
-        "n": 12651,
-        "nights": 56,
-        "n_oos": 12208,
-        "oos_nights": 51,
-        "coef": 0.1906,
+        "n": 12976,
+        "nights": 57,
+        "n_oos": 12533,
+        "oos_nights": 52,
+        "coef": 0.1643,
         "ci": [
-          -0.0327,
-          0.4139
+          -0.0619,
+          0.3905
         ],
-        "dll": 8e-05,
+        "dll": 0.00012,
         "dll_ci": [
-          -0.00034,
-          0.00051
+          -0.00032,
+          0.00053
         ],
-        "dll_vs_posted": 0.00012,
+        "dll_vs_posted": 0.00022,
         "bets": {
-          "n": 1227,
+          "n": 1228,
           "overs": 208,
-          "unders": 1019,
-          "hit_rate": 0.5134,
-          "per_bet": -0.0242,
+          "unders": 1020,
+          "hit_rate": 0.5138,
+          "per_bet": -0.0235,
           "ci": [
-            -0.0809,
-            0.0385
+            -0.0837,
+            0.0354
           ]
         },
         "verdict": "no evidence",
@@ -88903,29 +88901,29 @@
         "key": "own_streak",
         "label": "Player's own results against his lines so far",
         "family": "Hit rate",
-        "n": 10075,
-        "nights": 50,
-        "n_oos": 9852,
-        "oos_nights": 45,
-        "coef": -0.0173,
+        "n": 10388,
+        "nights": 51,
+        "n_oos": 10165,
+        "oos_nights": 46,
+        "coef": -0.0259,
         "ci": [
-          -0.0587,
-          0.0241
+          -0.0695,
+          0.0177
         ],
-        "dll": 0.00026,
+        "dll": 0.00021,
         "dll_ci": [
-          -0.00016,
-          0.00088
+          -0.00023,
+          0.00073
         ],
-        "dll_vs_posted": 0.00209,
+        "dll_vs_posted": 0.00205,
         "bets": {
-          "n": 1772,
+          "n": 1774,
           "overs": 5,
-          "unders": 1767,
-          "hit_rate": 0.5446,
-          "per_bet": 0.0178,
+          "unders": 1769,
+          "hit_rate": 0.5451,
+          "per_bet": 0.0187,
           "ci": [
-            -0.0205,
+            -0.0177,
             0.0517
           ]
         },
@@ -88936,30 +88934,30 @@
         "key": "minutes",
         "label": "Projected minutes",
         "family": "Minutes and usage",
-        "n": 12354,
-        "nights": 51,
-        "n_oos": 11021,
-        "oos_nights": 46,
-        "coef": 0.0216,
+        "n": 12679,
+        "nights": 52,
+        "n_oos": 11346,
+        "oos_nights": 47,
+        "coef": 0.0236,
         "ci": [
-          -0.0237,
-          0.0668
+          -0.0207,
+          0.0679
         ],
-        "dll": 3e-05,
+        "dll": 2e-05,
         "dll_ci": [
           -0.00022,
-          0.00027
+          0.00025
         ],
-        "dll_vs_posted": 0.0002,
+        "dll_vs_posted": 0.00026,
         "bets": {
-          "n": 1449,
+          "n": 1451,
           "overs": 7,
-          "unders": 1442,
-          "hit_rate": 0.5749,
-          "per_bet": 0.0275,
+          "unders": 1444,
+          "hit_rate": 0.5741,
+          "per_bet": 0.0261,
           "ci": [
-            -0.0046,
-            0.064
+            -0.0102,
+            0.0645
           ]
         },
         "verdict": "no evidence",
@@ -88969,30 +88967,30 @@
         "key": "teammates_out",
         "label": "Starters out on his team",
         "family": "Minutes and usage",
-        "n": 12354,
-        "nights": 51,
-        "n_oos": 11021,
-        "oos_nights": 46,
-        "coef": 0.0121,
+        "n": 12679,
+        "nights": 52,
+        "n_oos": 11346,
+        "oos_nights": 47,
+        "coef": 0.0192,
         "ci": [
-          -0.0549,
-          0.079
+          -0.0475,
+          0.0859
         ],
-        "dll": 0.00031,
+        "dll": 0.00028,
         "dll_ci": [
-          -5e-05,
-          0.00069
+          -6e-05,
+          0.00064
         ],
-        "dll_vs_posted": 0.00047,
+        "dll_vs_posted": 0.00052,
         "bets": {
-          "n": 1363,
+          "n": 1365,
           "overs": 11,
-          "unders": 1352,
-          "hit_rate": 0.5649,
-          "per_bet": 0.011,
+          "unders": 1354,
+          "hit_rate": 0.5641,
+          "per_bet": 0.0095,
           "ci": [
-            -0.0345,
-            0.0565
+            -0.0384,
+            0.0597
           ]
         },
         "verdict": "no evidence",
@@ -89002,30 +89000,30 @@
         "key": "injury_tag",
         "label": "Injury tag (game-time decision), toward the under",
         "family": "Minutes and usage",
-        "n": 12797,
-        "nights": 56,
-        "n_oos": 12354,
-        "oos_nights": 51,
-        "coef": 0.1664,
+        "n": 13122,
+        "nights": 57,
+        "n_oos": 12679,
+        "oos_nights": 52,
+        "coef": 0.1632,
         "ci": [
-          -0.041,
-          0.3739
+          -0.0416,
+          0.3681
         ],
-        "dll": 0.00119,
+        "dll": 0.00117,
         "dll_ci": [
           0.00011,
-          0.00246
+          0.00241
         ],
-        "dll_vs_posted": 0.00122,
+        "dll_vs_posted": 0.00126,
         "bets": {
-          "n": 1076,
+          "n": 1084,
           "overs": 208,
-          "unders": 868,
-          "hit_rate": 0.5372,
-          "per_bet": 0.013,
+          "unders": 876,
+          "hit_rate": 0.536,
+          "per_bet": 0.0106,
           "ci": [
-            -0.06,
-            0.0934
+            -0.0643,
+            0.0918
           ]
         },
         "verdict": "no evidence",
@@ -89035,30 +89033,30 @@
         "key": "home",
         "label": "Playing at home",
         "family": "Situation",
-        "n": 12797,
-        "nights": 56,
-        "n_oos": 12354,
-        "oos_nights": 51,
-        "coef": -0.03,
+        "n": 13122,
+        "nights": 57,
+        "n_oos": 12679,
+        "oos_nights": 52,
+        "coef": -0.0347,
         "ci": [
-          -0.0714,
-          0.0115
+          -0.0761,
+          0.0067
         ],
-        "dll": 0.0002,
+        "dll": 0.00016,
         "dll_ci": [
-          -0.00022,
-          0.00064
+          -0.00024,
+          0.00057
         ],
-        "dll_vs_posted": 0.00023,
+        "dll_vs_posted": 0.00025,
         "bets": {
-          "n": 1149,
+          "n": 1151,
           "overs": 216,
-          "unders": 933,
-          "hit_rate": 0.5231,
-          "per_bet": -0.0234,
+          "unders": 935,
+          "hit_rate": 0.523,
+          "per_bet": -0.0235,
           "ci": [
-            -0.0849,
-            0.0495
+            -0.0804,
+            0.0525
           ]
         },
         "verdict": "no evidence",
@@ -89068,30 +89066,30 @@
         "key": "b2b_own",
         "label": "Own team on a back-to-back, toward the under",
         "family": "Situation",
-        "n": 12633,
-        "nights": 54,
-        "n_oos": 11796,
-        "oos_nights": 49,
-        "coef": -0.0581,
+        "n": 12958,
+        "nights": 55,
+        "n_oos": 12121,
+        "oos_nights": 50,
+        "coef": -0.0589,
         "ci": [
-          -0.1713,
-          0.055
+          -0.1708,
+          0.053
         ],
         "dll": 0.0001,
         "dll_ci": [
-          -0.00011,
-          0.00031
+          -0.0001,
+          0.0003
         ],
-        "dll_vs_posted": -0.0001,
+        "dll_vs_posted": -3e-05,
         "bets": {
-          "n": 738,
+          "n": 740,
           "overs": 11,
-          "unders": 727,
-          "hit_rate": 0.5759,
-          "per_bet": 0.023,
+          "unders": 729,
+          "hit_rate": 0.5743,
+          "per_bet": 0.0202,
           "ci": [
-            -0.0403,
-            0.1159
+            -0.0415,
+            0.104
           ]
         },
         "verdict": "no evidence",
@@ -89101,30 +89099,30 @@
         "key": "b2b_opp",
         "label": "Opponent on a back-to-back, toward the over",
         "family": "Situation",
-        "n": 12630,
-        "nights": 54,
-        "n_oos": 11796,
-        "oos_nights": 49,
-        "coef": -0.056,
+        "n": 12955,
+        "nights": 55,
+        "n_oos": 12121,
+        "oos_nights": 50,
+        "coef": -0.0551,
         "ci": [
-          -0.1447,
-          0.0328
+          -0.1426,
+          0.0324
         ],
         "dll": 6e-05,
         "dll_ci": [
-          -0.00011,
+          -0.0001,
           0.00028
         ],
-        "dll_vs_posted": -0.00017,
+        "dll_vs_posted": -9e-05,
         "bets": {
-          "n": 720,
+          "n": 722,
           "overs": 12,
-          "unders": 708,
-          "hit_rate": 0.575,
-          "per_bet": 0.0128,
+          "unders": 710,
+          "hit_rate": 0.5748,
+          "per_bet": 0.0123,
           "ci": [
-            -0.0458,
-            0.0879
+            -0.0456,
+            0.084
           ]
         },
         "verdict": "no evidence",
@@ -89134,30 +89132,30 @@
         "key": "line_move",
         "label": "Line rose since the open",
         "family": "The market",
-        "n": 12354,
-        "nights": 51,
-        "n_oos": 11021,
-        "oos_nights": 46,
-        "coef": 0.0552,
+        "n": 12679,
+        "nights": 52,
+        "n_oos": 11346,
+        "oos_nights": 47,
+        "coef": 0.0523,
         "ci": [
-          -0.0254,
-          0.1359
+          -0.0269,
+          0.1316
         ],
         "dll": 0.00037,
         "dll_ci": [
-          -0.00034,
-          0.00126
+          -0.00029,
+          0.00128
         ],
-        "dll_vs_posted": 0.00054,
+        "dll_vs_posted": 0.00061,
         "bets": {
-          "n": 1592,
+          "n": 1600,
           "overs": 84,
-          "unders": 1508,
-          "hit_rate": 0.5484,
-          "per_bet": -0.0104,
+          "unders": 1516,
+          "hit_rate": 0.5475,
+          "per_bet": -0.0119,
           "ci": [
-            -0.0538,
-            0.0358
+            -0.0571,
+            0.0357
           ]
         },
         "verdict": "no evidence",
@@ -89167,21 +89165,21 @@
         "key": "similar_opp",
         "label": "Similar players: every prop vs this opponent, same stat",
         "family": "Similar players",
-        "n": 12047,
-        "nights": 54,
-        "n_oos": 11483,
-        "oos_nights": 49,
-        "coef": -0.0334,
+        "n": 12372,
+        "nights": 55,
+        "n_oos": 11808,
+        "oos_nights": 50,
+        "coef": -0.0328,
         "ci": [
-          -0.0918,
+          -0.0905,
           0.0249
         ],
         "dll": 2e-05,
         "dll_ci": [
-          -0.00018,
-          0.00021
+          -0.00017,
+          0.00022
         ],
-        "dll_vs_posted": -0.00018,
+        "dll_vs_posted": -0.0001,
         "bets": {
           "n": 936,
           "overs": 24,
@@ -89189,8 +89187,8 @@
           "hit_rate": 0.5855,
           "per_bet": 0.0367,
           "ci": [
-            -0.0087,
-            0.0994
+            -0.0099,
+            0.1055
           ]
         },
         "verdict": "no evidence",
@@ -89200,30 +89198,30 @@
         "key": "similar_opp_pos",
         "label": "Similar players: same position group vs this opponent",
         "family": "Similar players",
-        "n": 11286,
-        "nights": 52,
-        "n_oos": 10807,
-        "oos_nights": 47,
-        "coef": -0.0126,
+        "n": 11611,
+        "nights": 53,
+        "n_oos": 11132,
+        "oos_nights": 48,
+        "coef": -0.0161,
         "ci": [
-          -0.0677,
-          0.0424
+          -0.0703,
+          0.0382
         ],
-        "dll": 0.00024,
+        "dll": 0.00023,
         "dll_ci": [
-          -0.0002,
-          0.00083
+          -0.00021,
+          0.00079
         ],
-        "dll_vs_posted": 9e-05,
+        "dll_vs_posted": 0.00016,
         "bets": {
-          "n": 1305,
+          "n": 1306,
           "overs": 36,
-          "unders": 1269,
-          "hit_rate": 0.5517,
-          "per_bet": -0.0002,
+          "unders": 1270,
+          "hit_rate": 0.5513,
+          "per_bet": -0.001,
           "ci": [
-            -0.04,
-            0.0456
+            -0.0415,
+            0.0471
           ]
         },
         "verdict": "no evidence",
@@ -89233,30 +89231,30 @@
         "key": "similar_league_7d",
         "label": "Same position and stat league-wide, last 7 days",
         "family": "Similar players",
-        "n": 12604,
-        "nights": 55,
-        "n_oos": 12178,
-        "oos_nights": 50,
-        "coef": 0.0159,
+        "n": 12929,
+        "nights": 56,
+        "n_oos": 12503,
+        "oos_nights": 51,
+        "coef": 0.0162,
         "ci": [
-          -0.0764,
-          0.1083
+          -0.0728,
+          0.1053
         ],
-        "dll": 0.00048,
+        "dll": 0.00046,
         "dll_ci": [
           6e-05,
-          0.00118
+          0.00117
         ],
-        "dll_vs_posted": 0.00054,
+        "dll_vs_posted": 0.00059,
         "bets": {
-          "n": 1366,
+          "n": 1367,
           "overs": 225,
-          "unders": 1141,
-          "hit_rate": 0.5337,
-          "per_bet": -0.0265,
+          "unders": 1142,
+          "hit_rate": 0.5333,
+          "per_bet": -0.0272,
           "ci": [
-            -0.0802,
-            0.048
+            -0.0818,
+            0.0429
           ]
         },
         "verdict": "no evidence",
@@ -89266,30 +89264,30 @@
         "key": "blowout",
         "label": "Game spread of 12.5 or more, toward the under",
         "family": "Situation",
-        "n": 8211,
-        "nights": 37,
-        "n_oos": 7028,
-        "oos_nights": 32,
-        "coef": 0.0753,
+        "n": 8536,
+        "nights": 38,
+        "n_oos": 7353,
+        "oos_nights": 33,
+        "coef": 0.0732,
         "ci": [
-          -0.0838,
-          0.2344
+          -0.0789,
+          0.2254
         ],
         "dll": 4e-05,
         "dll_ci": [
           -4e-05,
-          0.00015
+          0.00014
         ],
-        "dll_vs_posted": 1e-05,
+        "dll_vs_posted": 7e-05,
         "bets": {
-          "n": 12,
+          "n": 13,
           "overs": 3,
-          "unders": 9,
-          "hit_rate": 0.5833,
-          "per_bet": -0.0266,
+          "unders": 10,
+          "hit_rate": 0.5385,
+          "per_bet": -0.1015,
           "ci": [
-            -0.5887,
-            0.6905
+            -0.675,
+            0.3848
           ]
         },
         "verdict": "no evidence",
@@ -89299,21 +89297,21 @@
         "key": "heavy_underdog",
         "label": "His team an underdog by 12.5 or more, toward the under",
         "family": "Situation",
-        "n": 8211,
-        "nights": 37,
-        "n_oos": 7028,
-        "oos_nights": 32,
-        "coef": 0.0455,
+        "n": 8536,
+        "nights": 38,
+        "n_oos": 7353,
+        "oos_nights": 33,
+        "coef": 0.0233,
         "ci": [
-          -0.2067,
-          0.2977
+          -0.2243,
+          0.271
         ],
-        "dll": 0.00011,
+        "dll": 0.00012,
         "dll_ci": [
-          -3e-05,
-          0.00031
+          -2e-05,
+          0.00032
         ],
-        "dll_vs_posted": 8e-05,
+        "dll_vs_posted": 0.00015,
         "bets": {
           "n": 24,
           "overs": 16,
@@ -89321,8 +89319,8 @@
           "hit_rate": 0.5833,
           "per_bet": 0.0587,
           "ci": [
-            -0.2859,
-            0.6502
+            -0.2674,
+            0.5908
           ]
         },
         "verdict": "no evidence",
@@ -89332,30 +89330,30 @@
         "key": "heavy_favourite",
         "label": "His team favoured by 12.5 or more, toward the under",
         "family": "Situation",
-        "n": 8211,
-        "nights": 37,
-        "n_oos": 7028,
-        "oos_nights": 32,
-        "coef": 0.0928,
+        "n": 8536,
+        "nights": 38,
+        "n_oos": 7353,
+        "oos_nights": 33,
+        "coef": 0.1066,
         "ci": [
-          -0.0972,
-          0.2829
+          -0.0776,
+          0.2907
         ],
-        "dll": 3e-05,
+        "dll": 1e-05,
         "dll_ci": [
-          -5e-05,
-          0.00014
+          -8e-05,
+          0.00011
         ],
-        "dll_vs_posted": -0.0,
+        "dll_vs_posted": 4e-05,
         "bets": {
-          "n": 11,
+          "n": 13,
           "overs": 5,
-          "unders": 6,
-          "hit_rate": 0.5455,
-          "per_bet": -0.0304,
+          "unders": 8,
+          "hit_rate": 0.5385,
+          "per_bet": -0.0543,
           "ci": [
-            -0.5638,
-            0.5298
+            -0.469,
+            0.3913
           ]
         },
         "verdict": "no evidence",
@@ -89365,21 +89363,21 @@
         "key": "spread_size",
         "label": "Size of the game's spread, toward the under",
         "family": "Situation",
-        "n": 8211,
-        "nights": 37,
-        "n_oos": 7028,
-        "oos_nights": 32,
-        "coef": -0.0683,
+        "n": 8536,
+        "nights": 38,
+        "n_oos": 7353,
+        "oos_nights": 33,
+        "coef": -0.0623,
         "ci": [
-          -0.1781,
-          0.0415
+          -0.1686,
+          0.0441
         ],
-        "dll": 2e-05,
+        "dll": 3e-05,
         "dll_ci": [
-          -0.00025,
-          0.00029
+          -0.00023,
+          0.0003
         ],
-        "dll_vs_posted": -2e-05,
+        "dll_vs_posted": 6e-05,
         "bets": {
           "n": 25,
           "overs": 7,
@@ -89387,8 +89385,8 @@
           "hit_rate": 0.52,
           "per_bet": -0.0927,
           "ci": [
-            -0.4585,
-            0.2716
+            -0.4632,
+            0.2672
           ]
         },
         "verdict": "no evidence",
@@ -89398,21 +89396,21 @@
         "key": "fair_gap",
         "label": "The books' median fair price against the best prices' own",
         "family": "The market",
-        "n": 7783,
-        "nights": 37,
-        "n_oos": 6671,
-        "oos_nights": 32,
-        "coef": -0.054,
+        "n": 8087,
+        "nights": 38,
+        "n_oos": 6975,
+        "oos_nights": 33,
+        "coef": 0.0628,
         "ci": [
-          -1.8364,
-          1.7285
+          -1.6858,
+          1.8114
         ],
-        "dll": 0.00027,
+        "dll": 0.00026,
         "dll_ci": [
-          1e-05,
-          0.0006
+          3e-05,
+          0.00055
         ],
-        "dll_vs_posted": 8e-05,
+        "dll_vs_posted": 0.00012,
         "bets": {
           "n": 34,
           "overs": 11,
@@ -89421,7 +89419,7 @@
           "per_bet": -0.0719,
           "ci": [
             -0.3275,
-            0.2347
+            0.2398
           ]
         },
         "verdict": "no evidence",
@@ -89431,30 +89429,30 @@
         "key": "checklist",
         "label": "The checklist's net lean (checks for the over minus checks against)",
         "family": "The checklist",
-        "n": 12797,
-        "nights": 56,
-        "n_oos": 12354,
-        "oos_nights": 51,
-        "coef": 0.0078,
+        "n": 13122,
+        "nights": 57,
+        "n_oos": 12679,
+        "oos_nights": 52,
+        "coef": 0.0069,
         "ci": [
-          -0.0183,
-          0.0339
+          -0.0186,
+          0.0324
         ],
         "dll": 0.00014,
         "dll_ci": [
-          -0.00031,
-          0.0006
+          -0.00028,
+          0.00057
         ],
-        "dll_vs_posted": 0.00017,
+        "dll_vs_posted": 0.00023,
         "bets": {
-          "n": 1266,
+          "n": 1267,
           "overs": 276,
-          "unders": 990,
-          "hit_rate": 0.5284,
-          "per_bet": -0.003,
+          "unders": 991,
+          "hit_rate": 0.528,
+          "per_bet": -0.0038,
           "ci": [
-            -0.0426,
-            0.0359
+            -0.0438,
+            0.0355
           ]
         },
         "verdict": "no evidence",
@@ -89464,30 +89462,30 @@
         "key": "checklist_weighted",
         "label": "The weighted checklist (each check weighted by its record on earlier nights)",
         "family": "The checklist",
-        "n": 12797,
-        "nights": 56,
-        "n_oos": 12354,
-        "oos_nights": 51,
-        "coef": 0.0061,
+        "n": 13122,
+        "nights": 57,
+        "n_oos": 12679,
+        "oos_nights": 52,
+        "coef": 0.0048,
         "ci": [
-          -0.0154,
-          0.0276
+          -0.0161,
+          0.0257
         ],
         "dll": 0.00015,
         "dll_ci": [
-          -0.00033,
-          0.00058
+          -0.0003,
+          0.00057
         ],
-        "dll_vs_posted": 0.00018,
+        "dll_vs_posted": 0.00024,
         "bets": {
-          "n": 1342,
+          "n": 1343,
           "overs": 284,
-          "unders": 1058,
-          "hit_rate": 0.5387,
-          "per_bet": 0.0187,
+          "unders": 1059,
+          "hit_rate": 0.5383,
+          "per_bet": 0.0179,
           "ci": [
-            -0.0227,
-            0.0592
+            -0.0229,
+            0.0595
           ]
         },
         "verdict": "no evidence",
@@ -89497,30 +89495,30 @@
         "key": "chk_dvp",
         "label": "Checklist: Defense vs position",
         "family": "The checklist",
-        "n": 12354,
-        "nights": 51,
-        "n_oos": 11021,
-        "oos_nights": 46,
-        "coef": -0.0103,
+        "n": 12679,
+        "nights": 52,
+        "n_oos": 11346,
+        "oos_nights": 47,
+        "coef": -0.0084,
         "ci": [
-          -0.0383,
-          0.0176
+          -0.0359,
+          0.0191
         ],
         "dll": 0.00012,
         "dll_ci": [
           -5e-05,
-          0.00032
+          0.00033
         ],
-        "dll_vs_posted": 0.00029,
+        "dll_vs_posted": 0.00036,
         "bets": {
-          "n": 1403,
+          "n": 1404,
           "overs": 8,
-          "unders": 1395,
-          "hit_rate": 0.5731,
-          "per_bet": 0.0285,
+          "unders": 1396,
+          "hit_rate": 0.5726,
+          "per_bet": 0.0278,
           "ci": [
-            -0.007,
-            0.0624
+            -0.0095,
+            0.0626
           ]
         },
         "verdict": "no evidence",
@@ -89530,30 +89528,30 @@
         "key": "chk_zones",
         "label": "Checklist: Shooting zones",
         "family": "The checklist",
-        "n": 4089,
-        "nights": 51,
-        "n_oos": 3691,
-        "oos_nights": 46,
-        "coef": -0.027,
+        "n": 4203,
+        "nights": 52,
+        "n_oos": 3805,
+        "oos_nights": 47,
+        "coef": -0.0301,
         "ci": [
-          -0.0684,
-          0.0144
+          -0.0709,
+          0.0107
         ],
-        "dll": 0.00015,
+        "dll": 0.00011,
         "dll_ci": [
           -0.00065,
-          0.0009
+          0.00088
         ],
-        "dll_vs_posted": 0.00068,
+        "dll_vs_posted": 0.00081,
         "bets": {
-          "n": 1332,
+          "n": 1341,
           "overs": 1,
-          "unders": 1331,
-          "hit_rate": 0.5383,
-          "per_bet": 0.0277,
+          "unders": 1340,
+          "hit_rate": 0.5362,
+          "per_bet": 0.0237,
           "ci": [
-            -0.0203,
-            0.0808
+            -0.0227,
+            0.073
           ]
         },
         "verdict": "no evidence",
@@ -89563,30 +89561,30 @@
         "key": "chk_playtypes",
         "label": "Checklist: Play types",
         "family": "The checklist",
-        "n": 3999,
-        "nights": 51,
-        "n_oos": 3604,
-        "oos_nights": 46,
-        "coef": -0.0394,
+        "n": 4109,
+        "nights": 52,
+        "n_oos": 3714,
+        "oos_nights": 47,
+        "coef": -0.0423,
         "ci": [
-          -0.0933,
-          0.0145
+          -0.0949,
+          0.0102
         ],
-        "dll": 1e-05,
+        "dll": -4e-05,
         "dll_ci": [
-          -0.00048,
-          0.00047
+          -0.00049,
+          0.00043
         ],
-        "dll_vs_posted": 0.00063,
+        "dll_vs_posted": 0.00076,
         "bets": {
-          "n": 1431,
+          "n": 1450,
           "overs": 0,
-          "unders": 1431,
-          "hit_rate": 0.5199,
-          "per_bet": -0.0078,
+          "unders": 1450,
+          "hit_rate": 0.5193,
+          "per_bet": -0.0093,
           "ci": [
-            -0.0523,
-            0.0419
+            -0.0505,
+            0.0394
           ]
         },
         "verdict": "no evidence",
@@ -89596,30 +89594,30 @@
         "key": "chk_hit_rate",
         "label": "Checklist: Hit rate vs the line",
         "family": "The checklist",
-        "n": 12713,
-        "nights": 56,
-        "n_oos": 12270,
-        "oos_nights": 51,
-        "coef": 0.0179,
+        "n": 13038,
+        "nights": 57,
+        "n_oos": 12595,
+        "oos_nights": 52,
+        "coef": 0.0123,
         "ci": [
-          -0.016,
-          0.0517
+          -0.0225,
+          0.0471
         ],
-        "dll": 0.00018,
+        "dll": 0.0002,
         "dll_ci": [
-          -3e-05,
-          0.00054
+          -2e-05,
+          0.00056
         ],
-        "dll_vs_posted": 0.00017,
+        "dll_vs_posted": 0.00026,
         "bets": {
-          "n": 772,
+          "n": 774,
           "overs": 196,
-          "unders": 576,
+          "unders": 578,
           "hit_rate": 0.522,
-          "per_bet": -0.0104,
+          "per_bet": -0.0106,
           "ci": [
-            -0.0594,
-            0.0799
+            -0.0621,
+            0.0889
           ]
         },
         "verdict": "no evidence",
@@ -89629,30 +89627,30 @@
         "key": "chk_split",
         "label": "Checklist: Home/away split",
         "family": "The checklist",
-        "n": 12474,
-        "nights": 56,
-        "n_oos": 12037,
-        "oos_nights": 51,
-        "coef": 0.0237,
+        "n": 12799,
+        "nights": 57,
+        "n_oos": 12362,
+        "oos_nights": 52,
+        "coef": 0.0208,
         "ci": [
-          -0.0058,
-          0.0533
+          -0.0086,
+          0.0502
         ],
-        "dll": 0.00015,
+        "dll": 0.00019,
         "dll_ci": [
-          -0.00024,
-          0.0006
+          -0.00019,
+          0.00066
         ],
-        "dll_vs_posted": 0.00019,
+        "dll_vs_posted": 0.0003,
         "bets": {
-          "n": 1079,
+          "n": 1090,
           "overs": 252,
-          "unders": 827,
-          "hit_rate": 0.5394,
-          "per_bet": 0.0142,
+          "unders": 838,
+          "hit_rate": 0.5404,
+          "per_bet": 0.0153,
           "ci": [
-            -0.038,
-            0.0696
+            -0.0355,
+            0.0755
           ]
         },
         "verdict": "no evidence",
@@ -89662,30 +89660,30 @@
         "key": "chk_minutes",
         "label": "Checklist: Minutes trend",
         "family": "The checklist",
-        "n": 11255,
-        "nights": 49,
-        "n_oos": 10122,
-        "oos_nights": 44,
-        "coef": 0.0056,
+        "n": 11580,
+        "nights": 50,
+        "n_oos": 10447,
+        "oos_nights": 45,
+        "coef": 0.0053,
         "ci": [
-          -0.03,
-          0.0412
+          -0.0295,
+          0.0401
         ],
         "dll": 0.00021,
         "dll_ci": [
           -8e-05,
-          0.00057
+          0.00055
         ],
-        "dll_vs_posted": 0.0006,
+        "dll_vs_posted": 0.00066,
         "bets": {
-          "n": 1378,
+          "n": 1380,
           "overs": 0,
-          "unders": 1378,
-          "hit_rate": 0.5493,
-          "per_bet": 0.003,
+          "unders": 1380,
+          "hit_rate": 0.5486,
+          "per_bet": 0.0016,
           "ci": [
-            -0.0484,
-            0.0652
+            -0.0459,
+            0.0646
           ]
         },
         "verdict": "no evidence",
@@ -89695,30 +89693,30 @@
         "key": "chk_similar",
         "label": "Checklist: Similar players vs this opponent",
         "family": "The checklist",
-        "n": 9873,
-        "nights": 49,
-        "n_oos": 9510,
-        "oos_nights": 44,
-        "coef": -0.0006,
+        "n": 10198,
+        "nights": 50,
+        "n_oos": 9835,
+        "oos_nights": 45,
+        "coef": -0.0031,
         "ci": [
-          -0.0346,
-          0.0334
+          -0.0366,
+          0.0304
         ],
-        "dll": 0.00039,
+        "dll": 0.00038,
         "dll_ci": [
-          -1e-05,
-          0.00094
+          -3e-05,
+          0.00095
         ],
-        "dll_vs_posted": 0.00124,
+        "dll_vs_posted": 0.00127,
         "bets": {
-          "n": 1296,
+          "n": 1297,
           "overs": 25,
-          "unders": 1271,
-          "hit_rate": 0.5347,
-          "per_bet": -0.0106,
+          "unders": 1272,
+          "hit_rate": 0.5343,
+          "per_bet": -0.0113,
           "ci": [
-            -0.0515,
-            0.0378
+            -0.0502,
+            0.0353
           ]
         },
         "verdict": "no evidence",
@@ -89728,30 +89726,30 @@
         "key": "chk_situation",
         "label": "Checklist: Situation",
         "family": "The checklist",
-        "n": 12797,
-        "nights": 56,
-        "n_oos": 12354,
-        "oos_nights": 51,
-        "coef": -0.0185,
+        "n": 13122,
+        "nights": 57,
+        "n_oos": 12679,
+        "oos_nights": 52,
+        "coef": -0.0135,
         "ci": [
-          -0.0895,
-          0.0526
+          -0.0841,
+          0.0571
         ],
         "dll": 0.00022,
         "dll_ci": [
-          -0.00018,
+          -0.00019,
           0.00062
         ],
-        "dll_vs_posted": 0.00024,
+        "dll_vs_posted": 0.00031,
         "bets": {
-          "n": 742,
+          "n": 743,
           "overs": 182,
-          "unders": 560,
-          "hit_rate": 0.5323,
-          "per_bet": -0.0,
+          "unders": 561,
+          "hit_rate": 0.533,
+          "per_bet": 0.0008,
           "ci": [
-            -0.0583,
-            0.0548
+            -0.0577,
+            0.0563
           ]
         },
         "verdict": "no evidence",
@@ -89761,30 +89759,30 @@
         "key": "chk_passing",
         "label": "Checklist: Passing projection",
         "family": "The checklist",
-        "n": 3479,
-        "nights": 49,
-        "n_oos": 3087,
-        "oos_nights": 44,
-        "coef": 0.0697,
+        "n": 3579,
+        "nights": 50,
+        "n_oos": 3187,
+        "oos_nights": 45,
+        "coef": 0.0724,
         "ci": [
-          0.0169,
-          0.1225
+          0.0205,
+          0.1242
         ],
-        "dll": -0.00057,
+        "dll": -0.00066,
         "dll_ci": [
-          -0.00204,
+          -0.00207,
           0.00082
         ],
-        "dll_vs_posted": -0.00034,
+        "dll_vs_posted": -0.00033,
         "bets": {
-          "n": 344,
-          "overs": 184,
-          "unders": 160,
-          "hit_rate": 0.5814,
-          "per_bet": 0.0404,
+          "n": 352,
+          "overs": 191,
+          "unders": 161,
+          "hit_rate": 0.5824,
+          "per_bet": 0.0439,
           "ci": [
-            -0.0476,
-            0.1582
+            -0.0433,
+            0.1579
           ]
         },
         "verdict": "leans right",
@@ -89801,581 +89799,581 @@
       "groups": {
         "points": {
           "label": "Points",
-          "n": 4292,
-          "nights": 56,
-          "over_won": 0.4751,
+          "n": 4406,
+          "nights": 57,
+          "over_won": 0.4773,
           "over_priced": 0.4985,
           "median_line": 13.5,
           "checks": {
             "dvp": {
               "label": "Defense vs position",
-              "n": 4121,
-              "nights": 51,
+              "n": 4235,
+              "nights": 52,
               "weight": 0.0,
               "basis": "1 + t/2",
-              "leans": 1753,
+              "leans": 1807,
               "followed": {
-                "bets": 1753,
-                "won": 0.4832,
+                "bets": 1807,
+                "won": 0.4837,
                 "priced": 0.5001,
-                "per_bet": -0.071
+                "per_bet": -0.07
               },
-              "effect": -0.0315,
-              "se": 0.0121,
-              "t": -2.6,
-              "effect_units": -0.2
+              "effect": -0.0321,
+              "se": 0.0118,
+              "t": -2.72,
+              "effect_units": -0.21
             },
             "zones": {
               "label": "Shooting zones",
-              "n": 4087,
-              "nights": 51,
+              "n": 4201,
+              "nights": 52,
               "weight": 0.0,
               "basis": "1 + t/2",
-              "leans": 1620,
+              "leans": 1662,
               "followed": {
-                "bets": 1620,
-                "won": 0.4901,
+                "bets": 1662,
+                "won": 0.4904,
                 "priced": 0.5,
-                "per_bet": -0.0581
+                "per_bet": -0.0574
               },
-              "effect": -0.0265,
-              "se": 0.0089,
-              "t": -2.96,
-              "effect_units": -0.17
+              "effect": -0.0277,
+              "se": 0.0088,
+              "t": -3.14,
+              "effect_units": -0.18
             },
             "playtypes": {
               "label": "Play types",
-              "n": 3997,
-              "nights": 51,
+              "n": 4107,
+              "nights": 52,
               "weight": 0.0,
               "basis": "1 + t/2",
-              "leans": 1286,
+              "leans": 1334,
               "followed": {
-                "bets": 1286,
-                "won": 0.4883,
-                "priced": 0.5004,
-                "per_bet": -0.0623
+                "bets": 1334,
+                "won": 0.4843,
+                "priced": 0.5003,
+                "per_bet": -0.0702
               },
-              "effect": -0.03,
-              "se": 0.0109,
-              "t": -2.75,
-              "effect_units": -0.19
+              "effect": -0.0313,
+              "se": 0.0107,
+              "t": -2.93,
+              "effect_units": -0.2
             },
             "hit_rate": {
               "label": "Hit rate vs the line",
-              "n": 4267,
-              "nights": 56,
-              "weight": 1.57,
+              "n": 4381,
+              "nights": 57,
+              "weight": 1.47,
               "basis": "1 + t/2",
-              "leans": 1221,
+              "leans": 1267,
               "followed": {
-                "bets": 1221,
-                "won": 0.5217,
-                "priced": 0.5028,
-                "per_bet": -0.0014
+                "bets": 1267,
+                "won": 0.5193,
+                "priced": 0.5029,
+                "per_bet": -0.0066
               },
-              "effect": 0.0175,
-              "se": 0.0153,
-              "t": 1.14,
-              "effect_units": 0.11
+              "effect": 0.0143,
+              "se": 0.0152,
+              "t": 0.94,
+              "effect_units": 0.09
             },
             "split": {
               "label": "Home/away split",
-              "n": 4196,
-              "nights": 56,
-              "weight": 1.52,
+              "n": 4310,
+              "nights": 57,
+              "weight": 1.38,
               "basis": "1 + t/2",
-              "leans": 2343,
+              "leans": 2409,
               "followed": {
-                "bets": 2343,
-                "won": 0.5036,
+                "bets": 2409,
+                "won": 0.5002,
                 "priced": 0.5016,
-                "per_bet": -0.034
+                "per_bet": -0.0407
               },
-              "effect": 0.0096,
-              "se": 0.0093,
-              "t": 1.03,
-              "effect_units": 0.06
+              "effect": 0.0071,
+              "se": 0.0094,
+              "t": 0.75,
+              "effect_units": 0.05
             },
             "minutes": {
               "label": "Minutes trend",
-              "n": 3772,
-              "nights": 49,
-              "weight": 0.67,
+              "n": 3886,
+              "nights": 50,
+              "weight": 0.57,
               "basis": "1 + t/2",
-              "leans": 1556,
+              "leans": 1595,
               "followed": {
-                "bets": 1556,
-                "won": 0.5064,
-                "priced": 0.4996,
-                "per_bet": -0.025
+                "bets": 1595,
+                "won": 0.5066,
+                "priced": 0.4995,
+                "per_bet": -0.0246
               },
-              "effect": -0.0081,
+              "effect": -0.0106,
               "se": 0.0124,
-              "t": -0.65,
-              "effect_units": -0.05
+              "t": -0.85,
+              "effect_units": -0.07
             },
             "similar": {
               "label": "Similar players vs this opponent",
-              "n": 3519,
-              "nights": 49,
-              "weight": 0.43,
+              "n": 3633,
+              "nights": 50,
+              "weight": 0.41,
               "basis": "1 + t/2",
-              "leans": 1315,
+              "leans": 1360,
               "followed": {
-                "bets": 1315,
-                "won": 0.5057,
+                "bets": 1360,
+                "won": 0.5029,
                 "priced": 0.5011,
-                "per_bet": -0.0286
+                "per_bet": -0.0343
               },
-              "effect": -0.0203,
-              "se": 0.0178,
-              "t": -1.14,
+              "effect": -0.0204,
+              "se": 0.0173,
+              "t": -1.18,
               "effect_units": -0.13
             },
             "situation": {
               "label": "Situation",
-              "n": 4292,
-              "nights": 56,
-              "weight": 0.7,
+              "n": 4406,
+              "nights": 57,
+              "weight": 0.75,
               "basis": "1 + t/2",
-              "leans": 2129,
+              "leans": 2176,
               "followed": {
-                "bets": 2129,
-                "won": 0.4829,
-                "priced": 0.4986,
-                "per_bet": -0.0685
+                "bets": 2176,
+                "won": 0.4858,
+                "priced": 0.4985,
+                "per_bet": -0.0631
               },
-              "effect": -0.0111,
-              "se": 0.0187,
-              "t": -0.59,
-              "effect_units": -0.07
+              "effect": -0.0092,
+              "se": 0.0185,
+              "t": -0.5,
+              "effect_units": -0.06
             }
           }
         },
         "rebounds": {
           "label": "Rebounds",
-          "n": 4149,
-          "nights": 56,
-          "over_won": 0.4731,
+          "n": 4260,
+          "nights": 57,
+          "over_won": 0.4742,
           "over_priced": 0.4924,
           "median_line": 4.5,
           "checks": {
             "dvp": {
               "label": "Defense vs position",
-              "n": 4033,
-              "nights": 51,
-              "weight": 1.28,
+              "n": 4144,
+              "nights": 52,
+              "weight": 1.27,
               "basis": "1 + t/2",
-              "leans": 1707,
+              "leans": 1767,
               "followed": {
-                "bets": 1707,
-                "won": 0.4968,
-                "priced": 0.5012,
-                "per_bet": -0.045
+                "bets": 1767,
+                "won": 0.4969,
+                "priced": 0.5011,
+                "per_bet": -0.0444
               },
-              "effect": 0.0067,
-              "se": 0.0119,
-              "t": 0.57,
+              "effect": 0.0063,
+              "se": 0.0115,
+              "t": 0.55,
               "effect_units": 0.02
             },
             "hit_rate": {
               "label": "Hit rate vs the line",
-              "n": 4124,
-              "nights": 56,
-              "weight": 1.68,
+              "n": 4235,
+              "nights": 57,
+              "weight": 1.67,
               "basis": "1 + t/2",
-              "leans": 1279,
+              "leans": 1312,
               "followed": {
-                "bets": 1279,
-                "won": 0.5575,
-                "priced": 0.5319,
-                "per_bet": 0.0061
+                "bets": 1312,
+                "won": 0.5556,
+                "priced": 0.5321,
+                "per_bet": 0.0024
               },
-              "effect": 0.0226,
-              "se": 0.0165,
-              "t": 1.37,
+              "effect": 0.0217,
+              "se": 0.0161,
+              "t": 1.34,
               "effect_units": 0.05
             },
             "split": {
               "label": "Home/away split",
-              "n": 4052,
-              "nights": 56,
+              "n": 4163,
+              "nights": 57,
               "weight": 2.0,
               "basis": "1 + t/2",
-              "leans": 2019,
+              "leans": 2073,
               "followed": {
-                "bets": 2019,
-                "won": 0.5394,
-                "priced": 0.5226,
-                "per_bet": -0.0061
+                "bets": 2073,
+                "won": 0.5388,
+                "priced": 0.5224,
+                "per_bet": -0.0065
               },
-              "effect": 0.0294,
-              "se": 0.0091,
-              "t": 3.23,
+              "effect": 0.0298,
+              "se": 0.0089,
+              "t": 3.36,
               "effect_units": 0.07
             },
             "minutes": {
               "label": "Minutes trend",
-              "n": 3700,
-              "nights": 49,
-              "weight": 0.48,
+              "n": 3811,
+              "nights": 50,
+              "weight": 0.42,
               "basis": "1 + t/2",
-              "leans": 1519,
+              "leans": 1555,
               "followed": {
-                "bets": 1519,
-                "won": 0.4957,
-                "priced": 0.4964,
-                "per_bet": -0.0423
+                "bets": 1555,
+                "won": 0.4977,
+                "priced": 0.4968,
+                "per_bet": -0.0389
               },
-              "effect": -0.0128,
-              "se": 0.0123,
-              "t": -1.04,
+              "effect": -0.014,
+              "se": 0.0121,
+              "t": -1.15,
               "effect_units": -0.03
             },
             "similar": {
               "label": "Similar players vs this opponent",
-              "n": 3383,
-              "nights": 48,
-              "weight": 1.17,
+              "n": 3494,
+              "nights": 49,
+              "weight": 1.05,
               "basis": "1 + t/2",
-              "leans": 1386,
+              "leans": 1422,
               "followed": {
-                "bets": 1386,
-                "won": 0.5014,
-                "priced": 0.502,
-                "per_bet": -0.0372
+                "bets": 1422,
+                "won": 0.4986,
+                "priced": 0.5022,
+                "per_bet": -0.0428
               },
-              "effect": 0.0047,
+              "effect": 0.0014,
               "se": 0.0137,
-              "t": 0.34,
-              "effect_units": 0.01
+              "t": 0.1,
+              "effect_units": 0.0
             },
             "situation": {
               "label": "Situation",
-              "n": 4149,
-              "nights": 56,
-              "weight": 0.68,
+              "n": 4260,
+              "nights": 57,
+              "weight": 0.7,
               "basis": "1 + t/2",
-              "leans": 2077,
+              "leans": 2123,
               "followed": {
-                "bets": 2077,
-                "won": 0.4738,
+                "bets": 2123,
+                "won": 0.4753,
                 "priced": 0.4948,
-                "per_bet": -0.0791
+                "per_bet": -0.0757
               },
-              "effect": -0.0149,
-              "se": 0.0229,
-              "t": -0.65,
-              "effect_units": -0.04
+              "effect": -0.0135,
+              "se": 0.0225,
+              "t": -0.6,
+              "effect_units": -0.03
             }
           }
         },
         "assists": {
           "label": "Assists",
-          "n": 3737,
-          "nights": 56,
-          "over_won": 0.506,
-          "over_priced": 0.4941,
+          "n": 3837,
+          "nights": 57,
+          "over_won": 0.5053,
+          "over_priced": 0.4942,
           "median_line": 3.5,
           "checks": {
             "dvp": {
               "label": "Defense vs position",
-              "n": 3627,
-              "nights": 51,
+              "n": 3727,
+              "nights": 52,
               "weight": 2.0,
               "basis": "1 + t/2",
-              "leans": 1535,
+              "leans": 1576,
               "followed": {
-                "bets": 1535,
-                "won": 0.4932,
+                "bets": 1576,
+                "won": 0.4949,
                 "priced": 0.5022,
-                "per_bet": -0.0575
+                "per_bet": -0.0553
               },
-              "effect": 0.0232,
-              "se": 0.0112,
-              "t": 2.07,
+              "effect": 0.024,
+              "se": 0.011,
+              "t": 2.19,
               "effect_units": 0.05
             },
             "hit_rate": {
               "label": "Hit rate vs the line",
-              "n": 3714,
-              "nights": 56,
-              "weight": 0.88,
+              "n": 3814,
+              "nights": 57,
+              "weight": 0.77,
               "basis": "1 + t/2",
-              "leans": 1233,
+              "leans": 1275,
               "followed": {
-                "bets": 1233,
-                "won": 0.541,
-                "priced": 0.5423,
-                "per_bet": -0.0451
+                "bets": 1275,
+                "won": 0.5388,
+                "priced": 0.5421,
+                "per_bet": -0.0489
               },
-              "effect": -0.0038,
+              "effect": -0.0075,
               "se": 0.0164,
-              "t": -0.23,
-              "effect_units": -0.01
+              "t": -0.46,
+              "effect_units": -0.02
             },
             "split": {
               "label": "Home/away split",
-              "n": 3645,
-              "nights": 56,
-              "weight": 0.99,
+              "n": 3745,
+              "nights": 57,
+              "weight": 0.92,
               "basis": "1 + t/2",
-              "leans": 1955,
+              "leans": 2007,
               "followed": {
-                "bets": 1955,
-                "won": 0.5468,
-                "priced": 0.5293,
-                "per_bet": -0.0106
+                "bets": 2007,
+                "won": 0.5461,
+                "priced": 0.5292,
+                "per_bet": -0.0116
               },
-              "effect": -0.0003,
-              "se": 0.0118,
-              "t": -0.03,
+              "effect": -0.0018,
+              "se": 0.0116,
+              "t": -0.16,
               "effect_units": -0.0
             },
             "minutes": {
               "label": "Minutes trend",
-              "n": 3347,
-              "nights": 49,
-              "weight": 1.8,
+              "n": 3447,
+              "nights": 50,
+              "weight": 1.76,
               "basis": "1 + t/2",
-              "leans": 1364,
+              "leans": 1396,
               "followed": {
-                "bets": 1364,
-                "won": 0.511,
+                "bets": 1396,
+                "won": 0.5107,
                 "priced": 0.5011,
-                "per_bet": -0.0228
+                "per_bet": -0.0227
               },
-              "effect": 0.0193,
-              "se": 0.0121,
-              "t": 1.6,
+              "effect": 0.0181,
+              "se": 0.0119,
+              "t": 1.52,
               "effect_units": 0.04
             },
             "similar": {
               "label": "Similar players vs this opponent",
-              "n": 2971,
-              "nights": 48,
+              "n": 3071,
+              "nights": 49,
               "weight": 1.31,
               "basis": "1 + t/2",
-              "leans": 1033,
+              "leans": 1060,
               "followed": {
-                "bets": 1033,
-                "won": 0.485,
-                "priced": 0.4989,
-                "per_bet": -0.0692
+                "bets": 1060,
+                "won": 0.4868,
+                "priced": 0.4988,
+                "per_bet": -0.0647
               },
-              "effect": 0.0071,
-              "se": 0.0113,
+              "effect": 0.0069,
+              "se": 0.0111,
               "t": 0.63,
               "effect_units": 0.01
             },
             "situation": {
               "label": "Situation",
-              "n": 3737,
-              "nights": 56,
-              "weight": 1.21,
+              "n": 3837,
+              "nights": 57,
+              "weight": 1.28,
               "basis": "1 + t/2",
-              "leans": 1894,
+              "leans": 1935,
               "followed": {
-                "bets": 1894,
-                "won": 0.5079,
-                "priced": 0.498,
-                "per_bet": -0.0268
+                "bets": 1935,
+                "won": 0.508,
+                "priced": 0.4981,
+                "per_bet": -0.0263
               },
-              "effect": 0.0103,
-              "se": 0.024,
-              "t": 0.43,
-              "effect_units": 0.02
+              "effect": 0.0131,
+              "se": 0.0237,
+              "t": 0.55,
+              "effect_units": 0.03
             },
             "passing": {
               "label": "Passing projection",
-              "n": 3479,
-              "nights": 49,
+              "n": 3579,
+              "nights": 50,
               "weight": 2.0,
               "basis": "1 + t/2",
-              "leans": 1812,
+              "leans": 1860,
               "followed": {
-                "bets": 1812,
-                "won": 0.5778,
+                "bets": 1860,
+                "won": 0.578,
                 "priced": 0.5476,
-                "per_bet": 0.0117
+                "per_bet": 0.0122
               },
-              "effect": 0.0358,
-              "se": 0.0143,
-              "t": 2.51,
-              "effect_units": 0.08
+              "effect": 0.0352,
+              "se": 0.014,
+              "t": 2.52,
+              "effect_units": 0.07
             }
           }
         },
         "all": {
           "label": "Every prop (used for combos)",
-          "n": 12797,
-          "nights": 56,
-          "over_won": 0.4827,
+          "n": 13122,
+          "nights": 57,
+          "over_won": 0.4836,
           "over_priced": 0.4952,
           "median_line": null,
           "checks": {
             "dvp": {
               "label": "Defense vs position",
-              "n": 12354,
-              "nights": 51,
-              "weight": 0.85,
+              "n": 12679,
+              "nights": 52,
+              "weight": 0.84,
               "basis": "1 + t/2",
-              "leans": 5231,
+              "leans": 5386,
               "followed": {
-                "bets": 5231,
-                "won": 0.4886,
-                "priced": 0.5011,
-                "per_bet": -0.0626
+                "bets": 5386,
+                "won": 0.4894,
+                "priced": 0.501,
+                "per_bet": -0.0613
               },
-              "effect": -0.0021,
-              "se": 0.0069,
-              "t": -0.3
+              "effect": -0.0022,
+              "se": 0.0067,
+              "t": -0.33
             },
             "zones": {
               "label": "Shooting zones",
-              "n": 4089,
-              "nights": 51,
+              "n": 4203,
+              "nights": 52,
               "weight": 0.0,
               "basis": "1 + t/2",
-              "leans": 1622,
+              "leans": 1664,
               "followed": {
-                "bets": 1622,
-                "won": 0.4901,
+                "bets": 1664,
+                "won": 0.4904,
                 "priced": 0.5,
-                "per_bet": -0.0581
+                "per_bet": -0.0574
               },
-              "effect": -0.0263,
-              "se": 0.0089,
-              "t": -2.96
+              "effect": -0.0275,
+              "se": 0.0088,
+              "t": -3.13
             },
             "playtypes": {
               "label": "Play types",
-              "n": 3999,
-              "nights": 51,
+              "n": 4109,
+              "nights": 52,
               "weight": 0.0,
               "basis": "1 + t/2",
-              "leans": 1286,
+              "leans": 1334,
               "followed": {
-                "bets": 1286,
-                "won": 0.4883,
-                "priced": 0.5004,
-                "per_bet": -0.0623
+                "bets": 1334,
+                "won": 0.4843,
+                "priced": 0.5003,
+                "per_bet": -0.0702
               },
-              "effect": -0.03,
-              "se": 0.0109,
-              "t": -2.75
+              "effect": -0.0313,
+              "se": 0.0107,
+              "t": -2.93
             },
             "hit_rate": {
               "label": "Hit rate vs the line",
-              "n": 12713,
-              "nights": 56,
-              "weight": 1.38,
+              "n": 13038,
+              "nights": 57,
+              "weight": 1.29,
               "basis": "1 + t/2",
-              "leans": 3972,
+              "leans": 4093,
               "followed": {
-                "bets": 3972,
-                "won": 0.5385,
-                "priced": 0.5243,
-                "per_bet": -0.0141
+                "bets": 4093,
+                "won": 0.5365,
+                "priced": 0.5244,
+                "per_bet": -0.0181
               },
-              "effect": 0.0087,
+              "effect": 0.0066,
               "se": 0.0115,
-              "t": 0.76
+              "t": 0.57
             },
             "split": {
               "label": "Home/away split",
-              "n": 12474,
-              "nights": 56,
-              "weight": 1.76,
+              "n": 12799,
+              "nights": 57,
+              "weight": 1.69,
               "basis": "1 + t/2",
-              "leans": 6786,
+              "leans": 6958,
               "followed": {
-                "bets": 6786,
-                "won": 0.5284,
-                "priced": 0.5157,
-                "per_bet": -0.0158
+                "bets": 6958,
+                "won": 0.5269,
+                "priced": 0.5156,
+                "per_bet": -0.0185
               },
-              "effect": 0.0115,
+              "effect": 0.0103,
               "se": 0.0075,
-              "t": 1.52
+              "t": 1.38
             },
             "minutes": {
               "label": "Minutes trend",
-              "n": 11255,
-              "nights": 49,
-              "weight": 1.01,
+              "n": 11580,
+              "nights": 50,
+              "weight": 0.94,
               "basis": "1 + t/2",
-              "leans": 4658,
+              "leans": 4765,
               "followed": {
-                "bets": 4658,
-                "won": 0.5026,
-                "priced": 0.4989,
-                "per_bet": -0.0334
+                "bets": 4765,
+                "won": 0.5033,
+                "priced": 0.499,
+                "per_bet": -0.0321
               },
-              "effect": 0.0002,
+              "effect": -0.0014,
               "se": 0.0112,
-              "t": 0.02
+              "t": -0.12
             },
             "similar": {
               "label": "Similar players vs this opponent",
-              "n": 9873,
-              "nights": 49,
-              "weight": 1.1,
+              "n": 10198,
+              "nights": 50,
+              "weight": 1.02,
               "basis": "1 + t/2",
-              "leans": 3734,
+              "leans": 3842,
               "followed": {
-                "bets": 3734,
-                "won": 0.4984,
-                "priced": 0.5008,
-                "per_bet": -0.043
+                "bets": 3842,
+                "won": 0.4969,
+                "priced": 0.5009,
+                "per_bet": -0.0458
               },
-              "effect": 0.0017,
-              "se": 0.0082,
-              "t": 0.2
+              "effect": 0.0003,
+              "se": 0.0081,
+              "t": 0.04
             },
             "situation": {
               "label": "Situation",
-              "n": 12797,
-              "nights": 56,
-              "weight": 0.76,
+              "n": 13122,
+              "nights": 57,
+              "weight": 0.81,
               "basis": "1 + t/2",
-              "leans": 6394,
+              "leans": 6528,
               "followed": {
-                "bets": 6394,
-                "won": 0.4855,
+                "bets": 6528,
+                "won": 0.487,
                 "priced": 0.4971,
-                "per_bet": -0.0635
+                "per_bet": -0.0604
               },
-              "effect": -0.0081,
-              "se": 0.0167,
-              "t": -0.49
+              "effect": -0.0062,
+              "se": 0.0165,
+              "t": -0.38
             },
             "passing": {
               "label": "Passing projection",
-              "n": 3479,
-              "nights": 49,
+              "n": 3579,
+              "nights": 50,
               "weight": 2.0,
               "basis": "1 + t/2",
-              "leans": 1812,
+              "leans": 1860,
               "followed": {
-                "bets": 1812,
-                "won": 0.5778,
+                "bets": 1860,
+                "won": 0.578,
                 "priced": 0.5476,
-                "per_bet": 0.0117
+                "per_bet": 0.0122
               },
-              "effect": 0.0358,
-              "se": 0.0143,
-              "t": 2.51
+              "effect": 0.0352,
+              "se": 0.014,
+              "t": 2.52
             }
           }
         }
       }
     },
     "published": {
-      "n": 762,
-      "hit": 0.5,
-      "per_bet": -0.0146
+      "n": 776,
+      "hit": 0.5026,
+      "per_bet": -0.0091
     }
   }
 }
