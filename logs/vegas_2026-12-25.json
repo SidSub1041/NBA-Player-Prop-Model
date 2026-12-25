@@ -48,9 +48,9 @@
    "commence_time": "2026-12-25T19:30:00Z",
    "home": "BOS",
    "markets": {
-    "player_assists": "2026-12-25T18:49:45Z",
-    "player_points": "2026-12-25T18:49:45Z",
-    "player_rebounds": "2026-12-25T18:49:45Z"
+    "player_assists": "2026-12-25T19:20:01Z",
+    "player_points": "2026-12-25T19:20:01Z",
+    "player_rebounds": "2026-12-25T19:20:01Z"
    },
    "teams": [
     "BOS",
@@ -649,12 +649,42 @@
    "under_odds": "-115"
   },
   "andrew wiggins|points": {
-   "alts": [],
-   "books": 2,
+   "alts": [
+    {
+     "book": "Bovada",
+     "line": 4.5,
+     "over": "-260",
+     "under": "+190"
+    },
+    {
+     "book": "Bovada",
+     "line": 5.5,
+     "over": "-165",
+     "under": "+125"
+    },
+    {
+     "book": "Bovada",
+     "line": 7.5,
+     "over": "+130",
+     "under": "-170"
+    },
+    {
+     "book": "Bovada",
+     "line": 8.5,
+     "over": "+180",
+     "under": "-245"
+    }
+   ],
+   "books": 3,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
-   "line": 6.5,
+   "fetched_at": "2026-12-25T19:20:01Z",
+   "line": 5.5,
    "offers": {
+    "Bovada": {
+     "line": 6.5,
+     "over": "-110",
+     "under": "-120"
+    },
     "Caesars": {
      "line": 5.5,
      "over": "-134",
@@ -662,30 +692,42 @@
     },
     "DraftKings": {
      "line": 6.5,
-     "over": "-107",
-     "under": "-119"
+     "over": "-109",
+     "under": "-117"
     },
     "Fanatics": {
-     "line": 6.5,
-     "over": "+100",
-     "under": "-135"
+     "line": 5.5,
+     "over": "-140",
+     "under": "+105"
     }
    },
-   "over_book": "Fanatics",
-   "over_odds": "+100",
+   "over_book": "Caesars",
+   "over_odds": "-134",
    "player": "Andrew Wiggins",
    "stat": "points",
    "tier": "books",
-   "under_book": "DraftKings",
-   "under_odds": "-119"
+   "under_book": "Bovada",
+   "under_odds": "+125"
   },
   "andrew wiggins|rebounds": {
-   "alts": [],
-   "books": 1,
+   "alts": [
+    {
+     "book": "Bovada",
+     "line": 1.5,
+     "over": "-250",
+     "under": "+185"
+    }
+   ],
+   "books": 2,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 2.5,
    "offers": {
+    "Bovada": {
+     "line": 2.5,
+     "over": "+115",
+     "under": "-150"
+    },
     "DraftKings": {
      "line": 2.5,
      "over": "+116",
@@ -697,8 +739,8 @@
    "player": "Andrew Wiggins",
    "stat": "rebounds",
    "tier": "books",
-   "under_book": "DraftKings",
-   "under_odds": "-153"
+   "under_book": "Bovada",
+   "under_odds": "-150"
   },
   "anfernee simons|points": {
    "alts": [
@@ -1242,7 +1284,7 @@
    ],
    "books": 8,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 3.5,
    "offers": {
     "BetMGM": {
@@ -1252,13 +1294,13 @@
     },
     "BetOnline.ag": {
      "line": 3.5,
-     "over": "+113",
-     "under": "-147"
+     "over": "+117",
+     "under": "-152"
     },
     "BetRivers": {
      "line": 3.5,
-     "over": "+120",
-     "under": "-165"
+     "over": "+123",
+     "under": "-167"
     },
     "Bovada": {
      "line": 3.5,
@@ -1272,27 +1314,27 @@
     },
     "DraftKings": {
      "line": 3.5,
-     "over": "+107",
-     "under": "-141"
+     "over": "+111",
+     "under": "-146"
     },
     "FanDuel": {
      "line": 3.5,
-     "over": "+116",
-     "under": "-148"
+     "over": "+128",
+     "under": "-164"
     },
     "Fanatics": {
      "line": 3.5,
-     "over": "+110",
-     "under": "-150"
+     "over": "+115",
+     "under": "-155"
     }
    },
-   "over_book": "BetRivers",
-   "over_odds": "+120",
+   "over_book": "FanDuel",
+   "over_odds": "+128",
    "player": "Bam Adebayo",
    "stat": "assists",
    "tier": "books",
-   "under_book": "DraftKings",
-   "under_odds": "-141"
+   "under_book": "Bovada",
+   "under_odds": "-145"
   },
   "bam adebayo|points": {
    "alts": [
@@ -1335,7 +1377,7 @@
    ],
    "books": 7,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 17.5,
    "offers": {
     "BetMGM": {
@@ -1345,13 +1387,13 @@
     },
     "BetOnline.ag": {
      "line": 17.5,
-     "over": "-106",
-     "under": "-122"
+     "over": "-105",
+     "under": "-123"
     },
     "BetRivers": {
      "line": 18.5,
-     "over": "-109",
-     "under": "-124"
+     "over": "-117",
+     "under": "-115"
     },
     "Bovada": {
      "line": 17.5,
@@ -1407,9 +1449,9 @@
      "under": "+125"
     }
    ],
-   "books": 8,
+   "books": 9,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 8.5,
    "offers": {
     "BetMGM": {
@@ -1423,9 +1465,9 @@
      "under": "-122"
     },
     "BetRivers": {
-     "line": 9.5,
-     "over": "+120",
-     "under": "-165"
+     "line": 8.5,
+     "over": "-129",
+     "under": "-106"
     },
     "Bovada": {
      "line": 8.5,
@@ -1434,8 +1476,8 @@
     },
     "Caesars": {
      "line": 8.5,
-     "over": "-102",
-     "under": "-128"
+     "over": "-107",
+     "under": "-125"
     },
     "Circa Sports": {
      "line": 8.5,
@@ -1449,8 +1491,8 @@
     },
     "FanDuel": {
      "line": 8.5,
-     "over": "-113",
-     "under": "-113"
+     "over": "-115",
+     "under": "-111"
     },
     "Fanatics": {
      "line": 8.5,
@@ -1463,8 +1505,8 @@
    "player": "Bam Adebayo",
    "stat": "rebounds",
    "tier": "books",
-   "under_book": "FanDuel",
-   "under_odds": "-113"
+   "under_book": "BetRivers",
+   "under_odds": "-106"
   },
   "baylor scheierman|points": {
    "alts": [
@@ -1495,7 +1537,7 @@
    ],
    "books": 7,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 6.5,
    "offers": {
     "BetMGM": {
@@ -1510,8 +1552,8 @@
     },
     "BetRivers": {
      "line": 5.5,
-     "over": "-137",
-     "under": "+102"
+     "over": "-136",
+     "under": "+100"
     },
     "Bovada": {
      "line": 6.5,
@@ -1525,13 +1567,13 @@
     },
     "DraftKings": {
      "line": 6.5,
-     "over": "-102",
-     "under": "-125"
+     "over": "-103",
+     "under": "-124"
     },
     "FanDuel": {
      "line": 6.5,
-     "over": "-104",
-     "under": "-122"
+     "over": "-106",
+     "under": "-120"
     },
     "Fanatics": {
      "line": 6.5,
@@ -1540,7 +1582,7 @@
     }
    },
    "over_book": "DraftKings",
-   "over_odds": "-102",
+   "over_odds": "-103",
    "player": "Baylor Scheierman",
    "stat": "points",
    "tier": "books",
@@ -1558,7 +1600,7 @@
    ],
    "books": 7,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 3.5,
    "offers": {
     "BetMGM": {
@@ -1574,7 +1616,7 @@
     "BetRivers": {
      "line": 3.5,
      "over": "-129",
-     "under": "-105"
+     "under": "-106"
     },
     "Bovada": {
      "line": 3.5,
@@ -1588,8 +1630,8 @@
     },
     "DraftKings": {
      "line": 3.5,
-     "over": "-124",
-     "under": "-106"
+     "over": "-127",
+     "under": "-103"
     },
     "Fanatics": {
      "line": 3.5,
@@ -1597,8 +1639,8 @@
      "under": "-105"
     }
    },
-   "over_book": "DraftKings",
-   "over_odds": "-124",
+   "over_book": "Fanatics",
+   "over_odds": "-125",
    "player": "Baylor Scheierman",
    "stat": "rebounds",
    "tier": "books",
@@ -1798,43 +1840,85 @@
    "under_odds": "-141"
   },
   "bobby portis|points": {
-   "alts": [],
-   "books": 2,
+   "alts": [
+    {
+     "book": "Bovada",
+     "line": 5.5,
+     "over": "-220",
+     "under": "+165"
+    },
+    {
+     "book": "Bovada",
+     "line": 6.5,
+     "over": "-145",
+     "under": "+110"
+    },
+    {
+     "book": "Bovada",
+     "line": 8.5,
+     "over": "+140",
+     "under": "-185"
+    },
+    {
+     "book": "Bovada",
+     "line": 9.5,
+     "over": "+190",
+     "under": "-260"
+    }
+   ],
+   "books": 4,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 7.5,
    "offers": {
+    "Bovada": {
+     "line": 7.5,
+     "over": "+100",
+     "under": "-130"
+    },
     "Caesars": {
-     "line": 6.5,
-     "over": "-134",
-     "under": "+100"
+     "line": 7.5,
+     "over": "+101",
+     "under": "-136"
     },
     "DraftKings": {
      "line": 7.5,
-     "over": "-102",
-     "under": "-124"
+     "over": "-101",
+     "under": "-126"
     },
     "Fanatics": {
      "line": 7.5,
-     "over": "-105",
-     "under": "-125"
+     "over": "+100",
+     "under": "-135"
     }
    },
-   "over_book": "DraftKings",
-   "over_odds": "-102",
+   "over_book": "Caesars",
+   "over_odds": "+101",
    "player": "Bobby Portis",
    "stat": "points",
    "tier": "books",
    "under_book": "DraftKings",
-   "under_odds": "-124"
+   "under_odds": "-126"
   },
   "bobby portis|rebounds": {
-   "alts": [],
-   "books": 3,
+   "alts": [
+    {
+     "book": "Bovada",
+     "line": 4.5,
+     "over": "+135",
+     "under": "-180"
+    }
+   ],
+   "books": 4,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 3.5,
    "offers": {
+    "Bovada": {
+     "line": 3.5,
+     "over": "-150",
+     "under": "+115"
+    },
     "Caesars": {
      "line": 3.5,
      "over": "-154",
@@ -1842,22 +1926,22 @@
     },
     "DraftKings": {
      "line": 3.5,
-     "over": "-154",
-     "under": "+117"
+     "over": "-149",
+     "under": "+113"
     },
     "Fanatics": {
      "line": 3.5,
-     "over": "-135",
-     "under": "+100"
+     "over": "-150",
+     "under": "+110"
     }
    },
-   "over_book": "Fanatics",
-   "over_odds": "-135",
+   "over_book": "DraftKings",
+   "over_odds": "-149",
    "player": "Bobby Portis",
    "stat": "rebounds",
    "tier": "books",
-   "under_book": "DraftKings",
-   "under_odds": "+117"
+   "under_book": "Caesars",
+   "under_odds": "+115"
   },
   "brandin podziemski|assists": {
    "alts": [
@@ -2730,19 +2814,19 @@
     {
      "book": "Bovada",
      "line": 6.5,
-     "over": "-215",
-     "under": "+160"
+     "over": "-230",
+     "under": "+170"
     },
     {
      "book": "Bovada",
      "line": 8.5,
-     "over": "+145",
-     "under": "-190"
+     "over": "+140",
+     "under": "-185"
     }
    ],
    "books": 9,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 7.5,
    "offers": {
     "BetMGM": {
@@ -2757,13 +2841,13 @@
     },
     "BetRivers": {
      "line": 7.5,
-     "over": "-117",
-     "under": "-115"
+     "over": "-118",
+     "under": "-114"
     },
     "Bovada": {
      "line": 7.5,
-     "over": "-120",
-     "under": "-110"
+     "over": "-125",
+     "under": "-105"
     },
     "Caesars": {
      "line": 7.5,
@@ -2777,8 +2861,8 @@
     },
     "DraftKings": {
      "line": 7.5,
-     "over": "-121",
-     "under": "-108"
+     "over": "-127",
+     "under": "-104"
     },
     "FanDuel": {
      "line": 7.5,
@@ -2792,7 +2876,7 @@
     }
    },
    "over_book": "BetRivers",
-   "over_odds": "-117",
+   "over_odds": "-118",
    "player": "Davion Mitchell",
    "stat": "assists",
    "tier": "books",
@@ -2804,43 +2888,43 @@
     {
      "book": "Bovada",
      "line": 9.5,
-     "over": "-260",
-     "under": "+190"
+     "over": "-280",
+     "under": "+205"
     },
     {
      "book": "Bovada",
      "line": 10.5,
-     "over": "-190",
-     "under": "+145"
+     "over": "-200",
+     "under": "+150"
     },
     {
      "book": "Bovada",
      "line": 11.5,
-     "over": "-135",
-     "under": "+105"
+     "over": "-145",
+     "under": "+110"
     },
     {
      "book": "Bovada",
      "line": 13.5,
-     "over": "+125",
-     "under": "-165"
+     "over": "+120",
+     "under": "-160"
     },
     {
      "book": "Bovada",
      "line": 14.5,
-     "over": "+160",
-     "under": "-215"
+     "over": "+155",
+     "under": "-210"
     },
     {
      "book": "Bovada",
      "line": 15.5,
-     "over": "+205",
-     "under": "-280"
+     "over": "+200",
+     "under": "-275"
     }
    ],
    "books": 8,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 12.5,
    "offers": {
     "BetMGM": {
@@ -2860,8 +2944,8 @@
     },
     "Bovada": {
      "line": 12.5,
-     "over": "-105",
-     "under": "-125"
+     "over": "-110",
+     "under": "-120"
     },
     "Caesars": {
      "line": 12.5,
@@ -2875,13 +2959,13 @@
     },
     "DraftKings": {
      "line": 12.5,
-     "over": "-105",
-     "under": "-121"
+     "over": "-109",
+     "under": "-117"
     },
     "FanDuel": {
      "line": 12.5,
-     "over": "-104",
-     "under": "-122"
+     "over": "-102",
+     "under": "-125"
     },
     "Fanatics": {
      "line": 12.5,
@@ -2890,18 +2974,25 @@
     }
    },
    "over_book": "FanDuel",
-   "over_odds": "-104",
+   "over_odds": "-102",
    "player": "Davion Mitchell",
    "stat": "points",
    "tier": "books",
-   "under_book": "Circa Sports",
-   "under_odds": "-120"
+   "under_book": "DraftKings",
+   "under_odds": "-117"
   },
   "davion mitchell|rebounds": {
-   "alts": [],
+   "alts": [
+    {
+     "book": "Bovada",
+     "line": 3.5,
+     "over": "+200",
+     "under": "-275"
+    }
+   ],
    "books": 7,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 2.5,
    "offers": {
     "BetMGM": {
@@ -2911,8 +3002,8 @@
     },
     "BetOnline.ag": {
      "line": 2.5,
-     "over": "-110",
-     "under": "-118"
+     "over": "-109",
+     "under": "-119"
     },
     "BetRivers": {
      "line": 2.5,
@@ -2921,8 +3012,8 @@
     },
     "Bovada": {
      "line": 2.5,
-     "over": "-105",
-     "under": "-125"
+     "over": "-110",
+     "under": "-120"
     },
     "Caesars": {
      "line": 2.5,
@@ -2931,17 +3022,17 @@
     },
     "DraftKings": {
      "line": 2.5,
-     "over": "-104",
-     "under": "-127"
+     "over": "-108",
+     "under": "-122"
     },
     "FanDuel": {
      "line": 2.5,
-     "over": "-113",
-     "under": "-113"
+     "over": "-108",
+     "under": "-118"
     }
    },
-   "over_book": "DraftKings",
-   "over_odds": "-104",
+   "over_book": "BetMGM",
+   "over_odds": "-105",
    "player": "Davion Mitchell",
    "stat": "rebounds",
    "tier": "books",
@@ -3241,8 +3332,8 @@
     {
      "book": "Bovada",
      "line": 4.5,
-     "over": "-180",
-     "under": "+135"
+     "over": "-170",
+     "under": "+130"
     },
     {
      "book": "Bovada",
@@ -3251,9 +3342,9 @@
      "under": "-290"
     }
    ],
-   "books": 7,
+   "books": 6,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 5.5,
    "offers": {
     "BetMGM": {
@@ -3263,18 +3354,18 @@
     },
     "BetOnline.ag": {
      "line": 5.5,
-     "over": "+113",
-     "under": "-147"
+     "over": "+112",
+     "under": "-145"
     },
     "BetRivers": {
      "line": 4.5,
-     "over": "-155",
-     "under": "+114"
+     "over": "-152",
+     "under": "+112"
     },
     "Bovada": {
      "line": 5.5,
-     "over": "+110",
-     "under": "-145"
+     "over": "+115",
+     "under": "-150"
     },
     "Caesars": {
      "line": 5.5,
@@ -3282,14 +3373,14 @@
      "under": "-143"
     },
     "DraftKings": {
-     "line": 5.5,
-     "over": "+118",
-     "under": "-155"
+     "line": 4.5,
+     "over": "-157",
+     "under": "+119"
     },
     "FanDuel": {
      "line": 5.5,
-     "over": "+108",
-     "under": "-138"
+     "over": "+106",
+     "under": "-136"
     },
     "Fanatics": {
      "line": 5.5,
@@ -3297,13 +3388,13 @@
      "under": "-140"
     }
    },
-   "over_book": "DraftKings",
-   "over_odds": "+118",
+   "over_book": "Bovada",
+   "over_odds": "+115",
    "player": "Derrick White",
    "stat": "assists",
    "tier": "books",
    "under_book": "FanDuel",
-   "under_odds": "-138"
+   "under_odds": "-136"
   },
   "derrick white|points": {
    "alts": [
@@ -3346,7 +3437,7 @@
    ],
    "books": 8,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 14.5,
    "offers": {
     "BetMGM": {
@@ -3361,8 +3452,8 @@
     },
     "BetRivers": {
      "line": 14.5,
-     "over": "-115",
-     "under": "-117"
+     "over": "-112",
+     "under": "-121"
     },
     "Bovada": {
      "line": 14.5,
@@ -3386,8 +3477,8 @@
     },
     "FanDuel": {
      "line": 14.5,
-     "over": "-111",
-     "under": "-115"
+     "over": "-113",
+     "under": "-113"
     },
     "Fanatics": {
      "line": 14.5,
@@ -3408,19 +3499,19 @@
     {
      "book": "Bovada",
      "line": 2.5,
-     "over": "-230",
-     "under": "+170"
+     "over": "-220",
+     "under": "+165"
     },
     {
      "book": "Bovada",
      "line": 4.5,
-     "over": "+205",
-     "under": "-280"
+     "over": "+215",
+     "under": "-295"
     }
    ],
    "books": 8,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 3.5,
    "offers": {
     "BetMGM": {
@@ -3435,13 +3526,13 @@
     },
     "BetRivers": {
      "line": 3.5,
-     "over": "-103",
-     "under": "-132"
+     "over": "+100",
+     "under": "-136"
     },
     "Bovada": {
      "line": 3.5,
-     "over": "+100",
-     "under": "-130"
+     "over": "+105",
+     "under": "-135"
     },
     "Caesars": {
      "line": 3.5,
@@ -3450,27 +3541,27 @@
     },
     "DraftKings": {
      "line": 3.5,
-     "over": "-101",
-     "under": "-130"
+     "over": "+102",
+     "under": "-135"
     },
     "FanDuel": {
      "line": 3.5,
-     "over": "-106",
-     "under": "-120"
+     "over": "-111",
+     "under": "-115"
     },
     "Fanatics": {
      "line": 3.5,
-     "over": "+100",
-     "under": "-135"
+     "over": "-105",
+     "under": "-125"
     }
    },
-   "over_book": "Fanatics",
-   "over_odds": "+100",
+   "over_book": "Bovada",
+   "over_odds": "+105",
    "player": "Derrick White",
    "stat": "rebounds",
    "tier": "books",
    "under_book": "FanDuel",
-   "under_odds": "-120"
+   "under_odds": "-115"
   },
   "devin vassell|assists": {
    "alts": [
@@ -4171,9 +4262,9 @@
      "under": "-275"
     }
    ],
-   "books": 9,
+   "books": 8,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 5.5,
    "offers": {
     "BetMGM": {
@@ -4183,8 +4274,8 @@
     },
     "BetOnline.ag": {
      "line": 5.5,
-     "over": "+117",
-     "under": "-152"
+     "over": "+113",
+     "under": "-147"
     },
     "BetRivers": {
      "line": 5.5,
@@ -4212,17 +4303,17 @@
      "under": "-136"
     },
     "FanDuel": {
-     "line": 5.5,
-     "over": "+130",
-     "under": "-166"
+     "line": 4.5,
+     "over": "-166",
+     "under": "+130"
     },
     "Fanatics": {
      "line": 5.5,
-     "over": "+110",
-     "under": "-150"
+     "over": "+115",
+     "under": "-155"
     }
    },
-   "over_book": "FanDuel",
+   "over_book": "Circa Sports",
    "over_odds": "+130",
    "player": "Giannis Antetokounmpo",
    "stat": "assists",
@@ -4269,9 +4360,9 @@
      "under": "-210"
     }
    ],
-   "books": 4,
+   "books": 7,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 25.5,
    "offers": {
     "BetMGM": {
@@ -4280,14 +4371,14 @@
      "under": "-105"
     },
     "BetOnline.ag": {
-     "line": 26.5,
-     "over": "-106",
-     "under": "-122"
+     "line": 25.5,
+     "over": "-116",
+     "under": "-111"
     },
     "BetRivers": {
      "line": 26.5,
-     "over": "-117",
-     "under": "-115"
+     "over": "-115",
+     "under": "-117"
     },
     "Bovada": {
      "line": 25.5,
@@ -4295,9 +4386,9 @@
      "under": "-115"
     },
     "Caesars": {
-     "line": 26.5,
-     "over": "-106",
-     "under": "-125"
+     "line": 25.5,
+     "over": "-127",
+     "under": "-106"
     },
     "DraftKings": {
      "line": 25.5,
@@ -4305,9 +4396,9 @@
      "under": "-112"
     },
     "FanDuel": {
-     "line": 26.5,
-     "over": "-108",
-     "under": "-118"
+     "line": 25.5,
+     "over": "-115",
+     "under": "-111"
     },
     "Fanatics": {
      "line": 25.5,
@@ -4340,7 +4431,7 @@
    ],
    "books": 7,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 12.5,
    "offers": {
     "BetMGM": {
@@ -4355,8 +4446,8 @@
     },
     "BetRivers": {
      "line": 12.5,
-     "over": "-105",
-     "under": "-130"
+     "over": "-104",
+     "under": "-132"
     },
     "Bovada": {
      "line": 12.5,
@@ -4380,17 +4471,17 @@
     },
     "FanDuel": {
      "line": 12.5,
-     "over": "+108",
-     "under": "-138"
+     "over": "+112",
+     "under": "-142"
     },
     "Fanatics": {
      "line": 11.5,
-     "over": "-135",
-     "under": "+100"
+     "over": "-125",
+     "under": "-105"
     }
    },
-   "over_book": "Caesars",
-   "over_odds": "+110",
+   "over_book": "FanDuel",
+   "over_odds": "+112",
    "player": "Giannis Antetokounmpo",
    "stat": "rebounds",
    "tier": "books",
@@ -6112,9 +6203,9 @@
      "under": "-190"
     }
    ],
-   "books": 8,
+   "books": 7,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 6.5,
    "offers": {
     "BetMGM": {
@@ -6129,7 +6220,7 @@
     },
     "BetRivers": {
      "line": 7.5,
-     "over": "+104",
+     "over": "+105",
      "under": "-141"
     },
     "Bovada": {
@@ -6154,13 +6245,13 @@
     },
     "FanDuel": {
      "line": 6.5,
-     "over": "-146",
-     "under": "+114"
+     "over": "-150",
+     "under": "+118"
     },
     "Fanatics": {
-     "line": 6.5,
-     "over": "-150",
-     "under": "+110"
+     "line": 7.5,
+     "over": "+110",
+     "under": "-150"
     }
    },
    "over_book": "Bovada",
@@ -6168,7 +6259,7 @@
    "player": "Jayson Tatum",
    "stat": "assists",
    "tier": "books",
-   "under_book": "BetOnline.ag",
+   "under_book": "FanDuel",
    "under_odds": "+118"
   },
   "jayson tatum|points": {
@@ -6210,9 +6301,9 @@
      "under": "-170"
     }
    ],
-   "books": 7,
+   "books": 8,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 28.5,
    "offers": {
     "BetMGM": {
@@ -6222,13 +6313,13 @@
     },
     "BetOnline.ag": {
      "line": 28.5,
-     "over": "-106",
-     "under": "-122"
+     "over": "-125",
+     "under": "-103"
     },
     "BetRivers": {
-     "line": 27.5,
-     "over": "-130",
-     "under": "-105"
+     "line": 28.5,
+     "over": "-118",
+     "under": "-114"
     },
     "Bovada": {
      "line": 28.5,
@@ -6252,8 +6343,8 @@
     },
     "FanDuel": {
      "line": 28.5,
-     "over": "+100",
-     "under": "-128"
+     "over": "-104",
+     "under": "-122"
     },
     "Fanatics": {
      "line": 27.5,
@@ -6262,12 +6353,12 @@
     }
    },
    "over_book": "FanDuel",
-   "over_odds": "+100",
+   "over_odds": "-104",
    "player": "Jayson Tatum",
    "stat": "points",
    "tier": "books",
-   "under_book": "DraftKings",
-   "under_odds": "-118"
+   "under_book": "BetOnline.ag",
+   "under_odds": "-103"
   },
   "jayson tatum|rebounds": {
    "alts": [
@@ -6284,9 +6375,9 @@
      "under": "-185"
     }
    ],
-   "books": 7,
+   "books": 6,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 7.5,
    "offers": {
     "BetMGM": {
@@ -6300,9 +6391,9 @@
      "under": "-105"
     },
     "BetRivers": {
-     "line": 7.5,
-     "over": "-152",
-     "under": "+112"
+     "line": 8.5,
+     "over": "-104",
+     "under": "-130"
     },
     "Bovada": {
      "line": 7.5,
@@ -6321,8 +6412,8 @@
     },
     "DraftKings": {
      "line": 7.5,
-     "over": "-118",
-     "under": "-112"
+     "over": "-122",
+     "under": "-108"
     },
     "FanDuel": {
      "line": 8.5,
@@ -6335,13 +6426,13 @@
      "under": "+105"
     }
    },
-   "over_book": "DraftKings",
-   "over_odds": "-118",
+   "over_book": "Bovada",
+   "over_odds": "-120",
    "player": "Jayson Tatum",
    "stat": "rebounds",
    "tier": "books",
-   "under_book": "BetRivers",
-   "under_odds": "+112"
+   "under_book": "BetMGM",
+   "under_odds": "+110"
   },
   "jonathan kuminga|assists": {
    "alts": [
@@ -6562,7 +6653,7 @@
    "alts": [],
    "books": 3,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 4.5,
    "offers": {
     "BetMGM": {
@@ -6572,17 +6663,17 @@
     },
     "BetRivers": {
      "line": 4.5,
-     "over": "-112",
+     "over": "-113",
      "under": "-121"
     },
     "Caesars": {
      "line": 4.5,
-     "over": "-112",
+     "over": "-109",
      "under": null
     }
    },
    "over_book": "Caesars",
-   "over_odds": "-112",
+   "over_odds": "-109",
    "player": "Jordan Walsh",
    "stat": "points",
    "tier": "books",
@@ -6593,7 +6684,7 @@
    "alts": [],
    "books": 2,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 3.5,
    "offers": {
     "BetMGM": {
@@ -6603,22 +6694,22 @@
     },
     "BetRivers": {
      "line": 3.5,
-     "over": "+128",
-     "under": "-177"
+     "over": "+130",
+     "under": "-180"
     },
     "Caesars": {
      "line": 3.5,
-     "over": "+123",
+     "over": "+118",
      "under": null
     }
    },
    "over_book": "BetRivers",
-   "over_odds": "+128",
+   "over_odds": "+130",
    "player": "Jordan Walsh",
    "stat": "rebounds",
    "tier": "books",
    "under_book": "BetRivers",
-   "under_odds": "-177"
+   "under_odds": "-180"
   },
   "jose alvarado|points": {
    "alts": [],
@@ -7512,7 +7603,7 @@
    "alts": [],
    "books": 7,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 1.5,
    "offers": {
     "BetMGM": {
@@ -7547,12 +7638,12 @@
     },
     "FanDuel": {
      "line": 1.5,
-     "over": "-125",
-     "under": "-102"
+     "over": "-128",
+     "under": "+100"
     }
    },
    "over_book": "FanDuel",
-   "over_odds": "-125",
+   "over_odds": "-128",
    "player": "Klay Thompson",
    "stat": "assists",
    "tier": "books",
@@ -7563,44 +7654,38 @@
    "alts": [
     {
      "book": "Bovada",
-     "line": 9.5,
-     "over": "-295",
-     "under": "+215"
-    },
-    {
-     "book": "Bovada",
      "line": 10.5,
-     "over": "-210",
-     "under": "+155"
+     "over": "-220",
+     "under": "+165"
     },
     {
      "book": "Bovada",
      "line": 11.5,
-     "over": "-150",
-     "under": "+115"
+     "over": "-160",
+     "under": "+120"
     },
     {
      "book": "Bovada",
      "line": 13.5,
-     "over": "+115",
-     "under": "-150"
+     "over": "+110",
+     "under": "-145"
     },
     {
      "book": "Bovada",
      "line": 14.5,
-     "over": "+150",
-     "under": "-200"
+     "over": "+140",
+     "under": "-185"
     },
     {
      "book": "Bovada",
      "line": 15.5,
-     "over": "+190",
-     "under": "-260"
+     "over": "+180",
+     "under": "-245"
     }
    ],
    "books": 8,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 12.5,
    "offers": {
     "BetMGM": {
@@ -7615,13 +7700,13 @@
     },
     "BetRivers": {
      "line": 13.5,
-     "over": "-110",
-     "under": "-122"
+     "over": "-112",
+     "under": "-121"
     },
     "Bovada": {
      "line": 12.5,
-     "over": "-115",
-     "under": "-115"
+     "over": "-120",
+     "under": "-110"
     },
     "Caesars": {
      "line": 12.5,
@@ -7635,8 +7720,8 @@
     },
     "DraftKings": {
      "line": 12.5,
-     "over": "-112",
-     "under": "-114"
+     "over": "-116",
+     "under": "-109"
     },
     "FanDuel": {
      "line": 12.5,
@@ -7654,14 +7739,14 @@
    "player": "Klay Thompson",
    "stat": "points",
    "tier": "books",
-   "under_book": "BetMGM",
-   "under_odds": "-110"
+   "under_book": "DraftKings",
+   "under_odds": "-109"
   },
   "klay thompson|rebounds": {
    "alts": [],
    "books": 4,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 2.5,
    "offers": {
     "BetMGM": {
@@ -7671,8 +7756,8 @@
     },
     "BetOnline.ag": {
      "line": 2.5,
-     "over": "+139",
-     "under": "-182"
+     "over": "+146",
+     "under": "-192"
     },
     "BetRivers": {
      "line": 2.5,
@@ -7681,7 +7766,7 @@
     },
     "Caesars": {
      "line": 1.5,
-     "over": "-190",
+     "over": "-176",
      "under": null
     },
     "FanDuel": {
@@ -8620,9 +8705,9 @@
      "under": "-295"
     }
    ],
-   "books": 8,
+   "books": 7,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 5.5,
    "offers": {
     "BetMGM": {
@@ -8637,7 +8722,7 @@
     },
     "BetRivers": {
      "line": 5.5,
-     "over": "-121",
+     "over": "-120",
      "under": "-113"
     },
     "Bovada": {
@@ -8647,13 +8732,13 @@
     },
     "Caesars": {
      "line": 5.5,
-     "over": "-107",
-     "under": "-125"
+     "over": "-103",
+     "under": "-130"
     },
     "DraftKings": {
      "line": 5.5,
-     "over": "-104",
-     "under": "-122"
+     "over": "-102",
+     "under": "-125"
     },
     "FanDuel": {
      "line": 5.5,
@@ -8661,9 +8746,9 @@
      "under": "-132"
     },
     "Fanatics": {
-     "line": 5.5,
-     "over": "-105",
-     "under": "-125"
+     "line": 4.5,
+     "over": "-135",
+     "under": "+100"
     }
    },
    "over_book": "Bovada",
@@ -8689,9 +8774,9 @@
      "under": "-185"
     }
    ],
-   "books": 5,
+   "books": 4,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 6.5,
    "offers": {
     "BetMGM": {
@@ -8700,9 +8785,9 @@
      "under": "-150"
     },
     "BetOnline.ag": {
-     "line": 6.5,
-     "over": "-127",
-     "under": "-102"
+     "line": 7.5,
+     "over": "+110",
+     "under": "-143"
     },
     "BetRivers": {
      "line": 7.5,
@@ -8721,27 +8806,27 @@
     },
     "DraftKings": {
      "line": 6.5,
-     "over": "-126",
+     "over": "-125",
      "under": "-105"
     },
     "FanDuel": {
      "line": 7.5,
-     "over": "+116",
-     "under": "-148"
+     "over": "+114",
+     "under": "-146"
     },
     "Fanatics": {
      "line": 6.5,
-     "over": "-140",
-     "under": "+105"
+     "over": "-125",
+     "under": "-105"
     }
    },
-   "over_book": "Bovada",
+   "over_book": "Fanatics",
    "over_odds": "-125",
    "player": "Mitchell Robinson",
    "stat": "rebounds",
    "tier": "books",
-   "under_book": "Fanatics",
-   "under_odds": "+105"
+   "under_book": "Caesars",
+   "under_odds": "+104"
   },
   "neemias queta|assists": {
    "alts": [
@@ -8754,7 +8839,7 @@
    ],
    "books": 6,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 1.5,
    "offers": {
     "BetMGM": {
@@ -8769,8 +8854,8 @@
     },
     "BetRivers": {
      "line": 1.5,
-     "over": "-175",
-     "under": "+125"
+     "over": "-165",
+     "under": "+120"
     },
     "Bovada": {
      "line": 1.5,
@@ -8801,37 +8886,37 @@
     {
      "book": "Bovada",
      "line": 8.5,
-     "over": "-210",
-     "under": "+155"
+     "over": "-220",
+     "under": "+165"
     },
     {
      "book": "Bovada",
      "line": 9.5,
-     "over": "-150",
-     "under": "+115"
+     "over": "-160",
+     "under": "+120"
     },
     {
      "book": "Bovada",
      "line": 11.5,
-     "over": "+120",
-     "under": "-160"
+     "over": "+115",
+     "under": "-150"
     },
     {
      "book": "Bovada",
      "line": 12.5,
-     "over": "+160",
-     "under": "-215"
+     "over": "+155",
+     "under": "-210"
     },
     {
      "book": "Bovada",
      "line": 13.5,
-     "over": "+210",
-     "under": "-290"
+     "over": "+200",
+     "under": "-275"
     }
    ],
    "books": 7,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 10.5,
    "offers": {
     "BetMGM": {
@@ -8846,23 +8931,23 @@
     },
     "BetRivers": {
      "line": 10.5,
-     "over": "-103",
-     "under": "-134"
+     "over": "+100",
+     "under": "-136"
     },
     "Bovada": {
      "line": 10.5,
-     "over": "-110",
-     "under": "-120"
+     "over": "-115",
+     "under": "-115"
     },
     "Caesars": {
      "line": 10.5,
-     "over": "-106",
-     "under": "-125"
+     "over": "-110",
+     "under": "-121"
     },
     "DraftKings": {
      "line": 10.5,
-     "over": "-107",
-     "under": "-119"
+     "over": "-112",
+     "under": "-114"
     },
     "FanDuel": {
      "line": 10.5,
@@ -8871,17 +8956,17 @@
     },
     "Fanatics": {
      "line": 10.5,
-     "over": "+100",
-     "under": "-135"
+     "over": "-105",
+     "under": "-125"
     }
    },
-   "over_book": "Fanatics",
+   "over_book": "FanDuel",
    "over_odds": "+100",
    "player": "Neemias Queta",
    "stat": "points",
    "tier": "books",
    "under_book": "DraftKings",
-   "under_odds": "-119"
+   "under_odds": "-114"
   },
   "neemias queta|rebounds": {
    "alts": [
@@ -8900,7 +8985,7 @@
    ],
    "books": 8,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 7.5,
    "offers": {
     "BetMGM": {
@@ -8910,8 +8995,8 @@
     },
     "BetOnline.ag": {
      "line": 7.5,
-     "over": "+100",
-     "under": "-130"
+     "over": "-101",
+     "under": "-128"
     },
     "BetRivers": {
      "line": 7.5,
@@ -8925,8 +9010,8 @@
     },
     "Caesars": {
      "line": 7.5,
-     "over": "-109",
-     "under": "-122"
+     "over": "-107",
+     "under": "-127"
     },
     "DraftKings": {
      "line": 7.5,
@@ -9407,6 +9492,12 @@
    "alts": [
     {
      "book": "Bovada",
+     "line": 2.5,
+     "over": "-275",
+     "under": "+200"
+    },
+    {
+     "book": "Bovada",
      "line": 4.5,
      "over": "+200",
      "under": "-275"
@@ -9414,7 +9505,7 @@
    ],
    "books": 9,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 3.5,
    "offers": {
     "BetMGM": {
@@ -9449,22 +9540,22 @@
     },
     "DraftKings": {
      "line": 3.5,
-     "over": "-108",
-     "under": "-122"
+     "over": "-111",
+     "under": "-118"
     },
     "FanDuel": {
      "line": 3.5,
-     "over": "-122",
-     "under": "-104"
+     "over": "-125",
+     "under": "-102"
     },
     "Fanatics": {
      "line": 3.5,
-     "over": "-120",
-     "under": "-110"
+     "over": "-125",
+     "under": "-105"
     }
    },
-   "over_book": "DraftKings",
-   "over_odds": "-108",
+   "over_book": "Bovada",
+   "over_odds": "-110",
    "player": "Paul George",
    "stat": "assists",
    "tier": "books",
@@ -9476,43 +9567,43 @@
     {
      "book": "Bovada",
      "line": 15.5,
-     "over": "-280",
-     "under": "+205"
+     "over": "-275",
+     "under": "+200"
     },
     {
      "book": "Bovada",
      "line": 16.5,
-     "over": "-215",
-     "under": "+160"
+     "over": "-210",
+     "under": "+155"
     },
     {
      "book": "Bovada",
      "line": 17.5,
-     "over": "-165",
-     "under": "+125"
+     "over": "-160",
+     "under": "+120"
     },
     {
      "book": "Bovada",
-     "line": 18.5,
-     "over": "-130",
-     "under": "+100"
+     "line": 19.5,
+     "over": "+100",
+     "under": "-130"
     },
     {
      "book": "Bovada",
      "line": 20.5,
-     "over": "+120",
-     "under": "-160"
+     "over": "+125",
+     "under": "-165"
     },
     {
      "book": "Bovada",
      "line": 21.5,
-     "over": "+150",
-     "under": "-200"
+     "over": "+155",
+     "under": "-210"
     }
    ],
-   "books": 7,
+   "books": 8,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 19.5,
    "offers": {
     "BetMGM": {
@@ -9522,18 +9613,18 @@
     },
     "BetOnline.ag": {
      "line": 19.5,
-     "over": "-106",
-     "under": "-122"
+     "over": "-112",
+     "under": "-115"
     },
     "BetRivers": {
      "line": 18.5,
-     "over": "-129",
-     "under": "-106"
+     "over": "-130",
+     "under": "-104"
     },
     "Bovada": {
-     "line": 19.5,
-     "over": "-105",
-     "under": "-125"
+     "line": 18.5,
+     "over": "-125",
+     "under": "-105"
     },
     "Caesars": {
      "line": 19.5,
@@ -9546,28 +9637,28 @@
      "under": "-115"
     },
     "DraftKings": {
-     "line": 18.5,
-     "over": "-126",
-     "under": "-101"
+     "line": 19.5,
+     "over": "-101",
+     "under": "-126"
     },
     "FanDuel": {
      "line": 19.5,
-     "over": "-102",
-     "under": "-125"
+     "over": "-113",
+     "under": "-113"
     },
     "Fanatics": {
      "line": 19.5,
-     "over": "-105",
-     "under": "-125"
+     "over": "-110",
+     "under": "-120"
     }
    },
-   "over_book": "FanDuel",
-   "over_odds": "-102",
+   "over_book": "Bovada",
+   "over_odds": "+100",
    "player": "Paul George",
    "stat": "points",
    "tier": "books",
-   "under_book": "Circa Sports",
-   "under_odds": "-115"
+   "under_book": "FanDuel",
+   "under_odds": "-113"
   },
   "paul george|rebounds": {
    "alts": [
@@ -9580,7 +9671,7 @@
    ],
    "books": 9,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 4.5,
    "offers": {
     "BetMGM": {
@@ -9595,8 +9686,8 @@
     },
     "BetRivers": {
      "line": 4.5,
-     "over": "-134",
-     "under": "+100"
+     "over": "-141",
+     "under": "+105"
     },
     "Bovada": {
      "line": 4.5,
@@ -9615,27 +9706,27 @@
     },
     "DraftKings": {
      "line": 4.5,
-     "over": "-146",
-     "under": "+111"
+     "over": "-141",
+     "under": "+107"
     },
     "FanDuel": {
      "line": 4.5,
-     "over": "-125",
-     "under": "-102"
+     "over": "-128",
+     "under": "+100"
     },
     "Fanatics": {
      "line": 4.5,
-     "over": "-125",
-     "under": "-105"
+     "over": "-135",
+     "under": "+100"
     }
    },
-   "over_book": "Fanatics",
-   "over_odds": "-125",
+   "over_book": "FanDuel",
+   "over_odds": "-128",
    "player": "Paul George",
    "stat": "rebounds",
    "tier": "books",
-   "under_book": "DraftKings",
-   "under_odds": "+111"
+   "under_book": "Bovada",
+   "under_odds": "+110"
   },
   "payton pritchard|assists": {
    "alts": [
@@ -9654,7 +9745,7 @@
    ],
    "books": 8,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 4.5,
    "offers": {
     "BetMGM": {
@@ -9664,13 +9755,13 @@
     },
     "BetOnline.ag": {
      "line": 4.5,
-     "over": "-102",
-     "under": "-127"
+     "over": "-101",
+     "under": "-128"
     },
     "BetRivers": {
      "line": 4.5,
-     "over": "-124",
-     "under": "-109"
+     "over": "-122",
+     "under": "-110"
     },
     "Bovada": {
      "line": 4.5,
@@ -9704,7 +9795,7 @@
    "stat": "assists",
    "tier": "books",
    "under_book": "BetRivers",
-   "under_odds": "-109"
+   "under_odds": "-110"
   },
   "payton pritchard|points": {
    "alts": [
@@ -9745,9 +9836,9 @@
      "under": "-250"
     }
    ],
-   "books": 7,
+   "books": 6,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 15.5,
    "offers": {
     "BetMGM": {
@@ -9762,7 +9853,7 @@
     },
     "BetRivers": {
      "line": 15.5,
-     "over": "-108",
+     "over": "-107",
      "under": "-127"
     },
     "Bovada": {
@@ -9791,13 +9882,13 @@
      "under": "+100"
     },
     "Fanatics": {
-     "line": 15.5,
-     "over": "-105",
-     "under": "-125"
+     "line": 14.5,
+     "over": "-120",
+     "under": "-110"
     }
    },
-   "over_book": "Fanatics",
-   "over_odds": "-105",
+   "over_book": "DraftKings",
+   "over_odds": "-106",
    "player": "Payton Pritchard",
    "stat": "points",
    "tier": "books",
@@ -9805,17 +9896,10 @@
    "under_odds": "-120"
   },
   "payton pritchard|rebounds": {
-   "alts": [
-    {
-     "book": "Bovada",
-     "line": 1.5,
-     "over": "-280",
-     "under": "+205"
-    }
-   ],
+   "alts": [],
    "books": 7,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 2.5,
    "offers": {
     "BetMGM": {
@@ -9825,18 +9909,18 @@
     },
     "BetOnline.ag": {
      "line": 2.5,
-     "over": "-111",
-     "under": "-116"
+     "over": "-112",
+     "under": "-115"
     },
     "BetRivers": {
      "line": 2.5,
-     "over": "-141",
-     "under": "+105"
+     "over": "-136",
+     "under": "+100"
     },
     "Bovada": {
      "line": 2.5,
-     "over": "+100",
-     "under": "-130"
+     "over": "-105",
+     "under": "-125"
     },
     "Caesars": {
      "line": 2.5,
@@ -9845,34 +9929,46 @@
     },
     "DraftKings": {
      "line": 2.5,
-     "over": "-101",
-     "under": "-130"
+     "over": "-105",
+     "under": "-125"
     },
     "FanDuel": {
      "line": 2.5,
-     "over": "-113",
+     "over": "-111",
      "under": "-115"
     }
    },
-   "over_book": "Bovada",
-   "over_odds": "+100",
+   "over_book": "DraftKings",
+   "over_odds": "-105",
    "player": "Payton Pritchard",
    "stat": "rebounds",
    "tier": "books",
    "under_book": "BetRivers",
-   "under_odds": "+105"
+   "under_odds": "+100"
   },
   "pelle larsson|assists": {
-   "alts": [],
-   "books": 3,
+   "alts": [
+    {
+     "book": "Bovada",
+     "line": 3.5,
+     "over": "+175",
+     "under": "-240"
+    }
+   ],
+   "books": 4,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 2.5,
    "offers": {
     "BetOnline.ag": {
      "line": 2.5,
      "over": "-137",
      "under": "+106"
+    },
+    "Bovada": {
+     "line": 2.5,
+     "over": "-135",
+     "under": "+105"
     },
     "Caesars": {
      "line": 2.5,
@@ -9881,16 +9977,16 @@
     },
     "DraftKings": {
      "line": 2.5,
-     "over": "-140",
-     "under": "+106"
+     "over": "-135",
+     "under": "+103"
     }
    },
-   "over_book": "BetOnline.ag",
-   "over_odds": "-137",
+   "over_book": "DraftKings",
+   "over_odds": "-135",
    "player": "Pelle Larsson",
    "stat": "assists",
    "tier": "books",
-   "under_book": "DraftKings",
+   "under_book": "BetOnline.ag",
    "under_odds": "+106"
   },
   "pelle larsson|points": {
@@ -9920,9 +10016,9 @@
      "under": "-220"
     }
    ],
-   "books": 4,
+   "books": 6,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 9.5,
    "offers": {
     "BetMGM": {
@@ -9931,9 +10027,9 @@
      "under": "-130"
     },
     "BetOnline.ag": {
-     "line": 10.5,
-     "over": "+100",
-     "under": "-130"
+     "line": 9.5,
+     "over": "-115",
+     "under": "-112"
     },
     "BetRivers": {
      "line": 10.5,
@@ -9947,8 +10043,8 @@
     },
     "Caesars": {
      "line": 9.5,
-     "over": "-134",
-     "under": "+100"
+     "over": "-127",
+     "under": "-106"
     },
     "DraftKings": {
      "line": 9.5,
@@ -9956,9 +10052,9 @@
      "under": "-116"
     },
     "FanDuel": {
-     "line": 10.5,
-     "over": "+100",
-     "under": "-128"
+     "line": 9.5,
+     "over": "-128",
+     "under": "+100"
     },
     "Fanatics": {
      "line": 9.5,
@@ -9971,7 +10067,7 @@
    "player": "Pelle Larsson",
    "stat": "points",
    "tier": "books",
-   "under_book": "Caesars",
+   "under_book": "FanDuel",
    "under_odds": "+100"
   },
   "pelle larsson|rebounds": {
@@ -9985,7 +10081,7 @@
    ],
    "books": 8,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 3.5,
    "offers": {
     "BetMGM": {
@@ -9995,13 +10091,13 @@
     },
     "BetOnline.ag": {
      "line": 3.5,
-     "over": "+118",
-     "under": "-154"
+     "over": "+117",
+     "under": "-152"
     },
     "BetRivers": {
      "line": 3.5,
-     "over": "+100",
-     "under": "-134"
+     "over": "-103",
+     "under": "-132"
     },
     "Bovada": {
      "line": 3.5,
@@ -10020,8 +10116,8 @@
     },
     "FanDuel": {
      "line": 3.5,
-     "over": "+120",
-     "under": "-154"
+     "over": "+118",
+     "under": "-150"
     },
     "Fanatics": {
      "line": 3.5,
@@ -10035,7 +10131,7 @@
    "stat": "rebounds",
    "tier": "books",
    "under_book": "BetRivers",
-   "under_odds": "-134"
+   "under_odds": "-132"
   },
   "quentin grimes|assists": {
    "alts": [
@@ -10628,30 +10724,60 @@
    "under_odds": "-125"
   },
   "ryan conwell|points": {
-   "alts": [],
-   "books": 2,
-   "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
-   "line": 7.5,
-   "offers": {
-    "Caesars": {
+   "alts": [
+    {
+     "book": "Bovada",
+     "line": 4.5,
+     "over": "-280",
+     "under": "+205"
+    },
+    {
+     "book": "Bovada",
+     "line": 5.5,
+     "over": "-190",
+     "under": "+145"
+    },
+    {
+     "book": "Bovada",
      "line": 7.5,
-     "over": "-102",
-     "under": "-132"
+     "over": "+115",
+     "under": "-150"
+    },
+    {
+     "book": "Bovada",
+     "line": 8.5,
+     "over": "+155",
+     "under": "-210"
+    }
+   ],
+   "books": 3,
+   "event_id": "d60e7fc0690e4dff121a086395e24de4",
+   "fetched_at": "2026-12-25T19:20:01Z",
+   "line": 6.5,
+   "offers": {
+    "Bovada": {
+     "line": 6.5,
+     "over": "-125",
+     "under": "-105"
+    },
+    "Caesars": {
+     "line": 6.5,
+     "over": "-122",
+     "under": "-111"
     },
     "DraftKings": {
-     "line": 7.5,
-     "over": "-102",
-     "under": "-125"
+     "line": 6.5,
+     "over": "-121",
+     "under": "-106"
     }
    },
    "over_book": "DraftKings",
-   "over_odds": "-102",
+   "over_odds": "-121",
    "player": "Ryan Conwell",
    "stat": "points",
    "tier": "books",
-   "under_book": "DraftKings",
-   "under_odds": "-125"
+   "under_book": "Bovada",
+   "under_odds": "-105"
   },
   "sam hauser|points": {
    "alts": [
@@ -10682,7 +10808,7 @@
    ],
    "books": 5,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 5.5,
    "offers": {
     "BetMGM": {
@@ -10702,13 +10828,13 @@
     },
     "Caesars": {
      "line": 5.5,
-     "over": "-130",
-     "under": "-103"
+     "over": "-132",
+     "under": "+100"
     },
     "DraftKings": {
      "line": 5.5,
-     "over": "-137",
-     "under": "+107"
+     "over": "-135",
+     "under": "+106"
     },
     "Fanatics": {
      "line": 5.5,
@@ -10717,12 +10843,12 @@
     }
    },
    "over_book": "Caesars",
-   "over_odds": "-130",
+   "over_odds": "-132",
    "player": "Sam Hauser",
    "stat": "points",
    "tier": "books",
    "under_book": "DraftKings",
-   "under_odds": "+107"
+   "under_odds": "+106"
   },
   "sam hauser|rebounds": {
    "alts": [
@@ -10735,7 +10861,7 @@
    ],
    "books": 5,
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
-   "fetched_at": "2026-12-25T18:49:45Z",
+   "fetched_at": "2026-12-25T19:20:01Z",
    "line": 2.5,
    "offers": {
     "BetMGM": {
@@ -10760,8 +10886,8 @@
     },
     "DraftKings": {
      "line": 2.5,
-     "over": "+104",
-     "under": "-137"
+     "over": "+101",
+     "under": "-134"
     }
    },
    "over_book": "Bovada",
